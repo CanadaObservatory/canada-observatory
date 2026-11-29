@@ -4,7 +4,7 @@
   "source_table": "Canadian National Fire Database (NFDB), point-data summary",
   "frequency": "annual",
   "unit": "hectares burned",
-  "retrieved_at": "2026-11-28T14:15:46.224827+00:00",
+  "retrieved_at": "2026-11-29T14:19:30.566012+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

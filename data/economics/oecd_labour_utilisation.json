@@ -4,7 +4,7 @@
   "source_table": "OECD Productivity Database (DF_PDB)",
   "frequency": "annual",
   "unit": "Hours per person",
-  "retrieved_at": "2026-11-28T14:09:51.440016+00:00",
+  "retrieved_at": "2026-11-29T14:10:33.657377+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [
