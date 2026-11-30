@@ -4,8 +4,8 @@
   "source_table": "Statistics Canada 36-10-0434-01",
   "frequency": "monthly",
   "unit": "% of GDP (chained 2017 $)",
-  "retrieved_at": "2026-11-29T14:16:22.005298+00:00",
-  "latest_observation_date": "2026-08",
+  "retrieved_at": "2026-11-30T14:17:59.763931+00:00",
+  "latest_observation_date": "2026-09",
   "next_release_date": null,
   "transformations": [
     "GEO=Canada, SA at annual rates, chained dollars; each 2-digit NAICS sector / All industries [T001]"
