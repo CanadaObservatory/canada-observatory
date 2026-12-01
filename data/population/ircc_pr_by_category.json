@@ -4,7 +4,7 @@
   "source_table": "IRCC ODP-PR-Citz_immcat",
   "frequency": "annual",
   "unit": "persons (rounded to nearest 5)",
-  "retrieved_at": "2026-11-30T14:12:39.575171+00:00",
+  "retrieved_at": "2026-12-01T14:13:54.390259+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

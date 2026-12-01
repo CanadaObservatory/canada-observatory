@@ -4,7 +4,7 @@
   "source_table": "OECD Productivity Database (DF_PDB)",
   "frequency": "annual",
   "unit": "USD PPP per hour",
-  "retrieved_at": "2026-11-30T14:12:56.365713+00:00",
+  "retrieved_at": "2026-12-01T14:14:12.927339+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

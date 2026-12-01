@@ -4,7 +4,7 @@
   "source_table": "OWID grapher: military-personnel (Correlates of War NMC v7.0, 2026)",
   "frequency": "annual (updated at each Correlates of War release, every few years)",
   "unit": "people; per 1,000 population",
-  "retrieved_at": "2026-11-30T14:14:52.536197+00:00",
+  "retrieved_at": "2026-12-01T14:16:02.233968+00:00",
   "latest_observation_date": "2022",
   "next_release_date": null,
   "transformations": [
