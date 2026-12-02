@@ -4,7 +4,7 @@
   "source_table": "OECD Household Dashboard",
   "frequency": "annual",
   "unit": "% of net disposable income",
-  "retrieved_at": "2026-12-01T14:17:13.751057+00:00",
+  "retrieved_at": "2026-12-02T14:19:09.806922+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [
