@@ -4,7 +4,7 @@
   "source_table": "Statistics Canada 36-10-0104-01",
   "frequency": "quarterly",
   "unit": "chained 2017 $ (SAAR)",
-  "retrieved_at": "2026-12-02T14:16:57.906771+00:00",
+  "retrieved_at": "2026-12-03T14:15:27.190206+00:00",
   "latest_observation_date": "2026-07-01",
   "next_release_date": "2027-03-01",
   "transformations": [
