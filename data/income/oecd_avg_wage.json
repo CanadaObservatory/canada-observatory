@@ -4,7 +4,7 @@
   "source_table": "OECD Average Annual Wages",
   "frequency": "annual",
   "unit": "USD PPP, constant prices",
-  "retrieved_at": "2026-12-03T14:17:22.956594+00:00",
+  "retrieved_at": "2026-12-04T14:15:52.248249+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

@@ -4,7 +4,7 @@
   "source_table": "Statistics Canada 35-10-0068-01",
   "frequency": "annual",
   "unit": "per 100,000 population",
-  "retrieved_at": "2026-12-03T14:19:32.811826+00:00",
+  "retrieved_at": "2026-12-04T14:18:56.768642+00:00",
   "latest_observation_date": "2025-01-01",
   "next_release_date": null,
   "transformations": [

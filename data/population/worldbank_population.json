@@ -4,7 +4,7 @@
   "source_table": "SP.POP.TOTL",
   "frequency": "annual",
   "unit": "people",
-  "retrieved_at": "2026-12-03T14:15:05.887364+00:00",
+  "retrieved_at": "2026-12-04T14:11:46.052599+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

@@ -4,7 +4,7 @@
   "source_table": "IRCC ODP-Asylum-Top25CitzProv",
   "frequency": "annual",
   "unit": "persons (rounded to nearest 5)",
-  "retrieved_at": "2026-12-03T14:15:03.868094+00:00",
+  "retrieved_at": "2026-12-04T14:11:42.440472+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [
