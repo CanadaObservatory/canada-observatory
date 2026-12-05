@@ -4,12 +4,12 @@
   "source_table": "OECD Economic Outlook",
   "frequency": "annual",
   "unit": "% of GDP",
-  "retrieved_at": "2026-12-04T14:14:33.128199+00:00",
+  "retrieved_at": "2026-12-05T14:11:45.950080+00:00",
   "latest_observation_date": "2026",
   "next_release_date": null,
   "transformations": [
     "filtered to Government gross debt for OECD peer group"
   ],
   "notes": null,
-  "row_count": 847
+  "row_count": 858
 }
