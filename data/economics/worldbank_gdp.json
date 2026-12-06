@@ -4,7 +4,7 @@
   "source_table": "NY.GDP.MKTP.CD",
   "frequency": "annual",
   "unit": "current US$",
-  "retrieved_at": "2026-12-05T14:10:16.296613+00:00",
+  "retrieved_at": "2026-12-06T14:09:38.601933+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

@@ -4,7 +4,7 @@
   "source_table": "Bank of Canada (Government of Canada benchmark bond yields)",
   "frequency": "daily",
   "unit": "%",
-  "retrieved_at": "2026-12-05T14:11:42.555052+00:00",
+  "retrieved_at": "2026-12-06T14:10:44.402399+00:00",
   "latest_observation_date": "2026-12-03",
   "next_release_date": null,
   "transformations": [
