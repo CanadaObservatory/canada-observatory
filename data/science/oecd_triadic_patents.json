@@ -4,7 +4,7 @@
   "source_table": "OECD MSTI (triadic patent families; population)",
   "frequency": "annual",
   "unit": "patents per million population",
-  "retrieved_at": "2026-12-06T14:14:54.831274+00:00",
+  "retrieved_at": "2026-12-07T14:16:35.673428+00:00",
   "latest_observation_date": "2023",
   "next_release_date": null,
   "transformations": [

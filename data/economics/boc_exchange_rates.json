@@ -4,7 +4,7 @@
   "source_table": "Bank of Canada (daily average exchange rates)",
   "frequency": "daily",
   "unit": "CAD per unit",
-  "retrieved_at": "2026-12-06T14:10:42.283484+00:00",
+  "retrieved_at": "2026-12-07T14:13:16.283276+00:00",
   "latest_observation_date": "2026-12-04",
   "next_release_date": null,
   "transformations": [

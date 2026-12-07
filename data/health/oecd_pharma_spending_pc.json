@@ -4,7 +4,7 @@
   "source_table": "OECD Health Expenditure (SHA)",
   "frequency": "annual",
   "unit": "USD PPP per capita",
-  "retrieved_at": "2026-12-06T14:13:20.494779+00:00",
+  "retrieved_at": "2026-12-07T14:16:06.316215+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [
