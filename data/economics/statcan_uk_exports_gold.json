@@ -4,8 +4,8 @@
   "source_table": "12-10-0182-01 (total exports by NAPCS commodity and country of destination, customs-based, monthly), via WDS coordinates",
   "frequency": "monthly",
   "unit": "$ millions (current; customs basis; not seasonally adjusted)",
-  "retrieved_at": "2026-12-07T14:13:04.228633+00:00",
-  "latest_observation_date": "2026-09-01",
+  "retrieved_at": "2026-12-08T14:25:35.261807+00:00",
+  "latest_observation_date": "2026-10-01",
   "next_release_date": null,
   "transformations": [
     "gold = StatCan's 'Unwrought gold, silver, and platinum group metals, and their alloys'",
@@ -13,5 +13,5 @@
     "all countries of origin; total exports (domestic + re-exports)"
   ],
   "notes": null,
-  "row_count": 357
+  "row_count": 358
 }

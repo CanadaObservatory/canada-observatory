@@ -4,7 +4,7 @@
   "source_table": "owid-energy-data",
   "frequency": "annual",
   "unit": "% of primary energy",
-  "retrieved_at": "2026-12-07T14:17:01.900212+00:00",
+  "retrieved_at": "2026-12-08T14:29:41.914380+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

@@ -4,7 +4,7 @@
   "source_table": "ECCC Air Pollutant Emissions Inventory (APEI) \u2014 national GRAND TOTAL",
   "frequency": "annual",
   "unit": "tonnes per year",
-  "retrieved_at": "2026-12-07T14:17:09.857215+00:00",
+  "retrieved_at": "2026-12-08T14:29:51.835033+00:00",
   "latest_observation_date": "2024",
   "next_release_date": null,
   "transformations": [

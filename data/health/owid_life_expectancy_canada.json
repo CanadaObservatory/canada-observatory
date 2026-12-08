@@ -4,7 +4,7 @@
   "source_table": "life-expectancy",
   "frequency": "annual (decennial before 1921)",
   "unit": "years (period life expectancy at birth)",
-  "retrieved_at": "2026-12-07T14:14:48.249622+00:00",
+  "retrieved_at": "2026-12-08T14:28:28.435630+00:00",
   "latest_observation_date": "2023",
   "next_release_date": null,
   "transformations": [

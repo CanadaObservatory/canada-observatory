@@ -4,7 +4,7 @@
   "source_table": "elections.ca turnout table",
   "frequency": "per election",
   "unit": "% of registered electors",
-  "retrieved_at": "2026-12-07T14:12:17.469202+00:00",
+  "retrieved_at": "2026-12-08T14:11:35.437941+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [
