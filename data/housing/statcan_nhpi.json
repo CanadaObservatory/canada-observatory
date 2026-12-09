@@ -4,7 +4,7 @@
   "source_table": "Statistics Canada 18-10-0205-01",
   "frequency": "monthly",
   "unit": "index (Dec 2016=100)",
-  "retrieved_at": "2026-12-08T14:27:51.095951+00:00",
+  "retrieved_at": "2026-12-09T14:16:58.658202+00:00",
   "latest_observation_date": "2026-10-01",
   "next_release_date": null,
   "transformations": [
