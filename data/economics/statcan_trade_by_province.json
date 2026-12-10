@@ -4,7 +4,7 @@
   "source_table": "12-10-0173-01 (Canadian international merchandise trade by province and country, customs-based, annual), via WDS coordinates",
   "frequency": "annual",
   "unit": "$ millions (current; customs basis; domestic exports by province of origin)",
-  "retrieved_at": "2026-12-09T14:15:42.113078+00:00",
+  "retrieved_at": "2026-12-10T14:15:28.402056+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [
