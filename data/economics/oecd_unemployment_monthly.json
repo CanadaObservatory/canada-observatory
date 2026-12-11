@@ -4,7 +4,7 @@
   "source_table": "OECD Key Economic Indicators (KEI), monthly harmonised unemployment rate",
   "frequency": "monthly",
   "unit": "% of labour force, seasonally adjusted",
-  "retrieved_at": "2026-12-10T14:15:39.625950+00:00",
+  "retrieved_at": "2026-12-11T14:14:33.718162+00:00",
   "latest_observation_date": "2026-11-01",
   "next_release_date": null,
   "transformations": [

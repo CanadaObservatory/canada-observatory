@@ -4,7 +4,7 @@
   "source_table": "G02135 monthly Northern Hemisphere sea-ice extent",
   "frequency": "monthly",
   "unit": "million km\u00b2 (sea-ice extent)",
-  "retrieved_at": "2026-12-10T14:21:26.373145+00:00",
+  "retrieved_at": "2026-12-11T14:17:47.680027+00:00",
   "latest_observation_date": "2026",
   "next_release_date": null,
   "transformations": [

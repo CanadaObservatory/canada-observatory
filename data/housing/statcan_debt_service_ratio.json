@@ -4,13 +4,13 @@
   "source_table": "11-10-0065-01",
   "frequency": "quarterly",
   "unit": "% of disposable income (seasonally adjusted)",
-  "retrieved_at": "2026-12-10T14:16:50.573580+00:00",
-  "latest_observation_date": "2026-04-01",
+  "retrieved_at": "2026-12-11T14:15:40.294898+00:00",
+  "latest_observation_date": "2026-07-01",
   "next_release_date": null,
   "transformations": [
     "Seasonally adjusted at annual rates",
     "total / mortgage / non-mortgage debt service ratio"
   ],
   "notes": null,
-  "row_count": 146
+  "row_count": 147
 }

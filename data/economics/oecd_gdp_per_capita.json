@@ -4,7 +4,7 @@
   "source_table": "OECD National Accounts (SNA_TABLE1)",
   "frequency": "annual",
   "unit": "USD (PPP, current prices)",
-  "retrieved_at": "2026-12-10T14:14:18.247295+00:00",
+  "retrieved_at": "2026-12-11T14:13:37.534321+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

@@ -4,12 +4,12 @@
   "source_table": "HDX: peacekeeping-uniformed-contributions-by-rank-of-tcc-pcc",
   "frequency": "monthly",
   "unit": "uniformed personnel; rank among contributors",
-  "retrieved_at": "2026-12-10T14:16:15.638251+00:00",
-  "latest_observation_date": "2026-08-31",
+  "retrieved_at": "2026-12-11T14:15:04.953628+00:00",
+  "latest_observation_date": "2026-09-30",
   "next_release_date": null,
   "transformations": [
     "as published (all contributors)"
   ],
-  "notes": "UN file last modified 2026-12-03. Licence CC BY-IGO.",
+  "notes": "UN file last modified 2026-12-11. Licence CC BY-IGO.",
   "row_count": 116
 }
