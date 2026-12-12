@@ -4,13 +4,13 @@
   "source_table": "Bank of Canada (Bank Rate: V122530 monthly to 2009, V39078 business-daily since)",
   "frequency": "daily",
   "unit": "%",
-  "retrieved_at": "2026-12-11T14:14:34.484689+00:00",
-  "latest_observation_date": "2026-12-09",
+  "retrieved_at": "2026-12-12T14:12:10.351512+00:00",
+  "latest_observation_date": "2026-12-10",
   "next_release_date": null,
   "transformations": [
     "BoC Valet series V122530, V39078, V39079, STATIC_ATABLE_V39079 -> wide CSV",
     "transform: _splice_bank_rate"
   ],
   "notes": null,
-  "row_count": 5441
+  "row_count": 5442
 }
