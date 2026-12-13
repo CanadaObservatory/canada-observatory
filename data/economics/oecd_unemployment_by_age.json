@@ -4,7 +4,7 @@
   "source_table": "OECD Labour Force Statistics (DSD_LFS@DF_IALFS_INDIC)",
   "frequency": "annual",
   "unit": "% (harmonised, by age bracket)",
-  "retrieved_at": "2026-12-12T14:12:05.959067+00:00",
+  "retrieved_at": "2026-12-13T14:13:00.892470+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

@@ -1,1524 +1,1626 @@
 country_code,country_name,year,tax_type,pct_gdp
-AUS,Australia,2010,Goods & services,7.230783
-AUS,Australia,2010,Income & profits,14.252763
+AUS,Australia,2010,Goods & services,7.208470284640862
+AUS,Australia,2010,Income & profits,14.208781609486202
 AUS,Australia,2010,Other,0.0
-AUS,Australia,2010,Payroll,1.303575
-AUS,Australia,2010,Property,2.361409
+AUS,Australia,2010,Payroll,1.2995528307018303
+AUS,Australia,2010,Property,2.3541218214822575
 AUS,Australia,2010,Social security,0.0
-AUS,Australia,2011,Goods & services,7.002088
-AUS,Australia,2011,Income & profits,15.183263
+AUS,Australia,2011,Goods & services,6.978656202080387
+AUS,Australia,2011,Income & profits,15.132453211863375
 AUS,Australia,2011,Other,0.0
-AUS,Australia,2011,Payroll,1.353134
-AUS,Australia,2011,Property,2.237766
+AUS,Australia,2011,Payroll,1.34860606849487
+AUS,Australia,2011,Property,2.2302771260286214
 AUS,Australia,2011,Social security,0.0
-AUS,Australia,2012,Goods & services,7.534065
-AUS,Australia,2012,Income & profits,15.535907
+AUS,Australia,2012,Goods & services,7.502600863629237
+AUS,Australia,2012,Income & profits,15.471025148375544
 AUS,Australia,2012,Other,0.0
-AUS,Australia,2012,Payroll,1.394159
-AUS,Australia,2012,Property,2.342203
+AUS,Australia,2012,Payroll,1.3883364707802848
+AUS,Australia,2012,Property,2.3352063006326285
 AUS,Australia,2012,Social security,0.0
-AUS,Australia,2013,Goods & services,7.62743
-AUS,Australia,2013,Income & profits,15.385994
+AUS,Australia,2013,Goods & services,7.594266885054444
+AUS,Australia,2013,Income & profits,15.31909824818638
 AUS,Australia,2013,Other,0.0
-AUS,Australia,2013,Payroll,1.388704
-AUS,Australia,2013,Property,2.559129
+AUS,Australia,2013,Payroll,1.3826660615557202
+AUS,Australia,2013,Property,2.550741852324292
 AUS,Australia,2013,Social security,0.0
-AUS,Australia,2014,Goods & services,7.271679
-AUS,Australia,2014,Income & profits,15.698784
+AUS,Australia,2014,Goods & services,7.242147503015415
+AUS,Australia,2014,Income & profits,15.635027750405172
 AUS,Australia,2014,Other,0.0
-AUS,Australia,2014,Payroll,1.402321
-AUS,Australia,2014,Property,2.786664
+AUS,Australia,2014,Payroll,1.3966876115642326
+AUS,Australia,2014,Property,2.778167841661725
 AUS,Australia,2014,Social security,0.0
-AUS,Australia,2015,Goods & services,7.651905
-AUS,Australia,2015,Income & profits,15.763484
+AUS,Australia,2015,Goods & services,7.506909230732258
+AUS,Australia,2015,Income & profits,15.70167744106126
 AUS,Australia,2015,Other,0.0
-AUS,Australia,2015,Payroll,1.408638
-AUS,Australia,2015,Property,2.965654
+AUS,Australia,2015,Payroll,1.4031145610535674
+AUS,Australia,2015,Property,2.956730191535892
 AUS,Australia,2015,Social security,0.0
-AUS,Australia,2016,Goods & services,7.436556
-AUS,Australia,2016,Income & profits,15.785009
+AUS,Australia,2016,Goods & services,7.291013224396538
+AUS,Australia,2016,Income & profits,15.72205477099983
 AUS,Australia,2016,Other,0.0
-AUS,Australia,2016,Payroll,1.35402
-AUS,Australia,2016,Property,2.962242
+AUS,Australia,2016,Payroll,1.3486198449248679
+AUS,Australia,2016,Property,2.9529782234076976
 AUS,Australia,2016,Social security,0.0
-AUS,Australia,2017,Goods & services,7.535538
-AUS,Australia,2017,Income & profits,16.760557
+AUS,Australia,2017,Goods & services,7.397908409629797
+AUS,Australia,2017,Income & profits,16.698162394641653
 AUS,Australia,2017,Other,0.0
-AUS,Australia,2017,Payroll,1.385417
-AUS,Australia,2017,Property,2.874088
+AUS,Australia,2017,Payroll,1.3802592637463438
+AUS,Australia,2017,Property,2.8657146194984335
 AUS,Australia,2017,Social security,0.0
-AUS,Australia,2018,Goods & services,7.306712
-AUS,Australia,2018,Income & profits,17.194358
+AUS,Australia,2018,Goods & services,7.158095014026807
+AUS,Australia,2018,Income & profits,17.12518252748461
 AUS,Australia,2018,Other,0.0
-AUS,Australia,2018,Payroll,1.382568
-AUS,Australia,2018,Property,2.727545
+AUS,Australia,2018,Payroll,1.3770052450279642
+AUS,Australia,2018,Property,2.7187708580006498
 AUS,Australia,2018,Social security,0.0
-AUS,Australia,2019,Goods & services,7.287061
-AUS,Australia,2019,Income & profits,16.38977
+AUS,Australia,2019,Goods & services,7.151712966175064
+AUS,Australia,2019,Income & profits,16.329261952955395
 AUS,Australia,2019,Other,0.0
-AUS,Australia,2019,Payroll,1.296941
-AUS,Australia,2019,Property,2.724076
+AUS,Australia,2019,Payroll,1.2921529648477683
+AUS,Australia,2019,Property,2.7161808461110724
 AUS,Australia,2019,Social security,0.0
-AUS,Australia,2020,Goods & services,7.497716
-AUS,Australia,2020,Income & profits,16.676831
+AUS,Australia,2020,Goods & services,7.479305583917537
+AUS,Australia,2020,Income & profits,16.635350256788183
 AUS,Australia,2020,Other,0.0
-AUS,Australia,2020,Payroll,1.264873
-AUS,Australia,2020,Property,2.853312
+AUS,Australia,2020,Payroll,1.2617269154858648
+AUS,Australia,2020,Property,2.8480318007023353
 AUS,Australia,2020,Social security,0.0
-AUS,Australia,2021,Goods & services,6.807665
-AUS,Australia,2021,Income & profits,17.950555
+AUS,Australia,2021,Goods & services,6.7887314059382895
+AUS,Australia,2021,Income & profits,17.899980401403226
 AUS,Australia,2021,Other,0.0
-AUS,Australia,2021,Payroll,1.261624
-AUS,Australia,2021,Property,3.182255
+AUS,Australia,2021,Payroll,1.258033071134348
+AUS,Australia,2021,Property,3.1749726775020943
 AUS,Australia,2021,Social security,0.0
-AUS,Australia,2022,Goods & services,6.964836
-AUS,Australia,2022,Income & profits,18.250197
+AUS,Australia,2022,Goods & services,6.939155161749218
+AUS,Australia,2022,Income & profits,18.18236144623196
 AUS,Australia,2022,Other,0.0
-AUS,Australia,2022,Payroll,1.375222
-AUS,Australia,2022,Property,2.722597
+AUS,Australia,2022,Payroll,1.3701904607425492
+AUS,Australia,2022,Property,2.714343034224882
 AUS,Australia,2022,Social security,0.0
-AUS,Australia,2023,Goods & services,6.913539
-AUS,Australia,2023,Income & profits,18.537991
+AUS,Australia,2023,Goods & services,6.889002901092341
+AUS,Australia,2023,Income & profits,18.478558968666338
 AUS,Australia,2023,Other,0.0
-AUS,Australia,2023,Payroll,1.523987
-AUS,Australia,2023,Property,2.891737
+AUS,Australia,2023,Payroll,1.5199111948582569
+AUS,Australia,2023,Property,2.8840029477336966
 AUS,Australia,2023,Social security,0.0
-CAN,Canada,2010,Goods & services,7.42787
-CAN,Canada,2010,Income & profits,14.463018
-CAN,Canada,2010,Other,0.035773
-CAN,Canada,2010,Payroll,0.64584
-CAN,Canada,2010,Property,3.825507
-CAN,Canada,2010,Social security,4.608937
-CAN,Canada,2011,Goods & services,7.310761
-CAN,Canada,2011,Income & profits,14.57878
-CAN,Canada,2011,Other,0.036132
-CAN,Canada,2011,Payroll,0.651612
-CAN,Canada,2011,Property,3.687296
-CAN,Canada,2011,Social security,4.53832
-CAN,Canada,2012,Goods & services,7.288193
-CAN,Canada,2012,Income & profits,14.796347
-CAN,Canada,2012,Other,0.03738
-CAN,Canada,2012,Payroll,0.651434
-CAN,Canada,2012,Property,3.704803
-CAN,Canada,2012,Social security,4.699319
-CAN,Canada,2013,Goods & services,7.170259
-CAN,Canada,2013,Income & profits,14.813369
-CAN,Canada,2013,Other,0.036588
-CAN,Canada,2013,Payroll,0.656171
-CAN,Canada,2013,Property,3.703559
-CAN,Canada,2013,Social security,4.751976
-CAN,Canada,2014,Goods & services,7.193254
-CAN,Canada,2014,Income & profits,15.034853
-CAN,Canada,2014,Other,0.036142
-CAN,Canada,2014,Payroll,0.648354
-CAN,Canada,2014,Property,3.673612
-CAN,Canada,2014,Social security,4.680158
-CAN,Canada,2015,Goods & services,7.549831
-CAN,Canada,2015,Income & profits,15.817657
-CAN,Canada,2015,Other,0.03758
-CAN,Canada,2015,Payroll,0.665983
-CAN,Canada,2015,Property,3.907578
-CAN,Canada,2015,Social security,4.84171
-CAN,Canada,2016,Goods & services,7.642134
-CAN,Canada,2016,Income & profits,16.008029
-CAN,Canada,2016,Other,0.036534
-CAN,Canada,2016,Payroll,0.675476
-CAN,Canada,2016,Property,4.008299
-CAN,Canada,2016,Social security,4.887543
-CAN,Canada,2017,Goods & services,7.792249
-CAN,Canada,2017,Income & profits,15.990346
-CAN,Canada,2017,Other,0.037699
-CAN,Canada,2017,Payroll,0.668071
-CAN,Canada,2017,Property,3.931423
-CAN,Canada,2017,Social security,4.624225
-CAN,Canada,2018,Goods & services,7.784938
-CAN,Canada,2018,Income & profits,16.492228
-CAN,Canada,2018,Other,0.039585
-CAN,Canada,2018,Payroll,0.664989
-CAN,Canada,2018,Property,3.850739
-CAN,Canada,2018,Social security,4.649997
-CAN,Canada,2019,Goods & services,7.536992
-CAN,Canada,2019,Income & profits,16.199171
-CAN,Canada,2019,Other,0.041451
-CAN,Canada,2019,Payroll,0.751309
-CAN,Canada,2019,Property,3.868434
-CAN,Canada,2019,Social security,4.68452
-CAN,Canada,2020,Goods & services,7.324591
-CAN,Canada,2020,Income & profits,17.419977
-CAN,Canada,2020,Other,0.040261
-CAN,Canada,2020,Payroll,0.774501
-CAN,Canada,2020,Property,4.044791
-CAN,Canada,2020,Social security,4.841031
-CAN,Canada,2021,Goods & services,7.501197
-CAN,Canada,2021,Income & profits,17.858013
-CAN,Canada,2021,Other,0.040027
-CAN,Canada,2021,Payroll,0.745874
-CAN,Canada,2021,Property,3.884701
-CAN,Canada,2021,Social security,4.771073
-CAN,Canada,2022,Goods & services,7.5168
-CAN,Canada,2022,Income & profits,17.397947
-CAN,Canada,2022,Other,0.045739
-CAN,Canada,2022,Payroll,0.723621
-CAN,Canada,2022,Property,3.521414
-CAN,Canada,2022,Social security,4.673219
-CAN,Canada,2023,Goods & services,7.623002
-CAN,Canada,2023,Income & profits,17.744699
-CAN,Canada,2023,Other,0.047583
-CAN,Canada,2023,Payroll,0.752809
-CAN,Canada,2023,Property,3.436956
-CAN,Canada,2023,Social security,5.180084
-CAN,Canada,2024,Goods & services,7.552382
-CAN,Canada,2024,Income & profits,17.892994
-CAN,Canada,2024,Other,0.045763
-CAN,Canada,2024,Payroll,0.770974
-CAN,Canada,2024,Property,3.358166
-CAN,Canada,2024,Social security,5.28429
-CHE,Switzerland,2010,Goods & services,5.821214
-CHE,Switzerland,2010,Income & profits,11.789462
-CHE,Switzerland,2010,Other,0.094527
+AUS,Australia,2024,Goods & services,6.926689549775081
+AUS,Australia,2024,Income & profits,18.554295048058847
+AUS,Australia,2024,Other,0.0
+AUS,Australia,2024,Payroll,1.5656756254564257
+AUS,Australia,2024,Property,3.042154661196998
+AUS,Australia,2024,Social security,0.0
+CAN,Canada,2010,Goods & services,7.427870088652308
+CAN,Canada,2010,Income & profits,14.463018322370063
+CAN,Canada,2010,Other,0.035773279041180085
+CAN,Canada,2010,Payroll,0.6458397357098955
+CAN,Canada,2010,Property,3.8255066680751697
+CAN,Canada,2010,Social security,4.608937497599108
+CAN,Canada,2011,Goods & services,7.310761445568732
+CAN,Canada,2011,Income & profits,14.578779760904204
+CAN,Canada,2011,Other,0.036131749548916806
+CAN,Canada,2011,Payroll,0.6516115831286713
+CAN,Canada,2011,Property,3.687295922786677
+CAN,Canada,2011,Social security,4.53832017239523
+CAN,Canada,2012,Goods & services,7.288193023451717
+CAN,Canada,2012,Income & profits,14.796346679914251
+CAN,Canada,2012,Other,0.03737957674059942
+CAN,Canada,2012,Payroll,0.6514335313958344
+CAN,Canada,2012,Property,3.704803029332843
+CAN,Canada,2012,Social security,4.699318794155651
+CAN,Canada,2013,Goods & services,7.170258760682498
+CAN,Canada,2013,Income & profits,14.813368724629344
+CAN,Canada,2013,Other,0.03658830845836528
+CAN,Canada,2013,Payroll,0.656171359450166
+CAN,Canada,2013,Property,3.703559457140266
+CAN,Canada,2013,Social security,4.751975907154538
+CAN,Canada,2014,Goods & services,7.193254189368579
+CAN,Canada,2014,Income & profits,15.034852535055427
+CAN,Canada,2014,Other,0.036142198749008723
+CAN,Canada,2014,Payroll,0.6483539509288194
+CAN,Canada,2014,Property,3.6736120342994982
+CAN,Canada,2014,Social security,4.680157819648924
+CAN,Canada,2015,Goods & services,7.549830730195469
+CAN,Canada,2015,Income & profits,15.817656647228429
+CAN,Canada,2015,Other,0.037579611754380064
+CAN,Canada,2015,Payroll,0.6659830660642541
+CAN,Canada,2015,Property,3.9075782703431052
+CAN,Canada,2015,Social security,4.841710153679511
+CAN,Canada,2016,Goods & services,7.64213405647693
+CAN,Canada,2016,Income & profits,16.00802876177553
+CAN,Canada,2016,Other,0.036533557800778556
+CAN,Canada,2016,Payroll,0.6754758619327733
+CAN,Canada,2016,Property,4.008299404025751
+CAN,Canada,2016,Social security,4.887543142922734
+CAN,Canada,2017,Goods & services,7.792248590432024
+CAN,Canada,2017,Income & profits,15.99034639034336
+CAN,Canada,2017,Other,0.03769898829369334
+CAN,Canada,2017,Payroll,0.6680709189443723
+CAN,Canada,2017,Property,3.9314230488282247
+CAN,Canada,2017,Social security,4.624225267104572
+CAN,Canada,2018,Goods & services,7.784938269835284
+CAN,Canada,2018,Income & profits,16.492228384496403
+CAN,Canada,2018,Other,0.0395853601261364
+CAN,Canada,2018,Payroll,0.6649893208986101
+CAN,Canada,2018,Property,3.850738591253201
+CAN,Canada,2018,Social security,4.649996667673074
+CAN,Canada,2019,Goods & services,7.536991946742752
+CAN,Canada,2019,Income & profits,16.199170540225616
+CAN,Canada,2019,Other,0.04145121615447688
+CAN,Canada,2019,Payroll,0.7513086957217072
+CAN,Canada,2019,Property,3.868434387421782
+CAN,Canada,2019,Social security,4.684520153546715
+CAN,Canada,2020,Goods & services,7.324591496274083
+CAN,Canada,2020,Income & profits,17.419977328606226
+CAN,Canada,2020,Other,0.04026071288482419
+CAN,Canada,2020,Payroll,0.7745008279566067
+CAN,Canada,2020,Property,4.044790568485184
+CAN,Canada,2020,Social security,4.841031115586524
+CAN,Canada,2021,Goods & services,7.501196901994938
+CAN,Canada,2021,Income & profits,17.85801303505693
+CAN,Canada,2021,Other,0.04002653187255551
+CAN,Canada,2021,Payroll,0.7458737180665174
+CAN,Canada,2021,Property,3.884700703299172
+CAN,Canada,2021,Social security,4.771073160613262
+CAN,Canada,2022,Goods & services,7.503961341474408
+CAN,Canada,2022,Income & profits,17.30953065636894
+CAN,Canada,2022,Other,0.04549328441612355
+CAN,Canada,2022,Payroll,0.7202812413696306
+CAN,Canada,2022,Property,3.50120884975066
+CAN,Canada,2022,Social security,4.653535959421248
+CAN,Canada,2023,Goods & services,7.56650445933311
+CAN,Canada,2023,Income & profits,17.251931199321394
+CAN,Canada,2023,Other,0.049507605049371024
+CAN,Canada,2023,Payroll,0.7448398944961909
+CAN,Canada,2023,Property,3.3991643704882066
+CAN,Canada,2023,Social security,5.102889079020275
+CAN,Canada,2024,Goods & services,7.516490107777547
+CAN,Canada,2024,Income & profits,17.347986112086627
+CAN,Canada,2024,Other,0.043718118184324466
+CAN,Canada,2024,Payroll,0.7619948973010255
+CAN,Canada,2024,Property,3.3212249351115677
+CAN,Canada,2024,Social security,5.21995492433613
+CAN,Canada,2025,Goods & services,7.131689859760567
+CAN,Canada,2025,Income & profits,17.5003068379247
+CAN,Canada,2025,Other,0.04132184292338018
+CAN,Canada,2025,Payroll,0.7649317141908947
+CAN,Canada,2025,Property,3.206451082888659
+CAN,Canada,2025,Social security,5.045392737770845
+CHE,Switzerland,2010,Goods & services,6.004817962820811
+CHE,Switzerland,2010,Income & profits,11.517185979169597
+CHE,Switzerland,2010,Other,0.09462233522782093
 CHE,Switzerland,2010,Payroll,0.0
-CHE,Switzerland,2010,Property,1.983028
-CHE,Switzerland,2010,Social security,6.128164
-CHE,Switzerland,2011,Goods & services,5.822812
-CHE,Switzerland,2011,Income & profits,11.903324
-CHE,Switzerland,2011,Other,0.094067
+CHE,Switzerland,2010,Property,1.947066188209598
+CHE,Switzerland,2010,Social security,6.0161066053612355
+CHE,Switzerland,2011,Goods & services,6.030092458845834
+CHE,Switzerland,2011,Income & profits,11.892565655974279
+CHE,Switzerland,2011,Other,0.09481685716625093
 CHE,Switzerland,2011,Payroll,0.0
-CHE,Switzerland,2011,Property,1.926337
-CHE,Switzerland,2011,Social security,6.433867
-CHE,Switzerland,2012,Goods & services,5.863363
-CHE,Switzerland,2012,Income & profits,11.846028
-CHE,Switzerland,2012,Other,0.094175
+CHE,Switzerland,2011,Property,1.897276069533818
+CHE,Switzerland,2011,Social security,6.333419665837312
+CHE,Switzerland,2012,Goods & services,6.056087996957622
+CHE,Switzerland,2012,Income & profits,11.57726437938827
+CHE,Switzerland,2012,Other,0.09425408650680862
 CHE,Switzerland,2012,Payroll,0.0
-CHE,Switzerland,2012,Property,1.794892
-CHE,Switzerland,2012,Social security,6.494557
-CHE,Switzerland,2013,Goods & services,5.821791
-CHE,Switzerland,2013,Income & profits,11.960446
-CHE,Switzerland,2013,Other,0.101435
+CHE,Switzerland,2012,Property,1.7666693859520244
+CHE,Switzerland,2012,Social security,6.3878135794657425
+CHE,Switzerland,2013,Goods & services,6.00279308824375
+CHE,Switzerland,2013,Income & profits,11.67807635904459
+CHE,Switzerland,2013,Other,0.09967554656198094
 CHE,Switzerland,2013,Payroll,0.0
-CHE,Switzerland,2013,Property,1.83734
-CHE,Switzerland,2013,Social security,6.525392
-CHE,Switzerland,2014,Goods & services,5.757684
-CHE,Switzerland,2014,Income & profits,11.914428
-CHE,Switzerland,2014,Other,0.113156
+CHE,Switzerland,2013,Property,1.8053456570338606
+CHE,Switzerland,2013,Social security,6.411712668138538
+CHE,Switzerland,2014,Goods & services,5.920250139029011
+CHE,Switzerland,2014,Income & profits,11.681695375947267
+CHE,Switzerland,2014,Other,0.11092541652582132
 CHE,Switzerland,2014,Payroll,0.0
-CHE,Switzerland,2014,Property,1.885055
-CHE,Switzerland,2014,Social security,6.518216
-CHE,Switzerland,2015,Goods & services,5.742088
-CHE,Switzerland,2015,Income & profits,12.523605
-CHE,Switzerland,2015,Other,0.119597
+CHE,Switzerland,2014,Property,1.8478456989407275
+CHE,Switzerland,2014,Social security,6.38946887534559
+CHE,Switzerland,2015,Goods & services,5.912275468714176
+CHE,Switzerland,2015,Income & profits,12.237154917782506
+CHE,Switzerland,2015,Other,0.11755622688659759
 CHE,Switzerland,2015,Payroll,0.0
-CHE,Switzerland,2015,Property,1.965071
-CHE,Switzerland,2015,Social security,6.605936
-CHE,Switzerland,2016,Goods & services,5.688229
-CHE,Switzerland,2016,Income & profits,12.539071
-CHE,Switzerland,2016,Other,0.131421
+CHE,Switzerland,2015,Property,1.9314550268016812
+CHE,Switzerland,2015,Social security,6.492838561351531
+CHE,Switzerland,2016,Goods & services,5.87018897316588
+CHE,Switzerland,2016,Income & profits,12.42336307772671
+CHE,Switzerland,2016,Other,0.12941081271223934
 CHE,Switzerland,2016,Payroll,0.0
-CHE,Switzerland,2016,Property,1.995875
-CHE,Switzerland,2016,Social security,6.58349
-CHE,Switzerland,2017,Goods & services,5.76348
-CHE,Switzerland,2017,Income & profits,13.127986
-CHE,Switzerland,2017,Other,0.141174
+CHE,Switzerland,2016,Property,1.9652744677821827
+CHE,Switzerland,2016,Social security,6.482462909216842
+CHE,Switzerland,2017,Goods & services,5.960607130581892
+CHE,Switzerland,2017,Income & profits,12.671862660646052
+CHE,Switzerland,2017,Other,0.13889081733779898
 CHE,Switzerland,2017,Payroll,0.0
-CHE,Switzerland,2017,Property,2.093613
-CHE,Switzerland,2017,Social security,6.58984
-CHE,Switzerland,2018,Goods & services,5.567962
-CHE,Switzerland,2018,Income & profits,12.952196
-CHE,Switzerland,2018,Other,0.144975
+CHE,Switzerland,2017,Property,2.059797583085774
+CHE,Switzerland,2017,Social security,6.482901884305309
+CHE,Switzerland,2018,Goods & services,5.7290389412140525
+CHE,Switzerland,2018,Income & profits,12.625086402420862
+CHE,Switzerland,2018,Other,0.14200049624974415
 CHE,Switzerland,2018,Payroll,0.0
-CHE,Switzerland,2018,Property,2.042253
-CHE,Switzerland,2018,Social security,6.475081
-CHE,Switzerland,2019,Goods & services,5.503898
-CHE,Switzerland,2019,Income & profits,13.325626
-CHE,Switzerland,2019,Other,0.141488
+CHE,Switzerland,2018,Property,2.0089762346960414
+CHE,Switzerland,2018,Social security,6.342177061830026
+CHE,Switzerland,2019,Goods & services,5.66409895542758
+CHE,Switzerland,2019,Income & profits,12.839746169608086
+CHE,Switzerland,2019,Other,0.13860293564272
 CHE,Switzerland,2019,Payroll,0.0
-CHE,Switzerland,2019,Property,2.122365
-CHE,Switzerland,2019,Social security,6.566992
-CHE,Switzerland,2020,Goods & services,5.582821
-CHE,Switzerland,2020,Income & profits,12.898719
-CHE,Switzerland,2020,Other,0.150698
+CHE,Switzerland,2019,Property,2.088275760908636
+CHE,Switzerland,2019,Social security,6.433108691734649
+CHE,Switzerland,2020,Goods & services,5.744673473603392
+CHE,Switzerland,2020,Income & profits,12.917090057983959
+CHE,Switzerland,2020,Other,0.14788864540115298
 CHE,Switzerland,2020,Payroll,0.0
-CHE,Switzerland,2020,Property,2.258104
-CHE,Switzerland,2020,Social security,7.021889
-CHE,Switzerland,2021,Goods & services,5.476667
-CHE,Switzerland,2021,Income & profits,13.338873
-CHE,Switzerland,2021,Other,0.141866
+CHE,Switzerland,2020,Property,2.2248109002824266
+CHE,Switzerland,2020,Social security,6.891141115351345
+CHE,Switzerland,2021,Goods & services,5.570862831549845
+CHE,Switzerland,2021,Income & profits,12.272167119498482
+CHE,Switzerland,2021,Other,0.13757935017235762
 CHE,Switzerland,2021,Payroll,0.0
-CHE,Switzerland,2021,Property,2.234635
-CHE,Switzerland,2021,Social security,6.777193
-CHE,Switzerland,2022,Goods & services,5.294694
-CHE,Switzerland,2022,Income & profits,12.487217
-CHE,Switzerland,2022,Other,0.132396
+CHE,Switzerland,2021,Property,2.167118918407428
+CHE,Switzerland,2021,Social security,6.573467115340358
+CHE,Switzerland,2022,Goods & services,5.399247813601697
+CHE,Switzerland,2022,Income & profits,11.990213298605061
+CHE,Switzerland,2022,Other,0.12777400765186506
 CHE,Switzerland,2022,Payroll,0.0
-CHE,Switzerland,2022,Property,2.123436
-CHE,Switzerland,2022,Social security,6.594154
-CHE,Switzerland,2023,Goods & services,5.219408
-CHE,Switzerland,2023,Income & profits,12.831509
-CHE,Switzerland,2023,Other,0.132456
+CHE,Switzerland,2022,Property,2.049305568876867
+CHE,Switzerland,2022,Social security,6.364756351222805
+CHE,Switzerland,2023,Goods & services,5.278545424602411
+CHE,Switzerland,2023,Income & profits,12.579120076434261
+CHE,Switzerland,2023,Other,0.13869012497324787
 CHE,Switzerland,2023,Payroll,0.0
-CHE,Switzerland,2023,Property,2.057536
-CHE,Switzerland,2023,Social security,6.657462
-CHE,Switzerland,2024,Goods & services,5.328882
-CHE,Switzerland,2024,Income & profits,12.961324
-CHE,Switzerland,2024,Other,0.13302
+CHE,Switzerland,2023,Property,2.008755520051539
+CHE,Switzerland,2023,Social security,6.4120660238188885
+CHE,Switzerland,2024,Goods & services,5.376895095595477
+CHE,Switzerland,2024,Income & profits,12.860010426614169
+CHE,Switzerland,2024,Other,0.12726167424463422
 CHE,Switzerland,2024,Payroll,0.0
-CHE,Switzerland,2024,Property,2.070535
-CHE,Switzerland,2024,Social security,6.675286
-DEU,Germany,2010,Goods & services,10.957954
-DEU,Germany,2010,Income & profits,9.858179
-DEU,Germany,2010,Other,0.003824
+CHE,Switzerland,2024,Property,2.040361953827218
+CHE,Switzerland,2024,Social security,6.461722627258561
+CHE,Switzerland,2025,Goods & services,5.4957612506301965
+CHE,Switzerland,2025,Income & profits,13.145850646689873
+CHE,Switzerland,2025,Other,0.129913089504559
+CHE,Switzerland,2025,Payroll,0.0
+CHE,Switzerland,2025,Property,2.0864174630401653
+CHE,Switzerland,2025,Social security,6.523901313552997
+DEU,Germany,2010,Goods & services,10.957954467242262
+DEU,Germany,2010,Income & profits,9.858178536742045
+DEU,Germany,2010,Other,0.003823711600376253
 DEU,Germany,2010,Payroll,0.0
-DEU,Germany,2010,Property,0.8034
-DEU,Germany,2010,Social security,13.548175
-DEU,Germany,2011,Goods & services,11.167275
-DEU,Germany,2011,Income & profits,10.341402
-DEU,Germany,2011,Other,0.00415
+DEU,Germany,2010,Property,0.8034000443550545
+DEU,Germany,2010,Social security,13.548174942453139
+DEU,Germany,2011,Goods & services,11.167275229257603
+DEU,Germany,2011,Income & profits,10.341401793287732
+DEU,Germany,2011,Other,0.004150117768692822
 DEU,Germany,2011,Payroll,0.0
-DEU,Germany,2011,Property,0.83836
-DEU,Germany,2011,Social security,13.526981
-DEU,Germany,2012,Goods & services,11.125647
-DEU,Germany,2012,Income & profits,10.925059
-DEU,Germany,2012,Other,0.004251
+DEU,Germany,2011,Property,0.8383601938177807
+DEU,Germany,2011,Social security,13.526981226177778
+DEU,Germany,2012,Goods & services,11.125646594838672
+DEU,Germany,2012,Income & profits,10.925059300963104
+DEU,Germany,2012,Other,0.004251093138235546
 DEU,Germany,2012,Payroll,0.0
-DEU,Germany,2012,Property,0.877904
-DEU,Germany,2012,Social security,13.689413
-DEU,Germany,2013,Goods & services,11.185566
-DEU,Germany,2013,Income & profits,11.160936
-DEU,Germany,2013,Other,0.004465
+DEU,Germany,2012,Property,0.8779043182532651
+DEU,Germany,2012,Social security,13.689412991912203
+DEU,Germany,2013,Goods & services,11.185565571711646
+DEU,Germany,2013,Income & profits,11.160936060952805
+DEU,Germany,2013,Other,0.00446540704976138
 DEU,Germany,2013,Payroll,0.0
-DEU,Germany,2013,Property,0.910664
-DEU,Germany,2013,Social security,13.688461
-DEU,Germany,2014,Goods & services,11.122578
-DEU,Germany,2014,Income & profits,11.162484
-DEU,Germany,2014,Other,0.005763
+DEU,Germany,2013,Property,0.9106639502107114
+DEU,Germany,2013,Social security,13.688461109095476
+DEU,Germany,2014,Goods & services,11.12257787814922
+DEU,Germany,2014,Income & profits,11.162484461227622
+DEU,Germany,2014,Other,0.0057631673295425985
 DEU,Germany,2014,Payroll,0.0
-DEU,Germany,2014,Property,0.943786
-DEU,Germany,2014,Social security,13.660147
-DEU,Germany,2015,Goods & services,11.099633
-DEU,Germany,2015,Income & profits,11.382656
-DEU,Germany,2015,Other,0.006997
+DEU,Germany,2014,Property,0.9437856637862001
+DEU,Germany,2014,Social security,13.660147362848345
+DEU,Germany,2015,Goods & services,11.099632980567081
+DEU,Germany,2015,Income & profits,11.382655821291014
+DEU,Germany,2015,Other,0.006997016549887755
 DEU,Germany,2015,Payroll,0.0
-DEU,Germany,2015,Property,1.050816
-DEU,Germany,2015,Social security,13.76216
-DEU,Germany,2016,Goods & services,10.98945
-DEU,Germany,2016,Income & profits,11.787582
-DEU,Germany,2016,Other,0.007261
+DEU,Germany,2015,Property,1.05081583269356
+DEU,Germany,2015,Social security,13.762159745775064
+DEU,Germany,2016,Goods & services,10.989449832718352
+DEU,Germany,2016,Income & profits,11.787582036861426
+DEU,Germany,2016,Other,0.007260868612704642
 DEU,Germany,2016,Payroll,0.0
-DEU,Germany,2016,Property,1.066096
-DEU,Germany,2016,Social security,13.938489
-DEU,Germany,2017,Goods & services,10.684706
-DEU,Germany,2017,Income & profits,12.029486
-DEU,Germany,2017,Other,0.007561
+DEU,Germany,2016,Property,1.0660958121688402
+DEU,Germany,2016,Social security,13.938489175985303
+DEU,Germany,2017,Goods & services,10.684705875293643
+DEU,Germany,2017,Income & profits,12.029485975560362
+DEU,Germany,2017,Other,0.007560506553939114
 DEU,Germany,2017,Payroll,0.0
-DEU,Germany,2017,Property,1.027869
-DEU,Germany,2017,Social security,14.015739
-DEU,Germany,2018,Goods & services,10.805497
-DEU,Germany,2018,Income & profits,12.342263
-DEU,Germany,2018,Other,0.007862
+DEU,Germany,2017,Property,1.0278688672141034
+DEU,Germany,2017,Social security,14.01573905451665
+DEU,Germany,2018,Goods & services,10.805496748717978
+DEU,Germany,2018,Income & profits,12.342262589435734
+DEU,Germany,2018,Other,0.007862482273014506
 DEU,Germany,2018,Payroll,0.0
-DEU,Germany,2018,Property,1.057271
-DEU,Germany,2018,Social security,14.200633
-DEU,Germany,2019,Goods & services,10.801096
-DEU,Germany,2019,Income & profits,12.355765
-DEU,Germany,2019,Other,0.009018
+DEU,Germany,2018,Property,1.057270903282732
+DEU,Germany,2018,Social security,14.200633075424502
+DEU,Germany,2019,Goods & services,10.801095757191966
+DEU,Germany,2019,Income & profits,12.355764881490861
+DEU,Germany,2019,Other,0.009018228695494844
 DEU,Germany,2019,Payroll,0.0
-DEU,Germany,2019,Property,1.093496
-DEU,Germany,2019,Social security,14.364738
-DEU,Germany,2020,Goods & services,10.345261
-DEU,Germany,2020,Income & profits,11.699384
-DEU,Germany,2020,Other,0.006028
+DEU,Germany,2019,Property,1.0934955672154876
+DEU,Germany,2019,Social security,14.364737877691333
+DEU,Germany,2020,Goods & services,10.345261278805582
+DEU,Germany,2020,Income & profits,11.724567626466362
+DEU,Germany,2020,Other,0.006027727546714889
 DEU,Germany,2020,Payroll,0.0
-DEU,Germany,2020,Property,1.229512
-DEU,Germany,2020,Social security,14.845568
-DEU,Germany,2021,Goods & services,10.765003
-DEU,Germany,2021,Income & profits,12.553159
-DEU,Germany,2021,Other,0.006952
+DEU,Germany,2020,Property,1.2295115222330413
+DEU,Germany,2020,Social security,14.845568461074791
+DEU,Germany,2021,Goods & services,10.76500268850785
+DEU,Germany,2021,Income & profits,12.57811608922587
+DEU,Germany,2021,Other,0.006952101109620513
 DEU,Germany,2021,Payroll,0.0
-DEU,Germany,2021,Property,1.216265
-DEU,Germany,2021,Social security,14.511805
-DEU,Germany,2022,Goods & services,10.60899
-DEU,Germany,2022,Income & profits,12.743151
-DEU,Germany,2022,Other,0.008974
+DEU,Germany,2021,Property,1.2162646577991167
+DEU,Germany,2021,Social security,14.511804993563876
+DEU,Germany,2022,Goods & services,10.57858469590589
+DEU,Germany,2022,Income & profits,12.743652538357994
+DEU,Germany,2022,Other,0.00897380301249063
 DEU,Germany,2022,Payroll,0.0
-DEU,Germany,2022,Property,1.083975
-DEU,Germany,2022,Social security,14.214755
-DEU,Germany,2023,Goods & services,9.957837
-DEU,Germany,2023,Income & profits,12.089536
-DEU,Germany,2023,Other,0.009646
+DEU,Germany,2022,Property,1.0839752443356003
+DEU,Germany,2022,Social security,14.214754636673776
+DEU,Germany,2023,Goods & services,9.969971393426887
+DEU,Germany,2023,Income & profits,12.10214466346393
+DEU,Germany,2023,Other,0.009646126973367683
 DEU,Germany,2023,Payroll,0.0
-DEU,Germany,2023,Property,0.91496
-DEU,Germany,2023,Social security,14.322792
-DEU,Germany,2024,Goods & services,9.977755
-DEU,Germany,2024,Income & profits,12.246146
-DEU,Germany,2024,Other,0.012774
+DEU,Germany,2023,Property,0.9149600290094824
+DEU,Germany,2023,Social security,14.321654488530115
+DEU,Germany,2024,Goods & services,9.986393992104356
+DEU,Germany,2024,Income & profits,12.246839317435787
+DEU,Germany,2024,Other,0.012774401301002318
 DEU,Germany,2024,Payroll,0.0
-DEU,Germany,2024,Property,0.924354
-DEU,Germany,2024,Social security,14.860463
-DNK,Denmark,2010,Goods & services,14.940688
-DNK,Denmark,2010,Income & profits,27.637635
-DNK,Denmark,2010,Other,0.011335
-DNK,Denmark,2010,Payroll,0.229467
-DNK,Denmark,2010,Property,1.849476
-DNK,Denmark,2010,Social security,0.125744
-DNK,Denmark,2011,Goods & services,15.066837
-DNK,Denmark,2011,Income & profits,27.515266
-DNK,Denmark,2011,Other,0.009418
-DNK,Denmark,2011,Payroll,0.25074
-DNK,Denmark,2011,Property,1.888453
-DNK,Denmark,2011,Social security,0.136379
-DNK,Denmark,2012,Goods & services,15.100543
-DNK,Denmark,2012,Income & profits,28.293781
-DNK,Denmark,2012,Other,0.036932
-DNK,Denmark,2012,Payroll,0.293037
-DNK,Denmark,2012,Property,1.778747
-DNK,Denmark,2012,Social security,0.123179
-DNK,Denmark,2013,Goods & services,14.758727
-DNK,Denmark,2013,Income & profits,28.864242
-DNK,Denmark,2013,Other,0.113673
-DNK,Denmark,2013,Payroll,0.316695
-DNK,Denmark,2013,Property,1.807855
-DNK,Denmark,2013,Social security,0.109173
-DNK,Denmark,2014,Goods & services,14.576197
-DNK,Denmark,2014,Income & profits,31.83256
-DNK,Denmark,2014,Other,0.117414
-DNK,Denmark,2014,Payroll,0.320296
-DNK,Denmark,2014,Property,1.832516
-DNK,Denmark,2014,Social security,0.0973
-DNK,Denmark,2015,Goods & services,14.573539
-DNK,Denmark,2015,Income & profits,29.455212
-DNK,Denmark,2015,Other,0.136957
-DNK,Denmark,2015,Payroll,0.29032
-DNK,Denmark,2015,Property,1.938738
-DNK,Denmark,2015,Social security,0.092281
-DNK,Denmark,2016,Goods & services,14.729092
-DNK,Denmark,2016,Income & profits,28.820212
-DNK,Denmark,2016,Other,0.047799
-DNK,Denmark,2016,Payroll,0.280873
-DNK,Denmark,2016,Property,1.840424
-DNK,Denmark,2016,Social security,0.080166
-DNK,Denmark,2017,Goods & services,14.41841
-DNK,Denmark,2017,Income & profits,28.874152
-DNK,Denmark,2017,Other,0.046575
-DNK,Denmark,2017,Payroll,0.252796
-DNK,Denmark,2017,Property,1.791653
-DNK,Denmark,2017,Social security,0.073393
-DNK,Denmark,2018,Goods & services,14.649072
-DNK,Denmark,2018,Income & profits,27.561972
-DNK,Denmark,2018,Other,0.039353
-DNK,Denmark,2018,Payroll,0.2818
-DNK,Denmark,2018,Property,1.835905
-DNK,Denmark,2018,Social security,0.076763
-DNK,Denmark,2019,Goods & services,14.19438
-DNK,Denmark,2019,Income & profits,30.53914
-DNK,Denmark,2019,Other,0.043983
-DNK,Denmark,2019,Payroll,0.284077
-DNK,Denmark,2019,Property,2.011107
-DNK,Denmark,2019,Social security,0.073497
-DNK,Denmark,2020,Goods & services,14.429718
-DNK,Denmark,2020,Income & profits,30.520574
-DNK,Denmark,2020,Other,0.051552
-DNK,Denmark,2020,Payroll,0.181828
-DNK,Denmark,2020,Property,1.960334
-DNK,Denmark,2020,Social security,0.092676
-DNK,Denmark,2021,Goods & services,13.678601
-DNK,Denmark,2021,Income & profits,31.537757
-DNK,Denmark,2021,Other,0.052439
-DNK,Denmark,2021,Payroll,0.260678
-DNK,Denmark,2021,Property,1.842902
-DNK,Denmark,2021,Social security,0.097656
-DNK,Denmark,2022,Goods & services,12.82292
-DNK,Denmark,2022,Income & profits,27.137426
-DNK,Denmark,2022,Other,0.048801
-DNK,Denmark,2022,Payroll,0.252533
-DNK,Denmark,2022,Property,1.710583
-DNK,Denmark,2022,Social security,0.082655
-DNK,Denmark,2023,Goods & services,12.40876
-DNK,Denmark,2023,Income & profits,29.317894
-DNK,Denmark,2023,Other,0.209995
-DNK,Denmark,2023,Payroll,0.262166
-DNK,Denmark,2023,Property,1.717168
-DNK,Denmark,2023,Social security,0.07559
-DNK,Denmark,2024,Goods & services,12.341525
-DNK,Denmark,2024,Income & profits,30.886489
-DNK,Denmark,2024,Other,0.201197
-DNK,Denmark,2024,Payroll,0.264965
-DNK,Denmark,2024,Property,1.412751
-DNK,Denmark,2024,Social security,0.070133
-FIN,Finland,2010,Goods & services,12.972304
-FIN,Finland,2010,Income & profits,14.405757
-FIN,Finland,2010,Other,0.036673
+DEU,Germany,2024,Property,0.9243538301258729
+DEU,Germany,2024,Social security,14.86547608322534
+DEU,Germany,2025,Goods & services,10.005883919003269
+DEU,Germany,2025,Income & profits,12.261147565556476
+DEU,Germany,2025,Other,0.014810472928379507
+DEU,Germany,2025,Payroll,0.0
+DEU,Germany,2025,Property,1.0475389334222258
+DEU,Germany,2025,Social security,15.61701727813934
+DNK,Denmark,2010,Goods & services,14.940687853114373
+DNK,Denmark,2010,Income & profits,27.63763493743706
+DNK,Denmark,2010,Other,0.01133545570242171
+DNK,Denmark,2010,Payroll,0.2294671324675149
+DNK,Denmark,2010,Property,1.8494762581767958
+DNK,Denmark,2010,Social security,0.12574357576272763
+DNK,Denmark,2011,Goods & services,15.066836879923365
+DNK,Denmark,2011,Income & profits,27.515265632792374
+DNK,Denmark,2011,Other,0.009418288891462897
+DNK,Denmark,2011,Payroll,0.25073962671987665
+DNK,Denmark,2011,Property,1.8884532860130803
+DNK,Denmark,2011,Social security,0.13637855425260173
+DNK,Denmark,2012,Goods & services,15.100542881966733
+DNK,Denmark,2012,Income & profits,28.29378069495686
+DNK,Denmark,2012,Other,0.03693200743788548
+DNK,Denmark,2012,Payroll,0.29303654020590864
+DNK,Denmark,2012,Property,1.7787466960513099
+DNK,Denmark,2012,Social security,0.12317888963369701
+DNK,Denmark,2013,Goods & services,14.758727067525731
+DNK,Denmark,2013,Income & profits,28.86424215418194
+DNK,Denmark,2013,Other,0.11367281030818317
+DNK,Denmark,2013,Payroll,0.31669466077043046
+DNK,Denmark,2013,Property,1.8078554578227255
+DNK,Denmark,2013,Social security,0.10917280950014628
+DNK,Denmark,2014,Goods & services,14.576197193495712
+DNK,Denmark,2014,Income & profits,31.832560428348494
+DNK,Denmark,2014,Other,0.11741380272791868
+DNK,Denmark,2014,Payroll,0.3202961277202572
+DNK,Denmark,2014,Property,1.8325157313665068
+DNK,Denmark,2014,Social security,0.09730029465233914
+DNK,Denmark,2015,Goods & services,14.573538724469728
+DNK,Denmark,2015,Income & profits,29.455212318007657
+DNK,Denmark,2015,Other,0.13695655103044066
+DNK,Denmark,2015,Payroll,0.2903203047755873
+DNK,Denmark,2015,Property,1.938737739467181
+DNK,Denmark,2015,Social security,0.09228127975383225
+DNK,Denmark,2016,Goods & services,14.729092190834011
+DNK,Denmark,2016,Income & profits,28.820212174019705
+DNK,Denmark,2016,Other,0.04779873035294632
+DNK,Denmark,2016,Payroll,0.280872857920658
+DNK,Denmark,2016,Property,1.8404242472076484
+DNK,Denmark,2016,Social security,0.08016577503793797
+DNK,Denmark,2017,Goods & services,14.418410053664932
+DNK,Denmark,2017,Income & profits,28.8741520330343
+DNK,Denmark,2017,Other,0.046574941805162834
+DNK,Denmark,2017,Payroll,0.25279625208858336
+DNK,Denmark,2017,Property,1.7916534221440412
+DNK,Denmark,2017,Social security,0.07339275493321894
+DNK,Denmark,2018,Goods & services,14.649071530332067
+DNK,Denmark,2018,Income & profits,27.561972065985906
+DNK,Denmark,2018,Other,0.03935294785760707
+DNK,Denmark,2018,Payroll,0.2817999119267745
+DNK,Denmark,2018,Property,1.8359053862155534
+DNK,Denmark,2018,Social security,0.07676254026545577
+DNK,Denmark,2019,Goods & services,14.194380223676633
+DNK,Denmark,2019,Income & profits,30.539140243592712
+DNK,Denmark,2019,Other,0.04398263001268363
+DNK,Denmark,2019,Payroll,0.28407691380379285
+DNK,Denmark,2019,Property,2.0111065310196694
+DNK,Denmark,2019,Social security,0.07349683268305827
+DNK,Denmark,2020,Goods & services,14.429717854551768
+DNK,Denmark,2020,Income & profits,30.520573990094835
+DNK,Denmark,2020,Other,0.05155179157961908
+DNK,Denmark,2020,Payroll,0.18182816333034896
+DNK,Denmark,2020,Property,1.9603335037980958
+DNK,Denmark,2020,Social security,0.09267631566114279
+DNK,Denmark,2021,Goods & services,13.678600974745109
+DNK,Denmark,2021,Income & profits,31.537757247060828
+DNK,Denmark,2021,Other,0.0524388323550594
+DNK,Denmark,2021,Payroll,0.26067845275136636
+DNK,Denmark,2021,Property,1.842901897649016
+DNK,Denmark,2021,Social security,0.09765552662193228
+DNK,Denmark,2022,Goods & services,12.822919768833572
+DNK,Denmark,2022,Income & profits,27.137425937263117
+DNK,Denmark,2022,Other,0.048801428268367156
+DNK,Denmark,2022,Payroll,0.25253335165086366
+DNK,Denmark,2022,Property,1.710583136753737
+DNK,Denmark,2022,Social security,0.0826554986130367
+DNK,Denmark,2023,Goods & services,12.410257445548702
+DNK,Denmark,2023,Income & profits,29.478925625685566
+DNK,Denmark,2023,Other,0.2104929916826721
+DNK,Denmark,2023,Payroll,0.2627881588878043
+DNK,Denmark,2023,Property,1.7212445935556417
+DNK,Denmark,2023,Social security,0.07576956711453808
+DNK,Denmark,2024,Goods & services,12.09695729172482
+DNK,Denmark,2024,Income & profits,29.98226482917318
+DNK,Denmark,2024,Other,0.19724308264267076
+DNK,Denmark,2024,Payroll,0.25975743012335967
+DNK,Denmark,2024,Property,1.3825838779985455
+DNK,Denmark,2024,Social security,0.06875439406001399
+DNK,Denmark,2025,Goods & services,12.046204136413667
+DNK,Denmark,2025,Income & profits,29.744011788447022
+DNK,Denmark,2025,Other,0.15284728030097056
+DNK,Denmark,2025,Payroll,0.29316304607552407
+DNK,Denmark,2025,Property,1.4200583212068512
+DNK,Denmark,2025,Social security,0.06824673072306373
+FIN,Finland,2010,Goods & services,12.97230357114384
+FIN,Finland,2010,Income & profits,14.405757200486855
+FIN,Finland,2010,Other,0.03667345214114496
 FIN,Finland,2010,Payroll,0.0
-FIN,Finland,2010,Property,1.109239
-FIN,Finland,2010,Social security,12.037396
-FIN,Finland,2011,Goods & services,13.877716
-FIN,Finland,2011,Income & profits,14.841011
-FIN,Finland,2011,Other,0.036933
+FIN,Finland,2010,Property,1.1092390524430367
+FIN,Finland,2010,Social security,12.03739629119784
+FIN,Finland,2011,Goods & services,13.877716222711289
+FIN,Finland,2011,Income & profits,14.841010852242546
+FIN,Finland,2011,Other,0.0369330398927424
 FIN,Finland,2011,Payroll,0.0
-FIN,Finland,2011,Property,1.081683
-FIN,Finland,2011,Social security,12.02904
-FIN,Finland,2012,Goods & services,14.158241
-FIN,Finland,2012,Income & profits,14.573456
-FIN,Finland,2012,Other,0.037429
+FIN,Finland,2011,Property,1.0816827300093597
+FIN,Finland,2011,Social security,12.02904049986087
+FIN,Finland,2012,Goods & services,14.158240924652407
+FIN,Finland,2012,Income & profits,14.57345616784278
+FIN,Finland,2012,Other,0.037429258701055006
 FIN,Finland,2012,Payroll,0.0
-FIN,Finland,2012,Property,1.178273
-FIN,Finland,2012,Social security,12.606673
-FIN,Finland,2013,Goods & services,14.543703
-FIN,Finland,2013,Income & profits,15.133884
-FIN,Finland,2013,Other,0.03145
+FIN,Finland,2012,Property,1.1782730639092118
+FIN,Finland,2012,Social security,12.606673387298006
+FIN,Finland,2013,Goods & services,14.543703346978088
+FIN,Finland,2013,Income & profits,15.133884037602519
+FIN,Finland,2013,Other,0.031450095087396865
 FIN,Finland,2013,Payroll,0.0
-FIN,Finland,2013,Property,1.277169
-FIN,Finland,2013,Social security,12.595763
-FIN,Finland,2014,Goods & services,14.448034
-FIN,Finland,2014,Income & profits,15.291832
-FIN,Finland,2014,Other,0.036919
+FIN,Finland,2013,Property,1.2771687051897571
+FIN,Finland,2013,Social security,12.595763082502446
+FIN,Finland,2014,Goods & services,14.448033810206216
+FIN,Finland,2014,Income & profits,15.29183162905929
+FIN,Finland,2014,Other,0.03691919069247771
 FIN,Finland,2014,Payroll,0.0
-FIN,Finland,2014,Property,1.320833
-FIN,Finland,2014,Social security,12.635593
-FIN,Finland,2015,Goods & services,14.222711
-FIN,Finland,2015,Income & profits,15.400681
-FIN,Finland,2015,Other,0.038536
+FIN,Finland,2014,Property,1.3208326249058804
+FIN,Finland,2014,Social security,12.635593014500499
+FIN,Finland,2015,Goods & services,14.222710664535281
+FIN,Finland,2015,Income & profits,15.40068128187562
+FIN,Finland,2015,Other,0.03853619547841973
 FIN,Finland,2015,Payroll,0.0
-FIN,Finland,2015,Property,1.435354
-FIN,Finland,2015,Social security,12.673651
-FIN,Finland,2016,Goods & services,14.549618
-FIN,Finland,2016,Income & profits,15.267225
-FIN,Finland,2016,Other,0.045893
+FIN,Finland,2015,Property,1.4353543426962014
+FIN,Finland,2015,Social security,12.673650757402754
+FIN,Finland,2016,Goods & services,14.549618249836591
+FIN,Finland,2016,Income & profits,15.267225114385976
+FIN,Finland,2016,Other,0.04589346226769332
 FIN,Finland,2016,Payroll,0.0
-FIN,Finland,2016,Property,1.421307
-FIN,Finland,2016,Social security,12.808448
-FIN,Finland,2017,Goods & services,14.267977
-FIN,Finland,2017,Income & profits,15.310673
-FIN,Finland,2017,Other,0.027147
+FIN,Finland,2016,Property,1.421306619320684
+FIN,Finland,2016,Social security,12.808448105619863
+FIN,Finland,2017,Goods & services,14.267976823048784
+FIN,Finland,2017,Income & profits,15.310672612213294
+FIN,Finland,2017,Other,0.027146582645768247
 FIN,Finland,2017,Payroll,0.0
-FIN,Finland,2017,Property,1.539345
-FIN,Finland,2017,Social security,12.015701
-FIN,Finland,2018,Goods & services,14.408055
-FIN,Finland,2018,Income & profits,14.878937
-FIN,Finland,2018,Other,0.018973
+FIN,Finland,2017,Property,1.5393447437985635
+FIN,Finland,2017,Social security,12.015700515340043
+FIN,Finland,2018,Goods & services,14.408055022530778
+FIN,Finland,2018,Income & profits,14.878937495957398
+FIN,Finland,2018,Other,0.018973286475065222
 FIN,Finland,2018,Payroll,0.0
-FIN,Finland,2018,Property,1.444126
-FIN,Finland,2018,Social security,11.921692
-FIN,Finland,2019,Goods & services,14.315901
-FIN,Finland,2019,Income & profits,14.870995
-FIN,Finland,2019,Other,0.021382
+FIN,Finland,2018,Property,1.4441258273862143
+FIN,Finland,2018,Social security,11.92169207218473
+FIN,Finland,2019,Goods & services,14.315900686740623
+FIN,Finland,2019,Income & profits,14.870995061169387
+FIN,Finland,2019,Other,0.021382034060322488
 FIN,Finland,2019,Payroll,0.0
-FIN,Finland,2019,Property,1.457752
-FIN,Finland,2019,Social security,11.862836
-FIN,Finland,2020,Goods & services,14.247822
-FIN,Finland,2020,Income & profits,14.790153
-FIN,Finland,2020,Other,0.030882
+FIN,Finland,2019,Property,1.4577516162302215
+FIN,Finland,2019,Social security,11.862836347780881
+FIN,Finland,2020,Goods & services,14.2478224267832
+FIN,Finland,2020,Income & profits,14.790153434833558
+FIN,Finland,2020,Other,0.030881562860901823
 FIN,Finland,2020,Payroll,0.0
-FIN,Finland,2020,Property,1.509812
-FIN,Finland,2020,Social security,11.559857
-FIN,Finland,2021,Goods & services,14.116592
-FIN,Finland,2021,Income & profits,15.723738
-FIN,Finland,2021,Other,0.043415
+FIN,Finland,2020,Property,1.5098122993227208
+FIN,Finland,2020,Social security,11.55985735256169
+FIN,Finland,2021,Goods & services,14.116592432988694
+FIN,Finland,2021,Income & profits,15.72373816147031
+FIN,Finland,2021,Other,0.04341464198999855
 FIN,Finland,2021,Payroll,0.0
-FIN,Finland,2021,Property,1.522728
-FIN,Finland,2021,Social security,12.134392
-FIN,Finland,2022,Goods & services,13.906476
-FIN,Finland,2022,Income & profits,16.029459
-FIN,Finland,2022,Other,0.03269
+FIN,Finland,2021,Property,1.5227283690566158
+FIN,Finland,2021,Social security,12.134392436204596
+FIN,Finland,2022,Goods & services,13.930868863134203
+FIN,Finland,2022,Income & profits,16.057575403980138
+FIN,Finland,2022,Other,0.0327475166466543
 FIN,Finland,2022,Payroll,0.0
-FIN,Finland,2022,Property,1.451895
-FIN,Finland,2022,Social security,12.006688
-FIN,Finland,2023,Goods & services,13.292383
-FIN,Finland,2023,Income & profits,15.602826
-FIN,Finland,2023,Other,0.028954
+FIN,Finland,2022,Property,1.4544414289962322
+FIN,Finland,2022,Social security,12.027748815255073
+FIN,Finland,2023,Goods & services,13.297889893119693
+FIN,Finland,2023,Income & profits,15.609291070086348
+FIN,Finland,2023,Other,0.028965845967697582
 FIN,Finland,2023,Payroll,0.0
-FIN,Finland,2023,Property,1.405178
-FIN,Finland,2023,Social security,12.428532
-FIN,Finland,2024,Goods & services,13.288738
-FIN,Finland,2024,Income & profits,15.650649
-FIN,Finland,2024,Other,0.037324
+FIN,Finland,2023,Property,1.4130932956899556
+FIN,Finland,2023,Social security,12.433681045703706
+FIN,Finland,2024,Goods & services,13.296710857465662
+FIN,Finland,2024,Income & profits,15.622250145753592
+FIN,Finland,2024,Other,0.03729843455211098
 FIN,Finland,2024,Payroll,0.0
-FIN,Finland,2024,Property,1.485706
-FIN,Finland,2024,Social security,11.754837
-FRA,France,2010,Goods & services,11.174814
-FRA,France,2010,Income & profits,9.583943
-FRA,France,2010,Other,0.48734
-FRA,France,2010,Payroll,1.422427
-FRA,France,2010,Property,3.546616
-FRA,France,2010,Social security,16.022854
-FRA,France,2011,Goods & services,11.441695
-FRA,France,2011,Income & profits,10.048206
-FRA,France,2011,Other,0.620723
-FRA,France,2011,Payroll,1.425734
-FRA,France,2011,Property,3.653019
-FRA,France,2011,Social security,16.129538
-FRA,France,2012,Goods & services,11.636167
-FRA,France,2012,Income & profits,10.628628
-FRA,France,2012,Other,0.52106
-FRA,France,2012,Payroll,1.501489
-FRA,France,2012,Property,3.792384
-FRA,France,2012,Social security,16.381082
-FRA,France,2013,Goods & services,11.649056
-FRA,France,2013,Income & profits,11.009726
-FRA,France,2013,Other,0.529504
-FRA,France,2013,Payroll,1.651094
-FRA,France,2013,Property,3.851524
-FRA,France,2013,Social security,16.638392
-FRA,France,2014,Goods & services,11.755633
-FRA,France,2014,Income & profits,10.717377
-FRA,France,2014,Other,0.538112
-FRA,France,2014,Payroll,1.670114
-FRA,France,2014,Property,3.912288
-FRA,France,2014,Social security,16.812711
-FRA,France,2015,Goods & services,11.855384
-FRA,France,2015,Income & profits,10.606578
-FRA,France,2015,Other,0.549313
-FRA,France,2015,Payroll,1.643022
-FRA,France,2015,Property,4.076789
-FRA,France,2015,Social security,16.631814
-FRA,France,2016,Goods & services,12.004453
-FRA,France,2016,Income & profits,10.456935
-FRA,France,2016,Other,0.537321
-FRA,France,2016,Payroll,1.631201
-FRA,France,2016,Property,4.146828
-FRA,France,2016,Social security,16.619916
-FRA,France,2017,Goods & services,12.219602
-FRA,France,2017,Income & profits,10.815887
-FRA,France,2017,Other,0.548285
-FRA,France,2017,Payroll,1.634161
-FRA,France,2017,Property,4.288613
-FRA,France,2017,Social security,16.732175
-FRA,France,2018,Goods & services,12.395595
-FRA,France,2018,Income & profits,11.415834
-FRA,France,2018,Other,0.58357
-FRA,France,2018,Payroll,1.594759
-FRA,France,2018,Property,4.034386
-FRA,France,2018,Social security,15.997531
-FRA,France,2019,Goods & services,12.410717
-FRA,France,2019,Income & profits,11.41471
-FRA,France,2019,Other,0.601305
-FRA,France,2019,Payroll,1.868118
-FRA,France,2019,Property,3.935636
-FRA,France,2019,Social security,14.793069
-FRA,France,2020,Goods & services,12.211097
-FRA,France,2020,Income & profits,11.727563
-FRA,France,2020,Other,0.669925
-FRA,France,2020,Payroll,1.934573
-FRA,France,2020,Property,4.001278
-FRA,France,2020,Social security,14.694997
-FRA,France,2021,Goods & services,12.193991
-FRA,France,2021,Income & profits,11.74128
-FRA,France,2021,Other,0.640028
-FRA,France,2021,Payroll,1.878772
-FRA,France,2021,Property,3.886694
-FRA,France,2021,Social security,14.718561
-FRA,France,2022,Goods & services,11.989455
-FRA,France,2022,Income & profits,12.542079
-FRA,France,2022,Other,0.821462
-FRA,France,2022,Payroll,1.956756
-FRA,France,2022,Property,3.716323
-FRA,France,2022,Social security,14.829852
-FRA,France,2023,Goods & services,11.293353
-FRA,France,2023,Income & profits,11.754389
-FRA,France,2023,Other,0.862777
-FRA,France,2023,Payroll,1.943961
-FRA,France,2023,Property,3.453898
-FRA,France,2023,Social security,14.546595
-FRA,France,2024,Goods & services,11.066231
-FRA,France,2024,Income & profits,11.540843
-FRA,France,2024,Other,0.80098
-FRA,France,2024,Payroll,1.977944
-FRA,France,2024,Property,3.396547
-FRA,France,2024,Social security,14.679665
-GBR,United Kingdom,2010,Goods & services,10.169202
-GBR,United Kingdom,2010,Income & profits,11.984156
+FIN,Finland,2024,Property,1.4926616235320531
+FIN,Finland,2024,Social security,11.767475040829112
+FIN,Finland,2025,Goods & services,13.349279410042477
+FIN,Finland,2025,Income & profits,15.516549969302618
+FIN,Finland,2025,Other,0.05145803685814971
+FIN,Finland,2025,Payroll,0.0
+FIN,Finland,2025,Property,1.4266297115155986
+FIN,Finland,2025,Social security,12.025920655255995
+FRA,France,2010,Goods & services,11.17481416856059
+FRA,France,2010,Income & profits,9.583943159043464
+FRA,France,2010,Other,0.4873403988373183
+FRA,France,2010,Payroll,1.4224273087017116
+FRA,France,2010,Property,3.5466157374865803
+FRA,France,2010,Social security,16.022854180566153
+FRA,France,2011,Goods & services,11.441694889886795
+FRA,France,2011,Income & profits,10.048206372039278
+FRA,France,2011,Other,0.6207229471257888
+FRA,France,2011,Payroll,1.4257343869833077
+FRA,France,2011,Property,3.653019138184268
+FRA,France,2011,Social security,16.129538223725586
+FRA,France,2012,Goods & services,11.636167442434507
+FRA,France,2012,Income & profits,10.628628127890677
+FRA,France,2012,Other,0.5210601291353817
+FRA,France,2012,Payroll,1.501489106018345
+FRA,France,2012,Property,3.7923837757956798
+FRA,France,2012,Social security,16.381082283440293
+FRA,France,2013,Goods & services,11.649056476684835
+FRA,France,2013,Income & profits,11.009726138260822
+FRA,France,2013,Other,0.5295043128444388
+FRA,France,2013,Payroll,1.6510935659275705
+FRA,France,2013,Property,3.8515243472456153
+FRA,France,2013,Social security,16.638391678166723
+FRA,France,2014,Goods & services,11.755633218501865
+FRA,France,2014,Income & profits,10.717377269636149
+FRA,France,2014,Other,0.5381115855909444
+FRA,France,2014,Payroll,1.6701140094296272
+FRA,France,2014,Property,3.9122876014756427
+FRA,France,2014,Social security,16.812710727605477
+FRA,France,2015,Goods & services,11.85538350532815
+FRA,France,2015,Income & profits,10.606578338294112
+FRA,France,2015,Other,0.5493129496110569
+FRA,France,2015,Payroll,1.6430222789840343
+FRA,France,2015,Property,4.0767887764054045
+FRA,France,2015,Social security,16.631813860362417
+FRA,France,2016,Goods & services,12.004452532447521
+FRA,France,2016,Income & profits,10.456934732113158
+FRA,France,2016,Other,0.5373212029644695
+FRA,France,2016,Payroll,1.6312005023563287
+FRA,France,2016,Property,4.146827683297509
+FRA,France,2016,Social security,16.61991554875592
+FRA,France,2017,Goods & services,12.219601939479348
+FRA,France,2017,Income & profits,10.81588670590643
+FRA,France,2017,Other,0.5482852361225747
+FRA,France,2017,Payroll,1.6341612313401457
+FRA,France,2017,Property,4.288613013626986
+FRA,France,2017,Social security,16.73217494159635
+FRA,France,2018,Goods & services,12.395595310926623
+FRA,France,2018,Income & profits,11.41583354548225
+FRA,France,2018,Other,0.5835699773035814
+FRA,France,2018,Payroll,1.5947589982046504
+FRA,France,2018,Property,4.03438575177459
+FRA,France,2018,Social security,15.997530869178625
+FRA,France,2019,Goods & services,12.410717061154095
+FRA,France,2019,Income & profits,11.414710251940749
+FRA,France,2019,Other,0.6013052192662648
+FRA,France,2019,Payroll,1.8681182266818346
+FRA,France,2019,Property,3.935636347591414
+FRA,France,2019,Social security,14.79306927845568
+FRA,France,2020,Goods & services,12.211097068121134
+FRA,France,2020,Income & profits,11.727563428765736
+FRA,France,2020,Other,0.6699247089053065
+FRA,France,2020,Payroll,1.9345727821378662
+FRA,France,2020,Property,4.00127759495633
+FRA,France,2020,Social security,14.694997061075812
+FRA,France,2021,Goods & services,12.193990883318435
+FRA,France,2021,Income & profits,11.741280282380826
+FRA,France,2021,Other,0.6400276685592928
+FRA,France,2021,Payroll,1.8787722827672537
+FRA,France,2021,Property,3.8866939676256025
+FRA,France,2021,Social security,14.718561243465228
+FRA,France,2022,Goods & services,11.989454978297642
+FRA,France,2022,Income & profits,12.542078987895316
+FRA,France,2022,Other,0.8214619945544781
+FRA,France,2022,Payroll,1.9567559563975427
+FRA,France,2022,Property,3.716322783485944
+FRA,France,2022,Social security,14.829851598009977
+FRA,France,2023,Goods & services,11.273166578561764
+FRA,France,2023,Income & profits,11.72582506679167
+FRA,France,2023,Other,0.8648226978193159
+FRA,France,2023,Payroll,1.936565950049375
+FRA,France,2023,Property,3.449113622113267
+FRA,France,2023,Social security,14.54997806361145
+FRA,France,2024,Goods & services,11.058225934527178
+FRA,France,2024,Income & profits,11.488549473516645
+FRA,France,2024,Other,0.8031249119371041
+FRA,France,2024,Payroll,1.9730260923520229
+FRA,France,2024,Property,3.37574884999381
+FRA,France,2024,Social security,14.647785237172394
+FRA,France,2025,Goods & services,11.068122804960618
+FRA,France,2025,Income & profits,11.964356755502296
+FRA,France,2025,Other,0.887310869053166
+FRA,France,2025,Payroll,1.9987182120289697
+FRA,France,2025,Property,3.521332777641501
+FRA,France,2025,Social security,14.799853332088178
+GBR,United Kingdom,2010,Goods & services,10.123347685010698
+GBR,United Kingdom,2010,Income & profits,11.930056387205038
 GBR,United Kingdom,2010,Other,0.0
 GBR,United Kingdom,2010,Payroll,0.0
-GBR,United Kingdom,2010,Property,3.839973
-GBR,United Kingdom,2010,Social security,6.051774
-GBR,United Kingdom,2011,Goods & services,11.028636
-GBR,United Kingdom,2011,Income & profits,11.919355
+GBR,United Kingdom,2010,Property,3.823648271888474
+GBR,United Kingdom,2010,Social security,6.024486350434667
+GBR,United Kingdom,2011,Goods & services,10.980062217617945
+GBR,United Kingdom,2011,Income & profits,11.866798008317641
 GBR,United Kingdom,2011,Other,0.0
 GBR,United Kingdom,2011,Payroll,0.0
-GBR,United Kingdom,2011,Property,3.813568
-GBR,United Kingdom,2011,Social security,6.101384
-GBR,United Kingdom,2012,Goods & services,10.916751
-GBR,United Kingdom,2012,Income & profits,11.322069
+GBR,United Kingdom,2011,Property,3.7979095119899156
+GBR,United Kingdom,2011,Social security,6.074511436005378
+GBR,United Kingdom,2012,Goods & services,10.8660702047037
+GBR,United Kingdom,2012,Income & profits,11.269622955808998
 GBR,United Kingdom,2012,Other,0.0
 GBR,United Kingdom,2012,Payroll,0.0
-GBR,United Kingdom,2012,Property,3.811602
-GBR,United Kingdom,2012,Social security,6.087302
-GBR,United Kingdom,2013,Goods & services,10.875168
-GBR,United Kingdom,2013,Income & profits,11.263691
+GBR,United Kingdom,2012,Property,3.794371635608361
+GBR,United Kingdom,2012,Social security,6.059041370545993
+GBR,United Kingdom,2013,Goods & services,10.828295339706843
+GBR,United Kingdom,2013,Income & profits,11.21503215074631
 GBR,United Kingdom,2013,Other,0.0
 GBR,United Kingdom,2013,Payroll,0.0
-GBR,United Kingdom,2013,Property,3.929748
-GBR,United Kingdom,2013,Social security,5.955278
-GBR,United Kingdom,2014,Goods & services,10.832348
-GBR,United Kingdom,2014,Income & profits,11.013447
+GBR,United Kingdom,2013,Property,3.9131460332507584
+GBR,United Kingdom,2013,Social security,5.929610434907036
+GBR,United Kingdom,2014,Goods & services,10.759834587155865
+GBR,United Kingdom,2014,Income & profits,10.939721588466753
 GBR,United Kingdom,2014,Other,0.0
 GBR,United Kingdom,2014,Payroll,0.0
-GBR,United Kingdom,2014,Property,4.004963
-GBR,United Kingdom,2014,Social security,5.858748
-GBR,United Kingdom,2015,Goods & services,10.880476
-GBR,United Kingdom,2015,Income & profits,11.100073
+GBR,United Kingdom,2014,Property,3.9783132967052897
+GBR,United Kingdom,2014,Social security,5.819528485930628
+GBR,United Kingdom,2015,Goods & services,10.815211077086497
+GBR,United Kingdom,2015,Income & profits,11.033438263232775
 GBR,United Kingdom,2015,Other,0.0
 GBR,United Kingdom,2015,Payroll,0.0
-GBR,United Kingdom,2015,Property,3.986483
-GBR,United Kingdom,2015,Social security,5.957523
-GBR,United Kingdom,2016,Goods & services,10.829942
-GBR,United Kingdom,2016,Income & profits,11.435293
+GBR,United Kingdom,2015,Property,3.9623115160870035
+GBR,United Kingdom,2015,Social security,5.921786956124845
+GBR,United Kingdom,2016,Goods & services,10.759120191744127
+GBR,United Kingdom,2016,Income & profits,11.360362448892756
 GBR,United Kingdom,2016,Other,0.0
 GBR,United Kingdom,2016,Payroll,0.0
-GBR,United Kingdom,2016,Property,4.077484
-GBR,United Kingdom,2016,Social security,6.123732
-GBR,United Kingdom,2017,Goods & services,10.735555
-GBR,United Kingdom,2017,Income & profits,11.552587
+GBR,United Kingdom,2016,Property,4.050918940219628
+GBR,United Kingdom,2016,Social security,6.083686036448343
+GBR,United Kingdom,2017,Goods & services,10.660101791798866
+GBR,United Kingdom,2017,Income & profits,11.471391697370139
 GBR,United Kingdom,2017,Other,0.0
-GBR,United Kingdom,2017,Payroll,0.088452
-GBR,United Kingdom,2017,Property,4.107887
-GBR,United Kingdom,2017,Social security,6.264112
-GBR,United Kingdom,2018,Goods & services,10.74063
-GBR,United Kingdom,2018,Income & profits,11.513173
+GBR,United Kingdom,2017,Payroll,0.0878304728826991
+GBR,United Kingdom,2017,Property,4.079777915738057
+GBR,United Kingdom,2017,Social security,6.22008542729382
+GBR,United Kingdom,2018,Goods & services,10.650735255178422
+GBR,United Kingdom,2018,Income & profits,11.411126693550116
 GBR,United Kingdom,2018,Other,0.0
-GBR,United Kingdom,2018,Payroll,0.120987
-GBR,United Kingdom,2018,Property,4.096308
-GBR,United Kingdom,2018,Social security,6.289911
-GBR,United Kingdom,2019,Goods & services,10.703422
-GBR,United Kingdom,2019,Income & profits,11.208027
+GBR,United Kingdom,2018,Payroll,0.11991384991151517
+GBR,United Kingdom,2018,Property,4.060170596331943
+GBR,United Kingdom,2018,Social security,6.234138699432066
+GBR,United Kingdom,2019,Goods & services,10.619091941671428
+GBR,United Kingdom,2019,Income & profits,11.113527767256514
 GBR,United Kingdom,2019,Other,0.0
-GBR,United Kingdom,2019,Payroll,0.123729
-GBR,United Kingdom,2019,Property,4.034028
-GBR,United Kingdom,2019,Social security,6.443916
-GBR,United Kingdom,2020,Goods & services,10.264057
-GBR,United Kingdom,2020,Income & profits,11.805136
+GBR,United Kingdom,2019,Payroll,0.12268299362483417
+GBR,United Kingdom,2019,Property,3.99780555455687
+GBR,United Kingdom,2019,Social security,6.38945813975475
+GBR,United Kingdom,2020,Goods & services,10.169057569938628
+GBR,United Kingdom,2020,Income & profits,11.687435019175703
 GBR,United Kingdom,2020,Other,0.0
-GBR,United Kingdom,2020,Payroll,0.137771
-GBR,United Kingdom,2020,Property,3.807489
-GBR,United Kingdom,2020,Social security,6.827143
-GBR,United Kingdom,2021,Goods & services,10.418876
-GBR,United Kingdom,2021,Income & profits,12.914856
+GBR,United Kingdom,2020,Payroll,0.13639444256184347
+GBR,United Kingdom,2020,Property,3.7696261154410937
+GBR,United Kingdom,2020,Social security,6.758914115742311
+GBR,United Kingdom,2021,Goods & services,10.256336291446157
+GBR,United Kingdom,2021,Income & profits,12.696687058205017
 GBR,United Kingdom,2021,Other,0.0
-GBR,United Kingdom,2021,Payroll,0.137744
-GBR,United Kingdom,2021,Property,3.921502
-GBR,United Kingdom,2021,Social security,6.83504
-GBR,United Kingdom,2022,Goods & services,10.695417
-GBR,United Kingdom,2022,Income & profits,13.277123
+GBR,United Kingdom,2021,Payroll,0.13553472496094982
+GBR,United Kingdom,2021,Property,3.85826202117235
+GBR,United Kingdom,2021,Social security,6.725415602509545
+GBR,United Kingdom,2022,Goods & services,10.469986040018615
+GBR,United Kingdom,2022,Income & profits,12.985946161742056
 GBR,United Kingdom,2022,Other,0.0
-GBR,United Kingdom,2022,Payroll,0.139327
-GBR,United Kingdom,2022,Property,3.987012
-GBR,United Kingdom,2022,Social security,7.063015
-GBR,United Kingdom,2023,Goods & services,10.553061
-GBR,United Kingdom,2023,Income & profits,13.922632
+GBR,United Kingdom,2022,Payroll,0.13638394249557043
+GBR,United Kingdom,2022,Property,3.902944227104061
+GBR,United Kingdom,2022,Social security,6.913735994008404
+GBR,United Kingdom,2023,Goods & services,10.40344979441632
+GBR,United Kingdom,2023,Income & profits,13.673069488638031
 GBR,United Kingdom,2023,Other,0.0
-GBR,United Kingdom,2023,Payroll,0.139939
-GBR,United Kingdom,2023,Property,3.67651
-GBR,United Kingdom,2023,Social security,6.673171
-GBR,United Kingdom,2024,Goods & services,10.171383
-GBR,United Kingdom,2024,Income & profits,14.246279
+GBR,United Kingdom,2023,Payroll,0.13785515688745292
+GBR,United Kingdom,2023,Property,3.6224222103043275
+GBR,United Kingdom,2023,Social security,6.573772493208979
+GBR,United Kingdom,2024,Goods & services,10.03271684772342
+GBR,United Kingdom,2024,Income & profits,13.963145656748162
 GBR,United Kingdom,2024,Other,0.0
-GBR,United Kingdom,2024,Payroll,0.141004
-GBR,United Kingdom,2024,Property,3.737756
-GBR,United Kingdom,2024,Social security,6.070385
-ISR,Israel,2010,Goods & services,11.801172
-ISR,Israel,2010,Income & profits,8.73343
+GBR,United Kingdom,2024,Payroll,0.13908812166681545
+GBR,United Kingdom,2024,Property,3.719500085459617
+GBR,United Kingdom,2024,Social security,5.995182430333113
+GBR,United Kingdom,2025,Goods & services,9.962437365394516
+GBR,United Kingdom,2025,Income & profits,14.272372492669092
+GBR,United Kingdom,2025,Other,0.0
+GBR,United Kingdom,2025,Payroll,0.1412718953309078
+GBR,United Kingdom,2025,Property,3.7782486108483364
+GBR,United Kingdom,2025,Social security,6.492244548704525
+ISR,Israel,2010,Goods & services,11.88293555643214
+ISR,Israel,2010,Income & profits,8.794363696632937
 ISR,Israel,2010,Other,0.0
-ISR,Israel,2010,Payroll,1.147122
-ISR,Israel,2010,Property,3.350957
-ISR,Israel,2010,Social security,5.059705
-ISR,Israel,2011,Goods & services,11.707
-ISR,Israel,2011,Income & profits,8.990196
+ISR,Israel,2010,Payroll,1.1551253167330566
+ISR,Israel,2010,Property,3.3807979299844373
+ISR,Israel,2010,Social security,5.095006882447792
+ISR,Israel,2011,Goods & services,11.7836486480426
+ISR,Israel,2011,Income & profits,9.04935545600867
 ISR,Israel,2011,Other,0.0
-ISR,Israel,2011,Payroll,1.140431
-ISR,Israel,2011,Property,3.388727
-ISR,Israel,2011,Social security,5.082888
-ISR,Israel,2012,Goods & services,11.341471
-ISR,Israel,2012,Income & profits,8.901542
+ISR,Israel,2011,Payroll,1.1479358338463583
+ISR,Israel,2011,Property,3.417283866825336
+ISR,Israel,2011,Social security,5.116335964338566
+ISR,Israel,2012,Goods & services,11.418588408222114
+ISR,Israel,2012,Income & profits,8.962067672654818
 ISR,Israel,2012,Other,0.0
-ISR,Israel,2012,Payroll,1.171779
-ISR,Israel,2012,Property,3.105611
-ISR,Israel,2012,Social security,4.94854
-ISR,Israel,2013,Goods & services,11.607055
-ISR,Israel,2013,Income & profits,9.416115
+ISR,Israel,2012,Payroll,1.1797460480039306
+ISR,Israel,2012,Property,3.1326742651840505
+ISR,Israel,2012,Social security,4.982187105475218
+ISR,Israel,2013,Goods & services,11.680960044442434
+ISR,Israel,2013,Income & profits,9.476315467803488
 ISR,Israel,2013,Other,0.0
-ISR,Israel,2013,Payroll,1.185786
-ISR,Israel,2013,Property,3.167561
-ISR,Israel,2013,Social security,4.951495
-ISR,Israel,2014,Goods & services,11.937513
-ISR,Israel,2014,Income & profits,9.349015
+ISR,Israel,2013,Payroll,1.193367130115682
+ISR,Israel,2013,Property,3.193134798334732
+ISR,Israel,2013,Social security,4.983151411595709
+ISR,Israel,2014,Goods & services,12.018996238552699
+ISR,Israel,2014,Income & profits,9.413149859661221
 ISR,Israel,2014,Other,0.0
-ISR,Israel,2014,Payroll,1.17376
-ISR,Israel,2014,Property,3.201737
-ISR,Israel,2014,Social security,4.979942
-ISR,Israel,2015,Goods & services,11.712848
-ISR,Israel,2015,Income & profits,9.662796
+ISR,Israel,2014,Payroll,1.181811522608747
+ISR,Israel,2014,Property,3.229653103622009
+ISR,Israel,2014,Social security,5.014104627874444
+ISR,Israel,2015,Goods & services,11.804187635745263
+ISR,Israel,2015,Income & profits,9.731839061940061
 ISR,Israel,2015,Other,0.0
-ISR,Israel,2015,Payroll,1.166562
-ISR,Israel,2015,Property,3.442803
-ISR,Israel,2015,Social security,5.049561
-ISR,Israel,2016,Goods & services,11.645021
-ISR,Israel,2016,Income & profits,9.751976
+ISR,Israel,2015,Payroll,1.1748973949980281
+ISR,Israel,2015,Property,3.465568021944966
+ISR,Israel,2015,Social security,5.085641396211861
+ISR,Israel,2016,Goods & services,11.744234694211627
+ISR,Israel,2016,Income & profits,9.827286321092606
 ISR,Israel,2016,Other,0.0
-ISR,Israel,2016,Payroll,1.131477
-ISR,Israel,2016,Property,3.337887
-ISR,Israel,2016,Social security,5.131822
-ISR,Israel,2017,Goods & services,11.094799
-ISR,Israel,2017,Income & profits,11.422546
+ISR,Israel,2016,Payroll,1.140215261883158
+ISR,Israel,2016,Property,3.3603593488237977
+ISR,Israel,2016,Social security,5.171452432933297
+ISR,Israel,2017,Goods & services,11.191541036698686
+ISR,Israel,2017,Income & profits,11.514959125887549
 ISR,Israel,2017,Other,0.0
-ISR,Israel,2017,Payroll,1.147819
-ISR,Israel,2017,Property,3.351062
-ISR,Israel,2017,Social security,5.180314
-ISR,Israel,2018,Goods & services,11.064448
-ISR,Israel,2018,Income & profits,10.000895
+ISR,Israel,2017,Payroll,1.157105648277229
+ISR,Israel,2017,Property,3.377013141059695
+ISR,Israel,2017,Social security,5.2222251477575465
+ISR,Israel,2018,Goods & services,11.142927850178108
+ISR,Israel,2018,Income & profits,10.066903092060924
 ISR,Israel,2018,Other,0.0
-ISR,Israel,2018,Payroll,1.161991
-ISR,Israel,2018,Property,3.306296
-ISR,Israel,2018,Social security,5.227886
-ISR,Israel,2019,Goods & services,10.763256
-ISR,Israel,2019,Income & profits,9.821082
+ISR,Israel,2018,Payroll,1.1696605257750714
+ISR,Israel,2018,Property,3.328305369581436
+ISR,Israel,2018,Social security,5.262391063257178
+ISR,Israel,2019,Goods & services,10.85729368329453
+ISR,Israel,2019,Income & profits,9.896296225215337
 ISR,Israel,2019,Other,0.0
-ISR,Israel,2019,Payroll,1.146261
-ISR,Israel,2019,Property,3.206529
-ISR,Israel,2019,Social security,5.211074
-ISR,Israel,2020,Goods & services,10.513017
-ISR,Israel,2020,Income & profits,9.832332
+ISR,Israel,2019,Payroll,1.155039457615485
+ISR,Israel,2019,Property,3.2260193773547075
+ISR,Israel,2019,Social security,5.250982947751011
+ISR,Israel,2020,Goods & services,10.555032523333335
+ISR,Israel,2020,Income & profits,9.8710725030002
 ISR,Israel,2020,Other,0.0
-ISR,Israel,2020,Payroll,1.166135
-ISR,Israel,2020,Property,3.07928
-ISR,Israel,2020,Social security,5.164718
-ISR,Israel,2021,Goods & services,10.954941
-ISR,Israel,2021,Income & profits,11.522043
+ISR,Israel,2020,Payroll,1.1707295184990045
+ISR,Israel,2020,Property,3.0956964333438672
+ISR,Israel,2020,Social security,5.185067930583498
+ISR,Israel,2021,Goods & services,11.052165129264743
+ISR,Israel,2021,Income & profits,11.608714802748144
 ISR,Israel,2021,Other,0.0
-ISR,Israel,2021,Payroll,1.074369
-ISR,Israel,2021,Property,3.919491
-ISR,Israel,2021,Social security,5.03068
-ISR,Israel,2022,Goods & services,10.674358
-ISR,Israel,2022,Income & profits,12.223451
+ISR,Israel,2021,Payroll,1.085223389233184
+ISR,Israel,2021,Property,3.947056248046384
+ISR,Israel,2021,Social security,5.069634137860144
+ISR,Israel,2022,Goods & services,10.785871333489517
+ISR,Israel,2022,Income & profits,12.29949200971529
 ISR,Israel,2022,Other,0.0
-ISR,Israel,2022,Payroll,0.96066
-ISR,Israel,2022,Property,4.013856
-ISR,Israel,2022,Social security,5.03537
-ISR,Israel,2023,Goods & services,9.663549
-ISR,Israel,2023,Income & profits,11.051425
+ISR,Israel,2022,Payroll,1.0086577746198226
+ISR,Israel,2022,Property,4.058567763437114
+ISR,Israel,2022,Social security,5.082744263119459
+ISR,Israel,2023,Goods & services,9.768310769808172
+ISR,Israel,2023,Income & profits,11.056506115754118
 ISR,Israel,2023,Other,0.0
-ISR,Israel,2023,Payroll,0.936981
-ISR,Israel,2023,Property,3.187129
-ISR,Israel,2023,Social security,4.99466
-ISR,Israel,2024,Goods & services,10.488957
-ISR,Israel,2024,Income & profits,11.513535
+ISR,Israel,2023,Payroll,1.0188231457185484
+ISR,Israel,2023,Property,3.0547850747687866
+ISR,Israel,2023,Social security,5.030885310366095
+ISR,Israel,2024,Goods & services,10.489920574628343
+ISR,Israel,2024,Income & profits,11.343647649530908
 ISR,Israel,2024,Other,0.0
-ISR,Israel,2024,Payroll,0.880848
-ISR,Israel,2024,Property,3.034314
-ISR,Israel,2024,Social security,4.959695
-ITA,Italy,2010,Goods & services,11.222819
-ITA,Italy,2010,Income & profits,13.569404
-ITA,Italy,2010,Other,1.96867
+ISR,Israel,2024,Payroll,0.9775250974621582
+ISR,Israel,2024,Property,2.9913665565348806
+ISR,Israel,2024,Social security,4.939634498027578
+ISR,Israel,2025,Goods & services,10.72460788284989
+ISR,Israel,2025,Income & profits,12.86566622509362
+ISR,Israel,2025,Other,0.0
+ISR,Israel,2025,Payroll,0.9986843021487286
+ISR,Israel,2025,Property,3.160989769870717
+ISR,Israel,2025,Social security,5.2430663211890876
+ITA,Italy,2010,Goods & services,11.238611620892396
+ITA,Italy,2010,Income & profits,13.588498934900798
+ITA,Italy,2010,Other,1.9714408458503714
 ITA,Italy,2010,Payroll,0.0
-ITA,Italy,2010,Property,2.003962
-ITA,Italy,2010,Social security,12.923557
-ITA,Italy,2011,Goods & services,11.429487
-ITA,Italy,2011,Income & profits,13.230484
-ITA,Italy,2011,Other,1.994253
+ITA,Italy,2010,Property,2.0067821971934756
+ITA,Italy,2010,Social security,12.941742907947043
+ITA,Italy,2011,Goods & services,11.44333147210351
+ITA,Italy,2011,Income & profits,13.246510069760777
+ITA,Italy,2011,Other,1.9966688758576625
 ITA,Italy,2011,Payroll,0.0
-ITA,Italy,2011,Property,2.177014
-ITA,Italy,2011,Social security,12.769749
-ITA,Italy,2012,Goods & services,11.744025
-ITA,Italy,2012,Income & profits,14.155609
-ITA,Italy,2012,Other,2.037114
+ITA,Italy,2011,Property,2.1796505418679755
+ITA,Italy,2011,Social security,12.785217159487821
+ITA,Italy,2012,Goods & services,11.7597870571453
+ITA,Italy,2012,Income & profits,14.174608104397239
+ITA,Italy,2012,Other,2.0398479238917924
 ITA,Italy,2012,Payroll,0.0
-ITA,Italy,2012,Property,2.671691
-ITA,Italy,2012,Social security,12.91452
-ITA,Italy,2013,Goods & services,11.703917
-ITA,Italy,2013,Income & profits,14.388298
-ITA,Italy,2013,Other,1.9858
+ITA,Italy,2012,Property,2.675276741453323
+ITA,Italy,2012,Social security,12.931853356127496
+ITA,Italy,2013,Goods & services,11.720512796755953
+ITA,Italy,2013,Income & profits,14.408701063271906
+ITA,Italy,2013,Other,1.9886161837964382
 ITA,Italy,2013,Payroll,0.0
-ITA,Italy,2013,Property,2.705364
-ITA,Italy,2013,Social security,12.979837
-ITA,Italy,2014,Goods & services,12.030474
-ITA,Italy,2014,Income & profits,13.707874
-ITA,Italy,2014,Other,1.855464
+ITA,Italy,2013,Property,2.7092000135889287
+ITA,Italy,2013,Social security,12.998242704443891
+ITA,Italy,2014,Goods & services,12.050854565854069
+ITA,Italy,2014,Income & profits,13.731096251105487
+ITA,Italy,2014,Other,1.8586077886890369
 ITA,Italy,2014,Payroll,0.0
-ITA,Italy,2014,Property,2.863613
-ITA,Italy,2014,Social security,12.814644
-ITA,Italy,2015,Goods & services,12.038399
-ITA,Italy,2015,Income & profits,13.571004
-ITA,Italy,2015,Other,1.685287
+ITA,Italy,2014,Property,2.8684638046037603
+ITA,Italy,2014,Social security,12.83635256319545
+ITA,Italy,2015,Goods & services,12.058445811157698
+ITA,Italy,2015,Income & profits,13.59360293806882
+ITA,Italy,2015,Other,1.688093284452842
 ITA,Italy,2015,Payroll,0.0
-ITA,Italy,2015,Property,2.782037
-ITA,Italy,2015,Social security,12.885762
-ITA,Italy,2016,Goods & services,12.193459
-ITA,Italy,2016,Income & profits,13.379481
-ITA,Italy,2016,Other,1.185144
+ITA,Italy,2015,Property,2.7866697781558405
+ITA,Italy,2015,Social security,12.907219909515888
+ITA,Italy,2016,Goods & services,12.214751550751261
+ITA,Italy,2016,Income & profits,13.402844404761122
+ITA,Italy,2016,Other,1.1872131415710392
 ITA,Italy,2016,Payroll,0.0
-ITA,Italy,2016,Property,2.750202
-ITA,Italy,2016,Social security,12.669863
-ITA,Italy,2017,Goods & services,12.178897
-ITA,Italy,2017,Income & profits,13.267086
-ITA,Italy,2017,Other,1.280143
+ITA,Italy,2016,Property,2.755004334018378
+ITA,Italy,2016,Social security,12.691987142725521
+ITA,Italy,2017,Goods & services,12.201177115539737
+ITA,Italy,2017,Income & profits,13.2913568228206
+ITA,Italy,2017,Other,1.282484643435157
 ITA,Italy,2017,Payroll,0.0
-ITA,Italy,2017,Property,2.491268
-ITA,Italy,2017,Social security,12.670386
-ITA,Italy,2018,Goods & services,12.050214
-ITA,Italy,2018,Income & profits,12.908171
-ITA,Italy,2018,Other,1.343219
+ITA,Italy,2017,Property,2.4958258375287445
+ITA,Italy,2017,Social security,12.693565765585099
+ITA,Italy,2018,Goods & services,12.07255933783346
+ITA,Italy,2018,Income & profits,12.932107481945854
+ITA,Italy,2018,Other,1.3457097983779687
 ITA,Italy,2018,Payroll,0.0
-ITA,Italy,2018,Property,2.47994
-ITA,Italy,2018,Social security,12.901348
-ITA,Italy,2019,Goods & services,12.146889
-ITA,Italy,2019,Income & profits,13.286078
-ITA,Italy,2019,Other,1.347068
+ITA,Italy,2018,Property,2.484539046069329
+ITA,Italy,2018,Social security,12.925272389437675
+ITA,Italy,2019,Goods & services,12.172427672156658
+ITA,Italy,2019,Income & profits,13.314011580205944
+ITA,Italy,2019,Other,1.3498997768016097
 ITA,Italy,2019,Payroll,0.0
-ITA,Italy,2019,Property,2.397195
-ITA,Italy,2019,Social security,13.138039
-ITA,Italy,2020,Goods & services,11.669198
-ITA,Italy,2020,Income & profits,13.900713
-ITA,Italy,2020,Other,1.165261
+ITA,Italy,2019,Property,2.4022350278717477
+ITA,Italy,2019,Social security,13.165661064839963
+ITA,Italy,2020,Goods & services,11.697443557825506
+ITA,Italy,2020,Income & profits,13.93435972630274
+ITA,Italy,2020,Other,1.1680816701575063
 ITA,Italy,2020,Payroll,0.0
-ITA,Italy,2020,Property,2.426989
-ITA,Italy,2020,Social security,13.488048
-ITA,Italy,2021,Goods & services,11.937157
-ITA,Italy,2021,Income & profits,13.378544
-ITA,Italy,2021,Other,1.24374
+ITA,Italy,2020,Property,2.4328632154755336
+ITA,Italy,2020,Social security,13.52069539395265
+ITA,Italy,2021,Goods & services,11.962039181697602
+ITA,Italy,2021,Income & profits,13.406430976906847
+ITA,Italy,2021,Other,1.2463324128878037
 ITA,Italy,2021,Payroll,0.0
-ITA,Italy,2021,Property,2.445743
-ITA,Italy,2021,Social security,13.136555
-ITA,Italy,2022,Goods & services,11.658035
-ITA,Italy,2022,Income & profits,13.780441
-ITA,Italy,2022,Other,1.388838
+ITA,Italy,2021,Property,2.4508412254304024
+ITA,Italy,2021,Social security,13.163937418405908
+ITA,Italy,2022,Goods & services,11.656888454112613
+ITA,Italy,2022,Income & profits,13.779085499078677
+ITA,Italy,2022,Other,1.388701852017829
 ITA,Italy,2022,Payroll,0.0
-ITA,Italy,2022,Property,2.411424
-ITA,Italy,2022,Social security,12.771908
-ITA,Italy,2023,Goods & services,11.345319
-ITA,Italy,2023,Income & profits,14.322097
-ITA,Italy,2023,Other,1.357602
+ITA,Italy,2022,Property,2.4111867615828118
+ITA,Italy,2022,Social security,12.770652361085903
+ITA,Italy,2023,Goods & services,11.351360992319965
+ITA,Italy,2023,Income & profits,14.329161295042848
+ITA,Italy,2023,Other,1.3631774379286425
 ITA,Italy,2023,Payroll,0.0
-ITA,Italy,2023,Property,2.221785
-ITA,Italy,2023,Social security,12.276943
-ITA,Italy,2024,Goods & services,11.53936
-ITA,Italy,2024,Income & profits,15.016484
-ITA,Italy,2024,Other,1.471255
+ITA,Italy,2023,Property,2.2149065385826465
+ITA,Italy,2023,Social security,12.28484525442804
+ITA,Italy,2024,Goods & services,11.45981214919225
+ITA,Italy,2024,Income & profits,14.953538837489749
+ITA,Italy,2024,Other,1.4753948337974392
 ITA,Italy,2024,Payroll,0.0
-ITA,Italy,2024,Property,2.252344
-ITA,Italy,2024,Social security,12.472749
-JPN,Japan,2010,Goods & services,4.898293
-JPN,Japan,2010,Income & profits,7.925707
-JPN,Japan,2010,Other,0.075484
+ITA,Italy,2024,Property,2.265227542615569
+ITA,Italy,2024,Social security,12.35029650618451
+ITA,Italy,2025,Goods & services,11.529876898590619
+ITA,Italy,2025,Income & profits,14.525850436410998
+ITA,Italy,2025,Other,1.4339057020908366
+ITA,Italy,2025,Payroll,0.0
+ITA,Italy,2025,Property,2.3497104307831886
+ITA,Italy,2025,Social security,13.27137608015885
+JPN,Japan,2010,Goods & services,4.856874582293506
+JPN,Japan,2010,Income & profits,7.85868946361331
+JPN,Japan,2010,Other,0.07484593344623397
 JPN,Japan,2010,Payroll,0.0
-JPN,Japan,2010,Property,2.550796
-JPN,Japan,2010,Social security,10.786953
-JPN,Japan,2011,Goods & services,4.992798
-JPN,Japan,2011,Income & profits,8.178245
-JPN,Japan,2011,Other,0.074113
+JPN,Japan,2010,Property,2.5292269344020855
+JPN,Japan,2010,Social security,10.673470033051226
+JPN,Japan,2011,Goods & services,4.9516208301153934
+JPN,Japan,2011,Income & profits,8.110796688487175
+JPN,Japan,2011,Other,0.07350190775728743
 JPN,Japan,2011,Payroll,0.0
-JPN,Japan,2011,Property,2.619757
-JPN,Japan,2011,Social security,11.263837
-JPN,Japan,2012,Goods & services,5.016914
-JPN,Japan,2012,Income & profits,8.677602
-JPN,Japan,2012,Other,0.07733
+JPN,Japan,2011,Property,2.598151623368768
+JPN,Japan,2011,Social security,11.155848240972018
+JPN,Japan,2012,Goods & services,4.966025374089539
+JPN,Japan,2012,Income & profits,8.589581801817623
+JPN,Japan,2012,Other,0.07654522956929137
 JPN,Japan,2012,Payroll,0.0
-JPN,Japan,2012,Property,2.546171
-JPN,Japan,2012,Social security,11.631098
-JPN,Japan,2013,Goods & services,5.0215
-JPN,Japan,2013,Income & profits,9.323801
-JPN,Japan,2013,Other,0.074881
+JPN,Japan,2012,Property,2.5203438470379753
+JPN,Japan,2012,Social security,11.49197196724213
+JPN,Japan,2013,Goods & services,4.958854228666549
+JPN,Japan,2013,Income & profits,9.207482092988942
+JPN,Japan,2013,Other,0.0739472010435435
 JPN,Japan,2013,Payroll,0.0
-JPN,Japan,2013,Property,2.523926
-JPN,Japan,2013,Social security,11.664897
-JPN,Japan,2014,Goods & services,5.920891
-JPN,Japan,2014,Income & profits,9.540889
-JPN,Japan,2014,Other,0.076133
+JPN,Japan,2013,Property,2.4924386627325754
+JPN,Japan,2013,Social security,11.504269829657547
+JPN,Japan,2014,Goods & services,5.806373890811776
+JPN,Japan,2014,Income & profits,9.356357010129534
+JPN,Japan,2014,Other,0.07466095308968945
 JPN,Japan,2014,Payroll,0.0
-JPN,Japan,2014,Property,2.542036
-JPN,Japan,2014,Social security,11.893232
-JPN,Japan,2015,Goods & services,6.340637
-JPN,Japan,2015,Income & profits,9.403743
-JPN,Japan,2015,Other,0.076378
+JPN,Japan,2014,Property,2.492870206851122
+JPN,Japan,2014,Social security,11.650181303398508
+JPN,Japan,2015,Goods & services,6.2119291639308845
+JPN,Japan,2015,Income & profits,9.212856974103207
+JPN,Japan,2015,Other,0.07482741027725959
 JPN,Japan,2015,Payroll,0.0
-JPN,Japan,2015,Property,2.478033
-JPN,Japan,2015,Social security,11.92144
-JPN,Japan,2016,Goods & services,6.187436
-JPN,Japan,2016,Income & profits,9.234526
-JPN,Japan,2016,Other,0.076648
+JPN,Japan,2015,Property,2.427731722447607
+JPN,Japan,2015,Social security,11.667724743488842
+JPN,Japan,2016,Goods & services,6.060149559551112
+JPN,Japan,2016,Income & profits,9.044556148109905
+JPN,Japan,2016,Other,0.0750709992604356
 JPN,Japan,2016,Payroll,0.0
-JPN,Japan,2016,Property,2.527816
-JPN,Japan,2016,Social security,12.227963
-JPN,Japan,2017,Goods & services,6.483803
-JPN,Japan,2017,Income & profits,9.475747
-JPN,Japan,2017,Other,0.07691
+JPN,Japan,2016,Property,2.4758149499868227
+JPN,Japan,2016,Social security,11.965555066986845
+JPN,Japan,2017,Goods & services,6.347247625857435
+JPN,Japan,2017,Income & profits,9.276177400139272
+JPN,Japan,2017,Other,0.07529047342980871
 JPN,Japan,2017,Payroll,0.0
-JPN,Japan,2017,Property,2.532443
-JPN,Japan,2017,Social security,12.347358
-JPN,Japan,2018,Goods & services,6.154085
-JPN,Japan,2018,Income & profits,10.076559
-JPN,Japan,2018,Other,0.079941
+JPN,Japan,2017,Property,2.4791070697825015
+JPN,Japan,2017,Social security,12.077233157896314
+JPN,Japan,2018,Goods & services,6.009679191457831
+JPN,Japan,2018,Income & profits,9.840111217885676
+JPN,Japan,2018,Other,0.07806552324499078
 JPN,Japan,2018,Payroll,0.0
-JPN,Japan,2018,Property,2.550532
-JPN,Japan,2018,Social security,12.687324
-JPN,Japan,2019,Goods & services,6.21382
-JPN,Japan,2019,Income & profits,9.697113
-JPN,Japan,2019,Other,0.081591
+JPN,Japan,2018,Property,2.490683563288553
+JPN,Japan,2018,Social security,12.379858873928557
+JPN,Japan,2019,Goods & services,6.063346306965997
+JPN,Japan,2019,Income & profits,9.462287351505532
+JPN,Japan,2019,Other,0.07961530892159373
 JPN,Japan,2019,Payroll,0.0
-JPN,Japan,2019,Property,2.575391
-JPN,Japan,2019,Social security,12.939241
-JPN,Japan,2020,Goods & services,6.877122
-JPN,Japan,2020,Income & profits,10.01021
-JPN,Japan,2020,Other,0.082481
+JPN,Japan,2019,Property,2.5130257690377933
+JPN,Japan,2019,Social security,12.615985905829616
+JPN,Japan,2020,Goods & services,6.68114818863171
+JPN,Japan,2020,Income & profits,9.724954462002504
+JPN,Japan,2020,Other,0.08013100806755526
 JPN,Japan,2020,Payroll,0.0
-JPN,Japan,2020,Property,2.65921
-JPN,Japan,2020,Social security,13.282128
-JPN,Japan,2021,Goods & services,7.029881
-JPN,Japan,2021,Income & profits,10.813542
-JPN,Japan,2021,Other,0.089362
+JPN,Japan,2020,Property,2.583431633861157
+JPN,Japan,2020,Social security,12.889281810513603
+JPN,Japan,2021,Goods & services,6.770205662156754
+JPN,Japan,2021,Income & profits,10.414103048712125
+JPN,Japan,2021,Other,0.08606078402991751
 JPN,Japan,2021,Payroll,0.0
-JPN,Japan,2021,Property,2.663231
-JPN,Japan,2021,Social security,13.281694
-JPN,Japan,2022,Goods & services,7.199106
-JPN,Japan,2022,Income & profits,11.226909
-JPN,Japan,2022,Other,0.084491
+JPN,Japan,2021,Property,2.5648546834817374
+JPN,Japan,2021,Social security,12.786173627302034
+JPN,Japan,2022,Goods & services,6.901195263911703
+JPN,Japan,2022,Income & profits,10.76232141400424
+JPN,Japan,2022,Other,0.08099416288577786
 JPN,Japan,2022,Payroll,0.0
-JPN,Japan,2022,Property,2.718056
-JPN,Japan,2022,Social security,13.31799
-JPN,Japan,2023,Goods & services,6.82547
-JPN,Japan,2023,Income & profits,10.884674
-JPN,Japan,2023,Other,0.083611
+JPN,Japan,2022,Property,2.6055782854009437
+JPN,Japan,2022,Social security,12.758029708565186
+JPN,Japan,2023,Goods & services,6.531799185601672
+JPN,Japan,2023,Income & profits,10.416353013202913
+JPN,Japan,2023,Other,0.08001349907686914
 JPN,Japan,2023,Payroll,0.0
-JPN,Japan,2023,Property,2.749677
-JPN,Japan,2023,Social security,13.189872
-JPN,Japan,2024,Goods & services,6.822176
-JPN,Japan,2024,Income & profits,10.686311
-JPN,Japan,2024,Other,0.077625
+JPN,Japan,2023,Property,2.631369884954272
+JPN,Japan,2023,Social security,12.622368416388255
+JPN,Japan,2024,Goods & services,6.683401686427788
+JPN,Japan,2024,Income & profits,10.40571574907601
+JPN,Japan,2024,Other,0.07860657970036836
 JPN,Japan,2024,Payroll,0.0
-JPN,Japan,2024,Property,2.663939
-KOR,South Korea,2010,Goods & services,7.232467
-KOR,South Korea,2010,Income & profits,6.00996
-KOR,South Korea,2010,Other,0.723036
-KOR,South Korea,2010,Payroll,0.051759
-KOR,South Korea,2010,Property,2.429646
-KOR,South Korea,2010,Social security,5.008481
-KOR,South Korea,2011,Goods & services,6.941371
-KOR,South Korea,2011,Income & profits,6.685533
-KOR,South Korea,2011,Other,0.685294
-KOR,South Korea,2011,Payroll,0.055434
-KOR,South Korea,2011,Property,2.523513
-KOR,South Korea,2011,Social security,5.33172
-KOR,South Korea,2012,Goods & services,7.071432
-KOR,South Korea,2012,Income & profits,6.775155
-KOR,South Korea,2012,Other,0.766212
-KOR,South Korea,2012,Payroll,0.057687
-KOR,South Korea,2012,Property,2.406701
-KOR,South Korea,2012,Social security,5.607859
-KOR,South Korea,2013,Goods & services,6.793202
-KOR,South Korea,2013,Income & profits,6.479695
-KOR,South Korea,2013,Other,0.661961
-KOR,South Korea,2013,Payroll,0.062447
-KOR,South Korea,2013,Property,2.281885
-KOR,South Korea,2013,Social security,5.830656
-KOR,South Korea,2014,Goods & services,6.680013
-KOR,South Korea,2014,Income & profits,6.490936
-KOR,South Korea,2014,Other,0.615996
-KOR,South Korea,2014,Payroll,0.063595
-KOR,South Korea,2014,Property,2.459895
-KOR,South Korea,2014,Social security,5.992366
-KOR,South Korea,2015,Goods & services,6.337748
-KOR,South Korea,2015,Income & profits,6.844706
-KOR,South Korea,2015,Other,0.553891
-KOR,South Korea,2015,Payroll,0.064454
-KOR,South Korea,2015,Property,2.793294
-KOR,South Korea,2015,Social security,6.014157
-KOR,South Korea,2016,Goods & services,6.611852
-KOR,South Korea,2016,Income & profits,7.337755
-KOR,South Korea,2016,Other,0.61543
-KOR,South Korea,2016,Payroll,0.070539
-KOR,South Korea,2016,Property,2.717909
-KOR,South Korea,2016,Social security,6.14601
-KOR,South Korea,2017,Goods & services,6.672668
-KOR,South Korea,2017,Income & profits,7.725022
-KOR,South Korea,2017,Other,0.595947
-KOR,South Korea,2017,Payroll,0.071139
-KOR,South Korea,2017,Property,2.812793
-KOR,South Korea,2017,Social security,6.187256
-KOR,South Korea,2018,Goods & services,6.631624
-KOR,South Korea,2018,Income & profits,8.618744
-KOR,South Korea,2018,Other,0.573699
-KOR,South Korea,2018,Payroll,0.074341
-KOR,South Korea,2018,Property,2.930331
-KOR,South Korea,2018,Social security,6.410644
-KOR,South Korea,2019,Goods & services,6.629245
-KOR,South Korea,2019,Income & profits,8.528888
-KOR,South Korea,2019,Other,0.650252
-KOR,South Korea,2019,Payroll,0.078262
-KOR,South Korea,2019,Property,2.927186
-KOR,South Korea,2019,Social security,6.864226
-KOR,South Korea,2020,Goods & services,6.381109
-KOR,South Korea,2020,Income & profits,8.091655
-KOR,South Korea,2020,Other,0.561583
-KOR,South Korea,2020,Payroll,0.078068
-KOR,South Korea,2020,Property,3.716942
-KOR,South Korea,2020,Social security,7.328465
-KOR,South Korea,2021,Goods & services,6.440396
-KOR,South Korea,2021,Income & profits,9.252118
-KOR,South Korea,2021,Other,0.593318
-KOR,South Korea,2021,Payroll,0.078986
-KOR,South Korea,2021,Property,4.197419
-KOR,South Korea,2021,Social security,7.300421
-KOR,South Korea,2022,Goods & services,6.746676
-KOR,South Korea,2022,Income & profits,11.110898
-KOR,South Korea,2022,Other,0.666672
-KOR,South Korea,2022,Payroll,0.085292
-KOR,South Korea,2022,Property,3.531528
-KOR,South Korea,2022,Social security,7.606008
-KOR,South Korea,2023,Goods & services,6.08411
-KOR,South Korea,2023,Income & profits,9.1989
-KOR,South Korea,2023,Other,0.546188
-KOR,South Korea,2023,Payroll,0.089039
-KOR,South Korea,2023,Property,3.094633
-KOR,South Korea,2023,Social security,7.858272
-KOR,South Korea,2024,Goods & services,6.116658
-KOR,South Korea,2024,Income & profits,7.90908
-KOR,South Korea,2024,Other,0.588987
-KOR,South Korea,2024,Payroll,0.087246
-KOR,South Korea,2024,Property,2.975536
-KOR,South Korea,2024,Social security,7.65613
-NLD,Netherlands,2010,Goods & services,11.176289
-NLD,Netherlands,2010,Income & profits,9.887842
-NLD,Netherlands,2010,Other,0.149606
+JPN,Japan,2024,Property,2.5698817615682086
+JPN,Japan,2024,Social security,12.637187532357377
+JPN,Japan,2025,Goods & services,6.438902248592772
+JPN,Japan,2025,Income & profits,11.039107014795972
+JPN,Japan,2025,Other,0.07541592484631385
+JPN,Japan,2025,Payroll,0.0
+JPN,Japan,2025,Property,2.5325063002698505
+KOR,South Korea,2010,Goods & services,7.232466728652266
+KOR,South Korea,2010,Income & profits,6.009959547944914
+KOR,South Korea,2010,Other,0.7230364457053564
+KOR,South Korea,2010,Payroll,0.051759376602529016
+KOR,South Korea,2010,Property,2.4296460311069508
+KOR,South Korea,2010,Social security,5.0084808535976615
+KOR,South Korea,2011,Goods & services,6.941370543587784
+KOR,South Korea,2011,Income & profits,6.685533016019322
+KOR,South Korea,2011,Other,0.6852938845580444
+KOR,South Korea,2011,Payroll,0.05543376541755915
+KOR,South Korea,2011,Property,2.5235134431368302
+KOR,South Korea,2011,Social security,5.331720346525234
+KOR,South Korea,2012,Goods & services,7.071431614327647
+KOR,South Korea,2012,Income & profits,6.775154832531509
+KOR,South Korea,2012,Other,0.7662124309842244
+KOR,South Korea,2012,Payroll,0.05768691040804118
+KOR,South Korea,2012,Property,2.406700560606446
+KOR,South Korea,2012,Social security,5.607858871233312
+KOR,South Korea,2013,Goods & services,6.793201667640394
+KOR,South Korea,2013,Income & profits,6.4796947454712095
+KOR,South Korea,2013,Other,0.6619611134289052
+KOR,South Korea,2013,Payroll,0.06244675952243061
+KOR,South Korea,2013,Property,2.2818847997967078
+KOR,South Korea,2013,Social security,5.830655846296182
+KOR,South Korea,2014,Goods & services,6.680013143850953
+KOR,South Korea,2014,Income & profits,6.490936016006983
+KOR,South Korea,2014,Other,0.6159959494283987
+KOR,South Korea,2014,Payroll,0.06359534125675136
+KOR,South Korea,2014,Property,2.459894653889984
+KOR,South Korea,2014,Social security,5.992365629513316
+KOR,South Korea,2015,Goods & services,6.337748222631746
+KOR,South Korea,2015,Income & profits,6.844706039145761
+KOR,South Korea,2015,Other,0.5538909084224507
+KOR,South Korea,2015,Payroll,0.06445401361232003
+KOR,South Korea,2015,Property,2.7932944847585217
+KOR,South Korea,2015,Social security,6.014156904736738
+KOR,South Korea,2016,Goods & services,6.611851677438832
+KOR,South Korea,2016,Income & profits,7.337754945836574
+KOR,South Korea,2016,Other,0.6154302398012118
+KOR,South Korea,2016,Payroll,0.07053907455571021
+KOR,South Korea,2016,Property,2.7179092763847508
+KOR,South Korea,2016,Social security,6.146010101544626
+KOR,South Korea,2017,Goods & services,6.672667664443272
+KOR,South Korea,2017,Income & profits,7.725022294356437
+KOR,South Korea,2017,Other,0.5959465398677999
+KOR,South Korea,2017,Payroll,0.07113927638224105
+KOR,South Korea,2017,Property,2.8127932200960806
+KOR,South Korea,2017,Social security,6.187255843256599
+KOR,South Korea,2018,Goods & services,6.631623869660526
+KOR,South Korea,2018,Income & profits,8.618744283995635
+KOR,South Korea,2018,Other,0.5736993668828378
+KOR,South Korea,2018,Payroll,0.07434075520142383
+KOR,South Korea,2018,Property,2.930331202514033
+KOR,South Korea,2018,Social security,6.410644480036991
+KOR,South Korea,2019,Goods & services,6.629245215474727
+KOR,South Korea,2019,Income & profits,8.528887883299488
+KOR,South Korea,2019,Other,0.6502517428378586
+KOR,South Korea,2019,Payroll,0.07826151430492577
+KOR,South Korea,2019,Property,2.9271864573962594
+KOR,South Korea,2019,Social security,6.864225779715253
+KOR,South Korea,2020,Goods & services,6.38110943267719
+KOR,South Korea,2020,Income & profits,8.091654637080564
+KOR,South Korea,2020,Other,0.5615831008180119
+KOR,South Korea,2020,Payroll,0.07806782379018556
+KOR,South Korea,2020,Property,3.7169417136494567
+KOR,South Korea,2020,Social security,7.328465146263007
+KOR,South Korea,2021,Goods & services,6.44039647098678
+KOR,South Korea,2021,Income & profits,9.252117848543929
+KOR,South Korea,2021,Other,0.5933175868415005
+KOR,South Korea,2021,Payroll,0.07898599445549824
+KOR,South Korea,2021,Property,4.197419259773865
+KOR,South Korea,2021,Social security,7.3004211821264455
+KOR,South Korea,2022,Goods & services,6.746675623332056
+KOR,South Korea,2022,Income & profits,11.110898335321114
+KOR,South Korea,2022,Other,0.6666719741077205
+KOR,South Korea,2022,Payroll,0.08529201217928623
+KOR,South Korea,2022,Property,3.53152824394204
+KOR,South Korea,2022,Social security,7.60600770769541
+KOR,South Korea,2023,Goods & services,6.065170598725265
+KOR,South Korea,2023,Income & profits,9.170264269244734
+KOR,South Korea,2023,Other,0.5444874249767737
+KOR,South Korea,2023,Payroll,0.08876203695008326
+KOR,South Korea,2023,Property,3.0849997388619212
+KOR,South Korea,2023,Social security,7.833810232079099
+KOR,South Korea,2024,Goods & services,6.098150018065145
+KOR,South Korea,2024,Income & profits,7.885148385670629
+KOR,South Korea,2024,Other,0.5872052152771602
+KOR,South Korea,2024,Payroll,0.08698177692662877
+KOR,South Korea,2024,Property,2.966532275128054
+KOR,South Korea,2024,Social security,7.632963809401339
+KOR,South Korea,2025,Goods & services,5.886400265831376
+KOR,South Korea,2025,Income & profits,9.007666118796212
+KOR,South Korea,2025,Other,0.5865561789368059
+KOR,South Korea,2025,Payroll,0.08523124607518559
+KOR,South Korea,2025,Property,3.0129808689644686
+KOR,South Korea,2025,Social security,7.601538292577842
+NLD,Netherlands,2010,Goods & services,11.176289458214493
+NLD,Netherlands,2010,Income & profits,9.887842095604816
+NLD,Netherlands,2010,Other,0.1496060787966819
 NLD,Netherlands,2010,Payroll,0.0
-NLD,Netherlands,2010,Property,1.363872
-NLD,Netherlands,2010,Social security,12.866123
-NLD,Netherlands,2011,Goods & services,10.856645
-NLD,Netherlands,2011,Income & profits,9.440209
-NLD,Netherlands,2011,Other,0.14893
+NLD,Netherlands,2010,Property,1.3638724647057174
+NLD,Netherlands,2010,Social security,12.866122776514644
+NLD,Netherlands,2011,Goods & services,10.856644609176952
+NLD,Netherlands,2011,Income & profits,9.440209264145679
+NLD,Netherlands,2011,Other,0.148929975473047
 NLD,Netherlands,2011,Payroll,0.0
-NLD,Netherlands,2011,Property,1.205769
-NLD,Netherlands,2011,Social security,13.486013
-NLD,Netherlands,2012,Goods & services,10.785103
-NLD,Netherlands,2012,Income & profits,8.943503
-NLD,Netherlands,2012,Other,0.092217
+NLD,Netherlands,2011,Property,1.205768788118528
+NLD,Netherlands,2011,Social security,13.486013234493827
+NLD,Netherlands,2012,Goods & services,10.785103124734137
+NLD,Netherlands,2012,Income & profits,8.943503202518261
+NLD,Netherlands,2012,Other,0.09221672601757436
 NLD,Netherlands,2012,Payroll,0.0
-NLD,Netherlands,2012,Property,1.072722
-NLD,Netherlands,2012,Social security,14.408901
-NLD,Netherlands,2013,Goods & services,10.941648
-NLD,Netherlands,2013,Income & profits,8.877393
-NLD,Netherlands,2013,Other,0.168728
+NLD,Netherlands,2012,Property,1.0727220797530355
+NLD,Netherlands,2012,Social security,14.408901420775653
+NLD,Netherlands,2013,Goods & services,10.941648248786374
+NLD,Netherlands,2013,Income & profits,8.877393260182671
+NLD,Netherlands,2013,Other,0.16872831735948446
 NLD,Netherlands,2013,Payroll,0.0
-NLD,Netherlands,2013,Property,1.214603
-NLD,Netherlands,2013,Social security,14.629932
-NLD,Netherlands,2014,Goods & services,11.149424
-NLD,Netherlands,2014,Income & profits,9.382326
-NLD,Netherlands,2014,Other,0.18169
+NLD,Netherlands,2013,Property,1.214603488454205
+NLD,Netherlands,2013,Social security,14.629932072954338
+NLD,Netherlands,2014,Goods & services,11.149423762980252
+NLD,Netherlands,2014,Income & profits,9.382326373692766
+NLD,Netherlands,2014,Other,0.1816903836717372
 NLD,Netherlands,2014,Payroll,0.0
-NLD,Netherlands,2014,Property,1.415652
-NLD,Netherlands,2014,Social security,14.531694
-NLD,Netherlands,2015,Goods & services,11.140129
-NLD,Netherlands,2015,Income & profits,10.133228
-NLD,Netherlands,2015,Other,0.059499
+NLD,Netherlands,2014,Property,1.4156524865647846
+NLD,Netherlands,2014,Social security,14.53169414125875
+NLD,Netherlands,2015,Goods & services,11.140129438266529
+NLD,Netherlands,2015,Income & profits,10.133228447813496
+NLD,Netherlands,2015,Other,0.05949869489040655
 NLD,Netherlands,2015,Payroll,0.0
-NLD,Netherlands,2015,Property,1.397075
-NLD,Netherlands,2015,Social security,13.791397
-NLD,Netherlands,2016,Goods & services,11.47846
-NLD,Netherlands,2016,Income & profits,10.274308
-NLD,Netherlands,2016,Other,0.099143
+NLD,Netherlands,2015,Property,1.3970751242535848
+NLD,Netherlands,2015,Social security,13.791397003611399
+NLD,Netherlands,2016,Goods & services,11.478460096504325
+NLD,Netherlands,2016,Income & profits,10.274308327836984
+NLD,Netherlands,2016,Other,0.09914256951435414
 NLD,Netherlands,2016,Payroll,0.0
-NLD,Netherlands,2016,Property,1.494637
-NLD,Netherlands,2016,Social security,14.427327
-NLD,Netherlands,2017,Goods & services,11.407304
-NLD,Netherlands,2017,Income & profits,11.421688
-NLD,Netherlands,2017,Other,0.114136
+NLD,Netherlands,2016,Property,1.494636720241608
+NLD,Netherlands,2016,Social security,14.427326691429169
+NLD,Netherlands,2017,Goods & services,11.407304414532119
+NLD,Netherlands,2017,Income & profits,11.421687902288173
+NLD,Netherlands,2017,Other,0.11413563895314846
 NLD,Netherlands,2017,Payroll,0.0
-NLD,Netherlands,2017,Property,1.529844
-NLD,Netherlands,2017,Social security,13.572818
-NLD,Netherlands,2018,Goods & services,11.499315
-NLD,Netherlands,2018,Income & profits,11.275504
-NLD,Netherlands,2018,Other,0.102506
+NLD,Netherlands,2017,Property,1.5298437393871835
+NLD,Netherlands,2017,Social security,13.572818404471668
+NLD,Netherlands,2018,Goods & services,11.499314723101135
+NLD,Netherlands,2018,Income & profits,11.275504177077075
+NLD,Netherlands,2018,Other,0.10250573816198447
 NLD,Netherlands,2018,Payroll,0.0
-NLD,Netherlands,2018,Property,1.542286
-NLD,Netherlands,2018,Social security,13.724464
-NLD,Netherlands,2019,Goods & services,11.807893
-NLD,Netherlands,2019,Income & profits,11.931422
-NLD,Netherlands,2019,Other,0.093761
+NLD,Netherlands,2018,Property,1.5422858398547896
+NLD,Netherlands,2018,Social security,13.724464067737621
+NLD,Netherlands,2019,Goods & services,11.807893059135877
+NLD,Netherlands,2019,Income & profits,11.931421712360216
+NLD,Netherlands,2019,Other,0.09376126069125429
 NLD,Netherlands,2019,Payroll,0.0
-NLD,Netherlands,2019,Property,1.467761
-NLD,Netherlands,2019,Social security,13.172131
-NLD,Netherlands,2020,Goods & services,11.884556
-NLD,Netherlands,2020,Income & profits,11.979722
-NLD,Netherlands,2020,Other,0.187271
+NLD,Netherlands,2019,Property,1.4677614318236323
+NLD,Netherlands,2019,Social security,13.17213145376955
+NLD,Netherlands,2020,Goods & services,11.884555699400954
+NLD,Netherlands,2020,Income & profits,11.979722289926183
+NLD,Netherlands,2020,Other,0.18727119293832054
 NLD,Netherlands,2020,Payroll,0.0
-NLD,Netherlands,2020,Property,1.658863
-NLD,Netherlands,2020,Social security,13.311687
-NLD,Netherlands,2021,Goods & services,11.834558
-NLD,Netherlands,2021,Income & profits,12.096461
-NLD,Netherlands,2021,Other,0.113286
+NLD,Netherlands,2020,Property,1.6588626796315329
+NLD,Netherlands,2020,Social security,13.311687118705931
+NLD,Netherlands,2021,Goods & services,11.83455779260838
+NLD,Netherlands,2021,Income & profits,12.096461219224947
+NLD,Netherlands,2021,Other,0.11328585048511021
 NLD,Netherlands,2021,Payroll,0.0
-NLD,Netherlands,2021,Property,1.582637
-NLD,Netherlands,2021,Social security,12.637093
-NLD,Netherlands,2022,Goods & services,11.474613
-NLD,Netherlands,2022,Income & profits,12.459802
-NLD,Netherlands,2022,Other,0.120646
+NLD,Netherlands,2021,Property,1.5826369805395097
+NLD,Netherlands,2021,Social security,12.637092703718245
+NLD,Netherlands,2022,Goods & services,11.474613109013704
+NLD,Netherlands,2022,Income & profits,12.459801573725624
+NLD,Netherlands,2022,Other,0.12064558974462175
 NLD,Netherlands,2022,Payroll,0.0
-NLD,Netherlands,2022,Property,1.48699
-NLD,Netherlands,2022,Social security,12.523696
-NLD,Netherlands,2023,Goods & services,11.451026
-NLD,Netherlands,2023,Income & profits,14.114498
-NLD,Netherlands,2023,Other,0.131317
+NLD,Netherlands,2022,Property,1.486989595701435
+NLD,Netherlands,2022,Social security,12.523696444024068
+NLD,Netherlands,2023,Goods & services,11.45102572721741
+NLD,Netherlands,2023,Income & profits,14.11449787788785
+NLD,Netherlands,2023,Other,0.13131669988468128
 NLD,Netherlands,2023,Payroll,0.0
-NLD,Netherlands,2023,Property,1.263935
-NLD,Netherlands,2023,Social security,12.303394
-NLD,Netherlands,2024,Goods & services,11.091006
-NLD,Netherlands,2024,Income & profits,14.086662
-NLD,Netherlands,2024,Other,0.10085
+NLD,Netherlands,2023,Property,1.2639351396442164
+NLD,Netherlands,2023,Social security,12.303393951051914
+NLD,Netherlands,2024,Goods & services,11.144835427329431
+NLD,Netherlands,2024,Income & profits,14.18002388697801
+NLD,Netherlands,2024,Other,0.10535735421232154
 NLD,Netherlands,2024,Payroll,0.0
-NLD,Netherlands,2024,Property,1.214298
-NLD,Netherlands,2024,Social security,12.048458
-NOR,Norway,2010,Goods & services,11.651674
-NOR,Norway,2010,Income & profits,19.687021
+NLD,Netherlands,2024,Property,1.3627413355905214
+NLD,Netherlands,2024,Social security,12.09493459774114
+NLD,Netherlands,2025,Goods & services,10.969528754573593
+NLD,Netherlands,2025,Income & profits,13.805732035172339
+NLD,Netherlands,2025,Other,0.09140775633254997
+NLD,Netherlands,2025,Payroll,0.0
+NLD,Netherlands,2025,Property,1.5031877387173356
+NLD,Netherlands,2025,Social security,12.502872510099703
+NOR,Norway,2010,Goods & services,11.424492299919708
+NOR,Norway,2010,Income & profits,19.339967341194303
 NOR,Norway,2010,Other,0.0
 NOR,Norway,2010,Payroll,0.0
-NOR,Norway,2010,Property,1.069913
-NOR,Norway,2010,Social security,9.327035
-NOR,Norway,2011,Goods & services,11.186795
-NOR,Norway,2011,Income & profits,20.377739
+NOR,Norway,2010,Property,1.0478409401886752
+NOR,Norway,2010,Social security,9.141345566852817
+NOR,Norway,2011,Goods & services,10.891179355050589
+NOR,Norway,2011,Income & profits,19.974902824110682
 NOR,Norway,2011,Other,0.0
 NOR,Norway,2011,Payroll,0.0
-NOR,Norway,2011,Property,1.036325
-NOR,Norway,2011,Social security,9.210589
-NOR,Norway,2012,Goods & services,10.975293
-NOR,Norway,2012,Income & profits,19.997908
+NOR,Norway,2011,Property,1.013071474766971
+NOR,Norway,2011,Social security,9.010178376420761
+NOR,Norway,2012,Goods & services,10.689829015900244
+NOR,Norway,2012,Income & profits,19.581460517830077
 NOR,Norway,2012,Other,0.0
 NOR,Norway,2012,Payroll,0.0
-NOR,Norway,2012,Property,1.032087
-NOR,Norway,2012,Social security,9.285095
-NOR,Norway,2013,Goods & services,11.06702
-NOR,Norway,2013,Income & profits,18.125284
+NOR,Norway,2012,Property,1.0078993802931249
+NOR,Norway,2012,Social security,9.072174735732501
+NOR,Norway,2013,Goods & services,10.785380538793179
+NOR,Norway,2013,Income & profits,17.702110468137512
 NOR,Norway,2013,Other,0.0
 NOR,Norway,2013,Payroll,0.0
-NOR,Norway,2013,Property,1.062959
-NOR,Norway,2013,Social security,9.463731
-NOR,Norway,2014,Goods & services,11.225179
-NOR,Norway,2014,Income & profits,16.474064
+NOR,Norway,2013,Property,1.0351759395728768
+NOR,Norway,2013,Social security,9.222327581235422
+NOR,Norway,2014,Goods & services,10.925291624340966
+NOR,Norway,2014,Income & profits,16.073409532927297
 NOR,Norway,2014,Other,0.0
 NOR,Norway,2014,Payroll,0.0
-NOR,Norway,2014,Property,1.055072
-NOR,Norway,2014,Social security,9.88318
-NOR,Norway,2015,Goods & services,11.676729
-NOR,Norway,2015,Income & profits,15.216395
+NOR,Norway,2014,Property,1.026245729231591
+NOR,Norway,2014,Social security,9.619188663213341
+NOR,Norway,2015,Goods & services,11.32181576156206
+NOR,Norway,2015,Income & profits,14.79002421184607
 NOR,Norway,2015,Other,0.0
 NOR,Norway,2015,Payroll,0.0
-NOR,Norway,2015,Property,1.057254
-NOR,Norway,2015,Social security,10.386933
-NOR,Norway,2016,Goods & services,12.271781
-NOR,Norway,2016,Income & profits,14.780161
+NOR,Norway,2015,Property,1.024244962106898
+NOR,Norway,2015,Social security,10.064272965274895
+NOR,Norway,2016,Goods & services,11.887149465800881
+NOR,Norway,2016,Income & profits,14.354516388131891
 NOR,Norway,2016,Other,0.0
 NOR,Norway,2016,Payroll,0.0
-NOR,Norway,2016,Property,1.137471
-NOR,Norway,2016,Social security,10.617852
-NOR,Norway,2017,Goods & services,12.019429
-NOR,Norway,2017,Income & profits,15.133837
+NOR,Norway,2016,Property,1.100886884214306
+NOR,Norway,2016,Social security,10.276414420984564
+NOR,Norway,2017,Goods & services,11.61928389237736
+NOR,Norway,2017,Income & profits,14.67453487323714
 NOR,Norway,2017,Other,0.0
-NOR,Norway,2017,Payroll,0.056905
-NOR,Norway,2017,Property,1.164394
-NOR,Norway,2017,Social security,10.226827
-NOR,Norway,2018,Goods & services,11.647856
-NOR,Norway,2018,Income & profits,16.445399
+NOR,Norway,2017,Payroll,0.05499794957406401
+NOR,Norway,2017,Property,1.1253784562764848
+NOR,Norway,2017,Social security,9.881249800047117
+NOR,Norway,2018,Goods & services,11.270470961962097
+NOR,Norway,2018,Income & profits,15.955313361522382
 NOR,Norway,2018,Other,0.0
-NOR,Norway,2018,Payroll,0.055248
-NOR,Norway,2018,Property,1.114025
-NOR,Norway,2018,Social security,9.990463
-NOR,Norway,2019,Goods & services,11.779717
-NOR,Norway,2019,Income & profits,16.36548
+NOR,Norway,2018,Payroll,0.05344955184606529
+NOR,Norway,2018,Property,1.0777550322644867
+NOR,Norway,2018,Social security,9.661872075963283
+NOR,Norway,2019,Goods & services,11.377541112484616
+NOR,Norway,2019,Income & profits,15.811488594039409
 NOR,Norway,2019,Other,0.0
-NOR,Norway,2019,Payroll,0.055909
-NOR,Norway,2019,Property,1.170607
-NOR,Norway,2019,Social security,10.482725
-NOR,Norway,2020,Goods & services,12.251302
-NOR,Norway,2020,Income & profits,14.120191
+NOR,Norway,2019,Payroll,0.0538657588147926
+NOR,Norway,2019,Property,1.127832740256418
+NOR,Norway,2019,Social security,10.099682457200025
+NOR,Norway,2020,Goods & services,11.815151368655371
+NOR,Norway,2020,Income & profits,13.625040494817497
 NOR,Norway,2020,Other,0.0
-NOR,Norway,2020,Payroll,0.059655
-NOR,Norway,2020,Property,1.269769
-NOR,Norway,2020,Social security,11.013224
-NOR,Norway,2021,Goods & services,10.512564
-NOR,Norway,2021,Income & profits,20.381477
+NOR,Norway,2020,Payroll,0.05737344640208755
+NOR,Norway,2020,Property,1.2205679776707545
+NOR,Norway,2020,Social security,10.590832584561236
+NOR,Norway,2021,Goods & services,10.163716943530789
+NOR,Norway,2021,Income & profits,19.718101443216874
 NOR,Norway,2021,Other,0.0
-NOR,Norway,2021,Payroll,0.051273
-NOR,Norway,2021,Property,1.101706
-NOR,Norway,2021,Social security,9.296864
-NOR,Norway,2022,Goods & services,8.41999
-NOR,Norway,2022,Income & profits,26.389309
+NOR,Norway,2021,Payroll,0.049481338705677995
+NOR,Norway,2021,Property,1.063212689184656
+NOR,Norway,2021,Social security,8.97853063412668
+NOR,Norway,2022,Goods & services,8.144231668389487
+NOR,Norway,2022,Income & profits,25.53300865117055
 NOR,Norway,2022,Other,0.0
-NOR,Norway,2022,Payroll,0.042125
-NOR,Norway,2022,Property,0.967189
-NOR,Norway,2022,Social security,7.471012
-NOR,Norway,2023,Goods & services,9.580091
-NOR,Norway,2023,Income & profits,21.594379
+NOR,Norway,2022,Payroll,0.04069057722490263
+NOR,Norway,2022,Property,0.9342489134436444
+NOR,Norway,2022,Social security,7.216486507661707
+NOR,Norway,2023,Goods & services,9.221092801139177
+NOR,Norway,2023,Income & profits,20.827554849957988
 NOR,Norway,2023,Other,0.0
-NOR,Norway,2023,Payroll,0.050749
-NOR,Norway,2023,Property,1.171132
-NOR,Norway,2023,Social security,9.234491
-NOR,Norway,2024,Goods & services,9.750133
-NOR,Norway,2024,Income & profits,19.762322
+NOR,Norway,2023,Payroll,0.04880411078024181
+NOR,Norway,2023,Property,1.1261892585337918
+NOR,Norway,2023,Social security,8.87674954442899
+NOR,Norway,2024,Goods & services,9.360176916012641
+NOR,Norway,2024,Income & profits,19.26172530270188
 NOR,Norway,2024,Other,0.0
-NOR,Norway,2024,Payroll,0.054497
-NOR,Norway,2024,Property,1.201977
-NOR,Norway,2024,Social security,9.421649
-NZL,New Zealand,2010,Goods & services,11.979604
-NZL,New Zealand,2010,Income & profits,16.249994
-NZL,New Zealand,2010,Other,0.002426
+NOR,Norway,2024,Payroll,0.05261553261800733
+NOR,Norway,2024,Property,1.17281359888571
+NOR,Norway,2024,Social security,9.149306049058412
+NOR,Norway,2025,Goods & services,9.42048133552557
+NOR,Norway,2025,Income & profits,18.833912565643914
+NOR,Norway,2025,Other,0.0
+NOR,Norway,2025,Payroll,0.05498719744354841
+NOR,Norway,2025,Property,1.2263921149011319
+NOR,Norway,2025,Social security,9.100091198278687
+NZL,New Zealand,2010,Goods & services,11.979603817249428
+NZL,New Zealand,2010,Income & profits,16.249993935483246
+NZL,New Zealand,2010,Other,0.0024258067020187565
 NZL,New Zealand,2010,Payroll,0.0
-NZL,New Zealand,2010,Property,1.99838
+NZL,New Zealand,2010,Property,1.9983795611230517
 NZL,New Zealand,2010,Social security,0.0
-NZL,New Zealand,2011,Goods & services,12.111453
-NZL,New Zealand,2011,Income & profits,15.933604
-NZL,New Zealand,2011,Other,0.002323
+NZL,New Zealand,2011,Goods & services,12.113761433777052
+NZL,New Zealand,2011,Income & profits,15.936640142782776
+NZL,New Zealand,2011,Other,0.0023239384249274936
 NZL,New Zealand,2011,Payroll,0.0
-NZL,New Zealand,2011,Property,1.996812
+NZL,New Zealand,2011,Property,1.9971926823826875
 NZL,New Zealand,2011,Social security,0.0
-NZL,New Zealand,2012,Goods & services,12.252775
-NZL,New Zealand,2012,Income & profits,17.327986
-NZL,New Zealand,2012,Other,0.001369
+NZL,New Zealand,2012,Goods & services,12.2564657237914
+NZL,New Zealand,2012,Income & profits,17.333205547721082
+NZL,New Zealand,2012,Other,0.0013691315598515863
 NZL,New Zealand,2012,Payroll,0.0
-NZL,New Zealand,2012,Property,2.001068
+NZL,New Zealand,2012,Property,2.001670340503019
 NZL,New Zealand,2012,Social security,0.0
-NZL,New Zealand,2013,Goods & services,11.885564
-NZL,New Zealand,2013,Income & profits,16.621824
-NZL,New Zealand,2013,Other,0.001265
+NZL,New Zealand,2013,Goods & services,11.891180342255376
+NZL,New Zealand,2013,Income & profits,16.62967900901205
+NZL,New Zealand,2013,Other,0.0012657373341884092
 NZL,New Zealand,2013,Payroll,0.0
-NZL,New Zealand,2013,Property,1.933555
+NZL,New Zealand,2013,Property,1.934468559084619
 NZL,New Zealand,2013,Social security,0.0
-NZL,New Zealand,2014,Goods & services,12.199794
-NZL,New Zealand,2014,Income & profits,17.007968
-NZL,New Zealand,2014,Other,0.000813
+NZL,New Zealand,2014,Goods & services,12.221167440098107
+NZL,New Zealand,2014,Income & profits,17.037764368916612
+NZL,New Zealand,2014,Other,0.0008148531430922862
 NZL,New Zealand,2014,Payroll,0.0
-NZL,New Zealand,2014,Property,1.94938
+NZL,New Zealand,2014,Property,1.9527955574206637
 NZL,New Zealand,2014,Social security,0.0
-NZL,New Zealand,2015,Goods & services,12.254018
-NZL,New Zealand,2015,Income & profits,17.273503
-NZL,New Zealand,2015,Other,0.000772
+NZL,New Zealand,2015,Goods & services,12.269656316589385
+NZL,New Zealand,2015,Income & profits,17.295547623375267
+NZL,New Zealand,2015,Other,0.0007734520324385782
 NZL,New Zealand,2015,Payroll,0.0
-NZL,New Zealand,2015,Property,1.948932
+NZL,New Zealand,2015,Property,1.951419477842533
 NZL,New Zealand,2015,Social security,0.0
-NZL,New Zealand,2016,Goods & services,12.025456
-NZL,New Zealand,2016,Income & profits,17.445651
-NZL,New Zealand,2016,Other,0.002538
+NZL,New Zealand,2016,Goods & services,12.032568704145834
+NZL,New Zealand,2016,Income & profits,17.455969114883057
+NZL,New Zealand,2016,Other,0.0025398944855262303
 NZL,New Zealand,2016,Payroll,0.0
-NZL,New Zealand,2016,Property,1.906333
+NZL,New Zealand,2016,Property,1.9074607586301986
 NZL,New Zealand,2016,Social security,0.0
-NZL,New Zealand,2017,Goods & services,12.033601
-NZL,New Zealand,2017,Income & profits,17.419119
-NZL,New Zealand,2017,Other,0.000338
+NZL,New Zealand,2017,Goods & services,12.040443976562262
+NZL,New Zealand,2017,Income & profits,17.429025018532872
+NZL,New Zealand,2017,Other,0.0003384999712275025
 NZL,New Zealand,2017,Payroll,0.0
-NZL,New Zealand,2017,Property,1.871856
+NZL,New Zealand,2017,Property,1.8729203408017714
 NZL,New Zealand,2017,Social security,0.0
-NZL,New Zealand,2018,Goods & services,12.178279
-NZL,New Zealand,2018,Income & profits,18.116608
-NZL,New Zealand,2018,Other,0.000644
+NZL,New Zealand,2018,Goods & services,12.19403591871503
+NZL,New Zealand,2018,Income & profits,18.14004814114519
+NZL,New Zealand,2018,Other,0.0006453236620827176
 NZL,New Zealand,2018,Payroll,0.0
-NZL,New Zealand,2018,Property,1.880299
+NZL,New Zealand,2018,Property,1.8827317841263285
 NZL,New Zealand,2018,Social security,0.0
-NZL,New Zealand,2019,Goods & services,12.141886
-NZL,New Zealand,2019,Income & profits,17.288028
-NZL,New Zealand,2019,Other,0.00063
+NZL,New Zealand,2019,Goods & services,12.137720499142395
+NZL,New Zealand,2019,Income & profits,17.282097279264818
+NZL,New Zealand,2019,Other,0.0006294355536672489
 NZL,New Zealand,2019,Payroll,0.0
-NZL,New Zealand,2019,Property,1.932086
+NZL,New Zealand,2019,Property,1.931422996427953
 NZL,New Zealand,2019,Social security,0.0
-NZL,New Zealand,2020,Goods & services,12.799352
-NZL,New Zealand,2020,Income & profits,19.021624
-NZL,New Zealand,2020,Other,0.000291
+NZL,New Zealand,2020,Goods & services,12.789739798160918
+NZL,New Zealand,2020,Income & profits,19.007338279855972
+NZL,New Zealand,2020,Other,0.0002910860712404051
 NZL,New Zealand,2020,Payroll,0.0
-NZL,New Zealand,2020,Property,1.852407
+NZL,New Zealand,2020,Property,1.851016327017736
 NZL,New Zealand,2020,Social security,0.0
-NZL,New Zealand,2021,Goods & services,12.342307
-NZL,New Zealand,2021,Income & profits,20.130584
-NZL,New Zealand,2021,Other,0.000273
+NZL,New Zealand,2021,Goods & services,12.363129440248025
+NZL,New Zealand,2021,Income & profits,20.16454593756676
+NZL,New Zealand,2021,Other,0.0002738780585332187
 NZL,New Zealand,2021,Payroll,0.0
-NZL,New Zealand,2021,Property,1.908996
+NZL,New Zealand,2021,Property,1.9122166046789328
 NZL,New Zealand,2021,Social security,0.0
-NZL,New Zealand,2022,Goods & services,11.720388
-NZL,New Zealand,2022,Income & profits,18.971621
+NZL,New Zealand,2022,Goods & services,11.708863121285473
+NZL,New Zealand,2022,Income & profits,18.95618816376387
 NZL,New Zealand,2022,Other,0.0
 NZL,New Zealand,2022,Payroll,0.0
-NZL,New Zealand,2022,Property,1.88551
+NZL,New Zealand,2022,Property,1.883478576706164
 NZL,New Zealand,2022,Social security,0.0
-NZL,New Zealand,2023,Goods & services,11.825723
-NZL,New Zealand,2023,Income & profits,19.901698
+NZL,New Zealand,2023,Goods & services,11.789443672262019
+NZL,New Zealand,2023,Income & profits,19.866471839100942
 NZL,New Zealand,2023,Other,0.0
 NZL,New Zealand,2023,Payroll,0.0
-NZL,New Zealand,2023,Property,1.998643
+NZL,New Zealand,2023,Property,1.987241170390962
 NZL,New Zealand,2023,Social security,0.0
-NZL,New Zealand,2024,Goods & services,11.627528
-NZL,New Zealand,2024,Income & profits,19.078979
-NZL,New Zealand,2024,Other,0.000229
+NZL,New Zealand,2024,Goods & services,11.546154535078918
+NZL,New Zealand,2024,Income & profits,19.449043657181697
+NZL,New Zealand,2024,Other,0.0
 NZL,New Zealand,2024,Payroll,0.0
-NZL,New Zealand,2024,Property,2.185034
+NZL,New Zealand,2024,Property,2.179299638773622
 NZL,New Zealand,2024,Social security,0.0
-SWE,Sweden,2010,Goods & services,12.824106
-SWE,Sweden,2010,Income & profits,15.393328
-SWE,Sweden,2010,Other,0.040012
-SWE,Sweden,2010,Payroll,3.027297
-SWE,Sweden,2010,Property,1.027974
-SWE,Sweden,2010,Social security,10.83111
-SWE,Sweden,2011,Goods & services,12.432804
-SWE,Sweden,2011,Income & profits,14.793304
-SWE,Sweden,2011,Other,0.047337
-SWE,Sweden,2011,Payroll,4.192958
-SWE,Sweden,2011,Property,0.985999
-SWE,Sweden,2011,Social security,9.77071
-SWE,Sweden,2012,Goods & services,12.342283
-SWE,Sweden,2012,Income & profits,14.546478
-SWE,Sweden,2012,Other,0.048394
-SWE,Sweden,2012,Payroll,4.304634
-SWE,Sweden,2012,Property,1.008413
-SWE,Sweden,2012,Social security,10.085336
-SWE,Sweden,2013,Goods & services,12.261732
-SWE,Sweden,2013,Income & profits,14.8814
-SWE,Sweden,2013,Other,0.047468
-SWE,Sweden,2013,Payroll,4.524864
-SWE,Sweden,2013,Property,1.08232
-SWE,Sweden,2013,Social security,9.899777
-SWE,Sweden,2014,Goods & services,12.151834
-SWE,Sweden,2014,Income & profits,14.964924
-SWE,Sweden,2014,Other,0.034301
-SWE,Sweden,2014,Payroll,4.475955
-SWE,Sweden,2014,Property,1.057979
-SWE,Sweden,2014,Social security,9.805336
-SWE,Sweden,2015,Goods & services,12.15919
-SWE,Sweden,2015,Income & profits,15.541207
-SWE,Sweden,2015,Other,0.032039
-SWE,Sweden,2015,Payroll,4.588134
-SWE,Sweden,2015,Property,1.03646
-SWE,Sweden,2015,Social security,9.568834
-SWE,Sweden,2016,Goods & services,12.529963
-SWE,Sweden,2016,Income & profits,16.064835
-SWE,Sweden,2016,Other,0.049148
-SWE,Sweden,2016,Payroll,4.631034
-SWE,Sweden,2016,Property,1.05296
-SWE,Sweden,2016,Social security,9.990672
-SWE,Sweden,2017,Goods & services,12.463465
-SWE,Sweden,2017,Income & profits,16.281638
-SWE,Sweden,2017,Other,0.049327
-SWE,Sweden,2017,Payroll,5.096962
-SWE,Sweden,2017,Property,0.993909
-SWE,Sweden,2017,Social security,9.685213
-SWE,Sweden,2018,Goods & services,12.48824
-SWE,Sweden,2018,Income & profits,15.928718
-SWE,Sweden,2018,Other,0.040302
-SWE,Sweden,2018,Payroll,5.128587
-SWE,Sweden,2018,Property,0.959477
-SWE,Sweden,2018,Social security,9.69765
-SWE,Sweden,2019,Goods & services,12.151686
-SWE,Sweden,2019,Income & profits,15.376539
-SWE,Sweden,2019,Other,0.033163
-SWE,Sweden,2019,Payroll,5.353749
-SWE,Sweden,2019,Property,0.941382
-SWE,Sweden,2019,Social security,9.217787
-SWE,Sweden,2020,Goods & services,12.128276
-SWE,Sweden,2020,Income & profits,15.329049
-SWE,Sweden,2020,Other,0.047355
-SWE,Sweden,2020,Payroll,5.104695
-SWE,Sweden,2020,Property,0.955375
-SWE,Sweden,2020,Social security,9.084571
-SWE,Sweden,2021,Goods & services,12.051281
-SWE,Sweden,2021,Income & profits,15.845033
-SWE,Sweden,2021,Other,0.048308
-SWE,Sweden,2021,Payroll,5.18232
-SWE,Sweden,2021,Property,0.963557
-SWE,Sweden,2021,Social security,9.04203
-SWE,Sweden,2022,Goods & services,12.335535
-SWE,Sweden,2022,Income & profits,15.436989
-SWE,Sweden,2022,Other,0.056631
-SWE,Sweden,2022,Payroll,5.180277
-SWE,Sweden,2022,Property,0.945717
-SWE,Sweden,2022,Social security,8.913358
-SWE,Sweden,2023,Goods & services,11.842329
-SWE,Sweden,2023,Income & profits,14.783775
-SWE,Sweden,2023,Other,0.033491
-SWE,Sweden,2023,Payroll,5.269652
-SWE,Sweden,2023,Property,0.82456
-SWE,Sweden,2023,Social security,8.954291
-SWE,Sweden,2024,Goods & services,11.179605
-SWE,Sweden,2024,Income & profits,15.142347
-SWE,Sweden,2024,Other,0.038641
-SWE,Sweden,2024,Payroll,5.296843
-SWE,Sweden,2024,Property,0.824062
-SWE,Sweden,2024,Social security,8.956406
-USA,United States,2010,Goods & services,4.221741
-USA,United States,2010,Income & profits,9.892364
+NZL,New Zealand,2025,Goods & services,11.474401490227496
+NZL,New Zealand,2025,Income & profits,18.775377974490144
+NZL,New Zealand,2025,Other,0.0
+NZL,New Zealand,2025,Payroll,0.0
+NZL,New Zealand,2025,Property,2.2679563876430198
+NZL,New Zealand,2025,Social security,0.0
+SWE,Sweden,2010,Goods & services,12.824106288504563
+SWE,Sweden,2010,Income & profits,15.39332751881817
+SWE,Sweden,2010,Other,0.04001157548583505
+SWE,Sweden,2010,Payroll,3.027296901881564
+SWE,Sweden,2010,Property,1.0279737644950857
+SWE,Sweden,2010,Social security,10.831110432206941
+SWE,Sweden,2011,Goods & services,12.432804095527796
+SWE,Sweden,2011,Income & profits,14.793304064454466
+SWE,Sweden,2011,Other,0.047337301410569
+SWE,Sweden,2011,Payroll,4.192958221959412
+SWE,Sweden,2011,Property,0.9859994182800391
+SWE,Sweden,2011,Social security,9.770710003482492
+SWE,Sweden,2012,Goods & services,12.342282930741215
+SWE,Sweden,2012,Income & profits,14.54647801155029
+SWE,Sweden,2012,Other,0.048394248198749094
+SWE,Sweden,2012,Payroll,4.304634404037863
+SWE,Sweden,2012,Property,1.0084134003254133
+SWE,Sweden,2012,Social security,10.085335775677777
+SWE,Sweden,2013,Goods & services,12.261732357996475
+SWE,Sweden,2013,Income & profits,14.881399861088482
+SWE,Sweden,2013,Other,0.047467592095456056
+SWE,Sweden,2013,Payroll,4.524864368493257
+SWE,Sweden,2013,Property,1.08232041381943
+SWE,Sweden,2013,Social security,9.899776533422024
+SWE,Sweden,2014,Goods & services,12.151833753011227
+SWE,Sweden,2014,Income & profits,14.964924062692214
+SWE,Sweden,2014,Other,0.034301396316188094
+SWE,Sweden,2014,Payroll,4.475954860577051
+SWE,Sweden,2014,Property,1.057978534060135
+SWE,Sweden,2014,Social security,9.805335510134809
+SWE,Sweden,2015,Goods & services,12.159190461053536
+SWE,Sweden,2015,Income & profits,15.541207296748993
+SWE,Sweden,2015,Other,0.03203861834308059
+SWE,Sweden,2015,Payroll,4.5881344064192895
+SWE,Sweden,2015,Property,1.0364595382950723
+SWE,Sweden,2015,Social security,9.5688336914418
+SWE,Sweden,2016,Goods & services,12.52996314226481
+SWE,Sweden,2016,Income & profits,16.064835367178933
+SWE,Sweden,2016,Other,0.0491478399772719
+SWE,Sweden,2016,Payroll,4.6310335872205455
+SWE,Sweden,2016,Property,1.052959643807903
+SWE,Sweden,2016,Social security,9.990672279621133
+SWE,Sweden,2017,Goods & services,12.463464985877074
+SWE,Sweden,2017,Income & profits,16.281637545332426
+SWE,Sweden,2017,Other,0.04932685525781434
+SWE,Sweden,2017,Payroll,5.096962185876024
+SWE,Sweden,2017,Property,0.9939092121638938
+SWE,Sweden,2017,Social security,9.685212566367309
+SWE,Sweden,2018,Goods & services,12.488240352141146
+SWE,Sweden,2018,Income & profits,15.92871810475598
+SWE,Sweden,2018,Other,0.040301964424487476
+SWE,Sweden,2018,Payroll,5.128586811584614
+SWE,Sweden,2018,Property,0.9594773658038144
+SWE,Sweden,2018,Social security,9.697650470870814
+SWE,Sweden,2019,Goods & services,12.15168589786039
+SWE,Sweden,2019,Income & profits,15.376539178091411
+SWE,Sweden,2019,Other,0.033162824683523384
+SWE,Sweden,2019,Payroll,5.353748563031055
+SWE,Sweden,2019,Property,0.9413823452587357
+SWE,Sweden,2019,Social security,9.217786833158483
+SWE,Sweden,2020,Goods & services,12.128276190353205
+SWE,Sweden,2020,Income & profits,15.329048965668669
+SWE,Sweden,2020,Other,0.047354879105818946
+SWE,Sweden,2020,Payroll,5.1046946662187525
+SWE,Sweden,2020,Property,0.9553754916755024
+SWE,Sweden,2020,Social security,9.084571154105795
+SWE,Sweden,2021,Goods & services,12.051281078022651
+SWE,Sweden,2021,Income & profits,15.845033047519083
+SWE,Sweden,2021,Other,0.04830800667379138
+SWE,Sweden,2021,Payroll,5.182320177252038
+SWE,Sweden,2021,Property,0.9635565297231696
+SWE,Sweden,2021,Social security,9.042030373508792
+SWE,Sweden,2022,Goods & services,12.335534784578128
+SWE,Sweden,2022,Income & profits,15.436988570236476
+SWE,Sweden,2022,Other,0.056631191979939544
+SWE,Sweden,2022,Payroll,5.180277070457145
+SWE,Sweden,2022,Property,0.94571687161903
+SWE,Sweden,2022,Social security,8.913358096067252
+SWE,Sweden,2023,Goods & services,11.84232880534094
+SWE,Sweden,2023,Income & profits,14.78377521758755
+SWE,Sweden,2023,Other,0.033490927193490935
+SWE,Sweden,2023,Payroll,5.269651701796152
+SWE,Sweden,2023,Property,0.8245595883156577
+SWE,Sweden,2023,Social security,8.954291066272441
+SWE,Sweden,2024,Goods & services,11.069488193107942
+SWE,Sweden,2024,Income & profits,14.754970818825559
+SWE,Sweden,2024,Other,0.03826168233654957
+SWE,Sweden,2024,Payroll,5.257902858583349
+SWE,Sweden,2024,Property,0.8199776543762968
+SWE,Sweden,2024,Social security,8.864305290428941
+SWE,Sweden,2025,Goods & services,10.941209488054147
+SWE,Sweden,2025,Income & profits,14.586906745481446
+SWE,Sweden,2025,Other,0.03169863462422704
+SWE,Sweden,2025,Payroll,5.260129049280076
+SWE,Sweden,2025,Property,0.8508120448284007
+SWE,Sweden,2025,Social security,8.937284996772627
+USA,United States,2010,Goods & services,4.221741473220994
+USA,United States,2010,Income & profits,9.892363803478656
 USA,United States,2010,Other,0.0
-USA,United States,2010,Payroll,0.015184
-USA,United States,2010,Property,3.145876
-USA,United States,2010,Social security,6.096158
-USA,United States,2011,Goods & services,4.33166
-USA,United States,2011,Income & profits,10.976177
+USA,United States,2010,Payroll,0.015183762398106822
+USA,United States,2010,Property,3.145875953910736
+USA,United States,2010,Social security,6.096157670846731
+USA,United States,2011,Goods & services,4.33165980030939
+USA,United States,2011,Income & profits,10.976177283045633
 USA,United States,2011,Other,0.0
-USA,United States,2011,Payroll,0.011308
-USA,United States,2011,Property,3.011541
-USA,United States,2011,Social security,5.430555
-USA,United States,2012,Goods & services,4.324942
-USA,United States,2012,Income & profits,11.206682
+USA,United States,2011,Payroll,0.01130788657138469
+USA,United States,2011,Property,3.011540711084011
+USA,United States,2011,Social security,5.430554832608663
+USA,United States,2012,Goods & services,4.324942091070674
+USA,United States,2012,Income & profits,11.206682244399369
 USA,United States,2012,Other,0.0
-USA,United States,2012,Payroll,0.010434
-USA,United States,2012,Property,2.957614
-USA,United States,2012,Social security,5.415914
-USA,United States,2013,Goods & services,4.384784
-USA,United States,2013,Income & profits,11.948934
+USA,United States,2012,Payroll,0.010434373879119992
+USA,United States,2012,Property,2.9576141705687906
+USA,United States,2012,Social security,5.415913773681138
+USA,United States,2013,Goods & services,4.384783542229897
+USA,United States,2013,Income & profits,11.948934175234497
 USA,United States,2013,Other,0.0
-USA,United States,2013,Payroll,0.009513
-USA,United States,2013,Property,2.967335
-USA,United States,2013,Social security,6.102235
-USA,United States,2014,Goods & services,4.391898
-USA,United States,2014,Income & profits,12.325922
+USA,United States,2013,Payroll,0.009512944470315567
+USA,United States,2013,Property,2.967335444898764
+USA,United States,2013,Social security,6.10223537756144
+USA,United States,2014,Goods & services,4.391898053047971
+USA,United States,2014,Income & profits,12.325921911788743
 USA,United States,2014,Other,0.0
-USA,United States,2014,Payroll,0.009362
-USA,United States,2014,Property,2.943125
-USA,United States,2014,Social security,6.115615
-USA,United States,2015,Goods & services,4.33042
-USA,United States,2015,Income & profits,12.654966
+USA,United States,2014,Payroll,0.0093619211753111
+USA,United States,2014,Property,2.94312465065869
+USA,United States,2014,Social security,6.1156154046498274
+USA,United States,2015,Goods & services,4.3304204822088455
+USA,United States,2015,Income & profits,12.65496586803217
 USA,United States,2015,Other,0.0
-USA,United States,2015,Payroll,0.009699
-USA,United States,2015,Property,2.94049
-USA,United States,2015,Social security,6.151909
-USA,United States,2016,Goods & services,4.290189
-USA,United States,2016,Income & profits,12.304164
+USA,United States,2015,Payroll,0.009699033381708978
+USA,United States,2015,Property,2.9404904143581376
+USA,United States,2015,Social security,6.15190943502163
+USA,United States,2016,Goods & services,4.290189430815234
+USA,United States,2016,Income & profits,12.304163970341156
 USA,United States,2016,Other,0.0
-USA,United States,2016,Payroll,0.010139
-USA,United States,2016,Property,2.976833
-USA,United States,2016,Social security,6.131919
-USA,United States,2017,Goods & services,4.268086
-USA,United States,2017,Income & profits,11.847452
+USA,United States,2016,Payroll,0.010138573892897032
+USA,United States,2016,Property,2.976833394549605
+USA,United States,2016,Social security,6.131918823554249
+USA,United States,2017,Goods & services,4.268085899206521
+USA,United States,2017,Income & profits,11.84745153783108
 USA,United States,2017,Other,0.0
-USA,United States,2017,Payroll,0.010272
-USA,United States,2017,Property,4.188279
-USA,United States,2017,Social security,6.145271
-USA,United States,2018,Goods & services,4.414756
-USA,United States,2018,Income & profits,11.364807
+USA,United States,2017,Payroll,0.010272330829199235
+USA,United States,2017,Property,4.188279410335516
+USA,United States,2017,Social security,6.145270608933199
+USA,United States,2018,Goods & services,4.414755615128902
+USA,United States,2018,Income & profits,11.364806582097387
 USA,United States,2018,Other,0.0
-USA,United States,2018,Payroll,0.010438
-USA,United States,2018,Property,2.945871
-USA,United States,2018,Social security,6.080366
-USA,United States,2019,Goods & services,4.429425
-USA,United States,2019,Income & profits,11.470186
+USA,United States,2018,Payroll,0.010437529736379552
+USA,United States,2018,Property,2.9458713657230486
+USA,United States,2018,Social security,6.080366069476576
+USA,United States,2019,Goods & services,4.429425428489217
+USA,United States,2019,Income & profits,11.47018646533688
 USA,United States,2019,Other,0.0
-USA,United States,2019,Payroll,0.010652
-USA,United States,2019,Property,2.956616
-USA,United States,2019,Social security,6.093193
-USA,United States,2020,Goods & services,4.320214
-USA,United States,2020,Income & profits,11.85819
+USA,United States,2019,Payroll,0.010652190888553204
+USA,United States,2019,Property,2.9566158876084483
+USA,United States,2019,Social security,6.093192881962482
+USA,United States,2020,Goods & services,4.315934513328737
+USA,United States,2020,Income & profits,11.856978488376363
 USA,United States,2020,Other,0.0
-USA,United States,2020,Payroll,0.015814
-USA,United States,2020,Property,3.092068
-USA,United States,2020,Social security,6.219661
-USA,United States,2021,Goods & services,4.511739
-USA,United States,2021,Income & profits,13.26493
+USA,United States,2020,Payroll,0.01579806132139269
+USA,United States,2020,Property,3.0890050053610993
+USA,United States,2020,Social security,6.212760477862257
+USA,United States,2021,Goods & services,4.503267750992649
+USA,United States,2021,Income & profits,13.230725782165248
 USA,United States,2021,Other,0.0
-USA,United States,2021,Payroll,0.014169
-USA,United States,2021,Property,2.989893
-USA,United States,2021,Social security,6.047678
-USA,United States,2022,Goods & services,4.535639
-USA,United States,2022,Income & profits,14.597954
+USA,United States,2021,Payroll,0.0141425449128991
+USA,United States,2021,Property,2.984288393424077
+USA,United States,2021,Social security,6.035418088738999
+USA,United States,2022,Goods & services,4.506122715922792
+USA,United States,2022,Income & profits,14.660634811170107
 USA,United States,2022,Other,0.0
-USA,United States,2022,Payroll,0.013928
-USA,United States,2022,Property,2.901172
-USA,United States,2022,Social security,5.997122
-USA,United States,2023,Goods & services,4.246881
-USA,United States,2023,Income & profits,12.440816
+USA,United States,2022,Payroll,0.013899265596488975
+USA,United States,2022,Property,2.8455036025480935
+USA,United States,2022,Social security,5.984901676148416
+USA,United States,2023,Goods & services,4.215227238413496
+USA,United States,2023,Income & profits,12.314423589335311
 USA,United States,2023,Other,0.0
-USA,United States,2023,Payroll,0.013805
-USA,United States,2023,Property,2.906862
-USA,United States,2023,Social security,6.025513
-USA,United States,2024,Goods & services,4.126295
-USA,United States,2024,Income & profits,12.565409
+USA,United States,2023,Payroll,0.013771848547492032
+USA,United States,2023,Property,2.777647727738117
+USA,United States,2023,Social security,5.950421115108536
+USA,United States,2024,Goods & services,4.135586123195453
+USA,United States,2024,Income & profits,12.430693030274785
 USA,United States,2024,Other,0.0
-USA,United States,2024,Payroll,0.017662
-USA,United States,2024,Property,2.926418
-USA,United States,2024,Social security,5.982548
+USA,United States,2024,Payroll,0.017985042193817035
+USA,United States,2024,Property,2.835569872946674
+USA,United States,2024,Social security,6.033781369405495
+USA,United States,2025,Goods & services,4.653140914601052
+USA,United States,2025,Income & profits,12.683279427488731
+USA,United States,2025,Other,0.0
+USA,United States,2025,Payroll,0.020025154616392097
+USA,United States,2025,Property,2.840055736650016
+USA,United States,2025,Social security,6.037049434996117
