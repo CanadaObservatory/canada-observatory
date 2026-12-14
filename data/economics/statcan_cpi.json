@@ -4,13 +4,13 @@
   "source_table": "18-10-0004-01",
   "frequency": "monthly",
   "unit": "index (2002=100)",
-  "retrieved_at": "2026-12-13T14:12:18.711804+00:00",
-  "latest_observation_date": "2026-10-01",
-  "next_release_date": "2026-12-14",
+  "retrieved_at": "2026-12-14T14:15:44.125127+00:00",
+  "latest_observation_date": "2026-11-01",
+  "next_release_date": "2027-01-18",
   "transformations": [
     "filtered to All-items CPI, Canada only",
     "computed year-over-year inflation rate (12-month pct_change)"
   ],
   "notes": null,
-  "row_count": 1354
+  "row_count": 1355
 }

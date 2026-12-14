@@ -933,6 +933,7 @@ date,food_group,cpi_value
 2026-08-01,Bakery & cereals,201.9
 2026-09-01,Bakery & cereals,200.5
 2026-10-01,Bakery & cereals,200.6
+2026-11-01,Bakery & cereals,202.2
 1971-01-01,Dairy & eggs,19.4
 1971-02-01,Dairy & eggs,19.4
 1971-03-01,Dairy & eggs,19.4
@@ -1603,6 +1604,7 @@ date,food_group,cpi_value
 2026-08-01,Dairy & eggs,178.4
 2026-09-01,Dairy & eggs,179.5
 2026-10-01,Dairy & eggs,178.9
+2026-11-01,Dairy & eggs,179.8
 1985-01-01,Fish & seafood,59.0
 1985-02-01,Fish & seafood,59.2
 1985-03-01,Fish & seafood,59.2
@@ -2105,6 +2107,7 @@ date,food_group,cpi_value
 2026-08-01,Fish & seafood,175.1
 2026-09-01,Fish & seafood,171.9
 2026-10-01,Fish & seafood,173.0
+2026-11-01,Fish & seafood,176.9
 1978-09-01,Fruit & nuts,46.1
 1978-10-01,Fruit & nuts,45.2
 1978-11-01,Fruit & nuts,43.3
@@ -2683,6 +2686,7 @@ date,food_group,cpi_value
 2026-08-01,Fruit & nuts,178.0
 2026-09-01,Fruit & nuts,179.6
 2026-10-01,Fruit & nuts,175.7
+2026-11-01,Fruit & nuts,182.8
 1978-09-01,Meat,42.5
 1978-10-01,Meat,43.5
 1978-11-01,Meat,43.4
@@ -3261,6 +3265,7 @@ date,food_group,cpi_value
 2026-08-01,Meat,236.8
 2026-09-01,Meat,235.1
 2026-10-01,Meat,238.3
+2026-11-01,Meat,235.0
 1985-01-01,Other foods & beverages,74.2
 1985-02-01,Other foods & beverages,74.5
 1985-03-01,Other foods & beverages,74.4
@@ -3763,6 +3768,7 @@ date,food_group,cpi_value
 2026-08-01,Other foods & beverages,196.3
 2026-09-01,Other foods & beverages,194.2
 2026-10-01,Other foods & beverages,193.6
+2026-11-01,Other foods & beverages,194.8
 1961-01-01,Restaurant meals,10.6
 1961-02-01,Restaurant meals,10.6
 1961-03-01,Restaurant meals,10.6
@@ -4553,6 +4559,7 @@ date,food_group,cpi_value
 2026-08-01,Restaurant meals,208.1
 2026-09-01,Restaurant meals,208.6
 2026-10-01,Restaurant meals,209.2
+2026-11-01,Restaurant meals,209.4
 1978-09-01,Vegetables,37.3
 1978-10-01,Vegetables,39.6
 1978-11-01,Vegetables,40.9
@@ -5131,3 +5138,4 @@ date,food_group,cpi_value
 2026-08-01,Vegetables,194.3
 2026-09-01,Vegetables,189.9
 2026-10-01,Vegetables,186.8
+2026-11-01,Vegetables,198.6

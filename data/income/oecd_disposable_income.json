@@ -4,7 +4,7 @@
   "source_table": "OECD Household Dashboard",
   "frequency": "annual",
   "unit": "index (real, per capita)",
-  "retrieved_at": "2026-12-13T14:15:01.706912+00:00",
+  "retrieved_at": "2026-12-14T14:35:41.401637+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

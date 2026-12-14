@@ -4,7 +4,7 @@
   "source_table": "World Bank WDI (UN World Population Prospects)",
   "frequency": "annual",
   "unit": "people 65+ per 100 aged 15\u201364",
-  "retrieved_at": "2026-12-13T14:11:44.612476+00:00",
+  "retrieved_at": "2026-12-14T14:15:17.432006+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [
