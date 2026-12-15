@@ -4,7 +4,7 @@
   "source_table": "Bank of Canada, Financial Vulnerability Indicators (mortgaged homebuyers)",
   "frequency": "quarterly",
   "unit": "% of mortgaged purchases",
-  "retrieved_at": "2026-12-14T14:33:26.807972+00:00",
+  "retrieved_at": "2026-12-15T14:14:24.925615+00:00",
   "latest_observation_date": "2024-01-01",
   "next_release_date": null,
   "transformations": [

@@ -4,13 +4,13 @@
   "source_table": "36-10-0007-01 (services by country) + 12-10-0011-01 (goods, BoP basis)",
   "frequency": "annual",
   "unit": "$ millions (current, balance-of-payments basis)",
-  "retrieved_at": "2026-12-14T14:32:55.869087+00:00",
-  "latest_observation_date": "2024",
+  "retrieved_at": "2026-12-15T14:14:11.962062+00:00",
+  "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [
     "US rows only; goods = monthly BoP SA summed to full calendar years",
     "total_balance = goods_balance + services_balance"
   ],
   "notes": null,
-  "row_count": 28
+  "row_count": 29
 }

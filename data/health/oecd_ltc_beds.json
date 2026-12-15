@@ -4,7 +4,7 @@
   "source_table": "OECD Health Statistics (Long-Term Care Resources)",
   "frequency": "annual",
   "unit": "per 1,000 aged 65+",
-  "retrieved_at": "2026-12-14T14:36:43.816161+00:00",
+  "retrieved_at": "2026-12-15T14:19:42.358864+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

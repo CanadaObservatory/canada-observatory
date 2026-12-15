@@ -4,7 +4,7 @@
   "source_table": "owid-co2-data",
   "frequency": "annual",
   "unit": "tonnes CO2 per capita (production-based)",
-  "retrieved_at": "2026-12-14T14:39:09.377191+00:00",
+  "retrieved_at": "2026-12-15T14:20:37.137653+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

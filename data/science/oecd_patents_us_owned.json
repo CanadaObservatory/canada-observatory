@@ -4,7 +4,7 @@
   "source_table": "OECD, Foreign ownership of domestic inventions (DSD_PATENTS)",
   "frequency": "annual",
   "unit": "% of domestically-invented patents",
-  "retrieved_at": "2026-12-14T14:38:51.319347+00:00",
+  "retrieved_at": "2026-12-15T14:20:23.014841+00:00",
   "latest_observation_date": "2022",
   "next_release_date": null,
   "transformations": [
