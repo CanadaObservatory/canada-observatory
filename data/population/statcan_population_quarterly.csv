@@ -300,6 +300,7 @@ date,geography,population
 2026-01-01,Alberta,5067862
 2026-04-01,Alberta,5079176
 2026-07-01,Alberta,5101050
+2026-10-01,Alberta,5117816
 1951-07-01,British Columbia,1168000
 1951-10-01,British Columbia,1179000
 1952-01-01,British Columbia,1189000
@@ -601,6 +602,7 @@ date,geography,population
 2026-01-01,British Columbia,5706331
 2026-04-01,British Columbia,5703683
 2026-07-01,British Columbia,5710598
+2026-10-01,British Columbia,5717969
 1946-01-01,Canada,12188000
 1946-04-01,Canada,12241000
 1946-07-01,Canada,12316000
@@ -924,6 +926,7 @@ date,geography,population
 2026-01-01,Canada,41716698
 2026-04-01,Canada,41718064
 2026-07-01,Canada,41798407
+2026-10-01,Canada,41859936
 1951-07-01,Manitoba,778000
 1951-10-01,Manitoba,784000
 1952-01-01,Manitoba,789000
@@ -1225,6 +1228,7 @@ date,geography,population
 2026-01-01,Manitoba,1514362
 2026-04-01,Manitoba,1514157
 2026-07-01,Manitoba,1517379
+2026-10-01,Manitoba,1519968
 1951-07-01,New Brunswick,517000
 1951-10-01,New Brunswick,519000
 1952-01-01,New Brunswick,521000
@@ -1526,6 +1530,7 @@ date,geography,population
 2026-01-01,New Brunswick,878596
 2026-04-01,New Brunswick,878549
 2026-07-01,New Brunswick,883522
+2026-10-01,New Brunswick,886694
 1951-07-01,Newfoundland and Labrador,362000
 1951-10-01,Newfoundland and Labrador,365000
 1952-01-01,Newfoundland and Labrador,368000
@@ -1827,6 +1832,7 @@ date,geography,population
 2026-01-01,Newfoundland and Labrador,551564
 2026-04-01,Newfoundland and Labrador,550881
 2026-07-01,Newfoundland and Labrador,552462
+2026-10-01,Newfoundland and Labrador,553156
 1991-07-01,Northwest Territories,38724
 1991-10-01,Northwest Territories,38854
 1992-01-01,Northwest Territories,39055
@@ -1968,6 +1974,7 @@ date,geography,population
 2026-01-01,Northwest Territories,46046
 2026-04-01,Northwest Territories,46071
 2026-07-01,Northwest Territories,45904
+2026-10-01,Northwest Territories,45973
 1951-07-01,Northwest Territories including Nunavut,16000
 1951-10-01,Northwest Territories including Nunavut,16000
 1952-01-01,Northwest Territories including Nunavut,16000
@@ -2430,6 +2437,7 @@ date,geography,population
 2026-01-01,Nova Scotia,1098558
 2026-04-01,Nova Scotia,1099399
 2026-07-01,Nova Scotia,1103419
+2026-10-01,Nova Scotia,1105798
 1991-07-01,Nunavut,22154
 1991-10-01,Nunavut,22320
 1992-01-01,Nunavut,22497
@@ -2571,6 +2579,7 @@ date,geography,population
 2026-01-01,Nunavut,42317
 2026-04-01,Nunavut,42642
 2026-07-01,Nunavut,43091
+2026-10-01,Nunavut,43233
 1951-07-01,Ontario,4615000
 1951-10-01,Ontario,4665000
 1952-01-01,Ontario,4717000
@@ -2872,6 +2881,7 @@ date,geography,population
 2026-01-01,Ontario,16249344
 2026-04-01,Ontario,16244194
 2026-07-01,Ontario,16262121
+2026-10-01,Ontario,16283081
 1951-07-01,Prince Edward Island,99000
 1951-10-01,Prince Edward Island,99000
 1952-01-01,Prince Edward Island,100000
@@ -3173,6 +3183,7 @@ date,geography,population
 2026-01-01,Prince Edward Island,182576
 2026-04-01,Prince Edward Island,182700
 2026-07-01,Prince Edward Island,182989
+2026-10-01,Prince Edward Island,183586
 1951-07-01,Quebec,4066000
 1951-10-01,Quebec,4095000
 1952-01-01,Quebec,4126000
@@ -3474,6 +3485,7 @@ date,geography,population
 2026-01-01,Quebec,9057967
 2026-04-01,Quebec,9053814
 2026-07-01,Quebec,9067114
+2026-10-01,Quebec,9071046
 1951-07-01,Saskatchewan,834000
 1951-10-01,Saskatchewan,836000
 1952-01-01,Saskatchewan,836000
@@ -3775,6 +3787,7 @@ date,geography,population
 2026-01-01,Saskatchewan,1271629
 2026-04-01,Saskatchewan,1272936
 2026-07-01,Saskatchewan,1278402
+2026-10-01,Saskatchewan,1281014
 1951-07-01,Yukon,9000
 1951-10-01,Yukon,9000
 1952-01-01,Yukon,9000
@@ -4076,3 +4089,4 @@ date,geography,population
 2026-01-01,Yukon,49546
 2026-04-01,Yukon,49862
 2026-07-01,Yukon,50356
+2026-10-01,Yukon,50602

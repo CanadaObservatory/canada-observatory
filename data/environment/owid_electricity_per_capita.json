@@ -4,7 +4,7 @@
   "source_table": "owid-energy-data (per_capita_electricity)",
   "frequency": "annual",
   "unit": "kWh per person",
-  "retrieved_at": "2026-12-15T14:20:38.947911+00:00",
+  "retrieved_at": "2026-12-16T14:14:35.045750+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

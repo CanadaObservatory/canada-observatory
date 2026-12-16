@@ -20,6 +20,7 @@ date,type,count
 2026-01-01,Asylum claimants,530155
 2026-04-01,Asylum claimants,537105
 2026-07-01,Asylum claimants,530090
+2026-10-01,Asylum claimants,511747
 2021-07-01,Other,49301
 2021-10-01,Other,53249
 2022-01-01,Other,50791
@@ -41,6 +42,7 @@ date,type,count
 2026-01-01,Other,135694
 2026-04-01,Other,129991
 2026-07-01,Other,133533
+2026-10-01,Other,136583
 2021-07-01,Study permits,359363
 2021-10-01,Study permits,420005
 2022-01-01,Study permits,436077
@@ -62,6 +64,7 @@ date,type,count
 2026-01-01,Study permits,449789
 2026-04-01,Study permits,421830
 2026-07-01,Study permits,399133
+2026-10-01,Study permits,410132
 2021-07-01,Work + study permits,162717
 2021-10-01,Work + study permits,161045
 2022-01-01,Work + study permits,159258
@@ -83,6 +86,7 @@ date,type,count
 2026-01-01,Work + study permits,220524
 2026-04-01,Work + study permits,222837
 2026-07-01,Work + study permits,220770
+2026-10-01,Work + study permits,147300
 2021-07-01,Work permits,586380
 2021-10-01,Work permits,612044
 2022-01-01,Work permits,564755
@@ -104,3 +108,4 @@ date,type,count
 2026-01-01,Work permits,1526989
 2026-04-01,Work permits,1486886
 2026-07-01,Work permits,1496248
+2026-10-01,Work permits,1506829

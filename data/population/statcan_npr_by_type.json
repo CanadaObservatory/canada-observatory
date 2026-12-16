@@ -4,12 +4,12 @@
   "source_table": "17-10-0121-01",
   "frequency": "quarterly",
   "unit": "persons",
-  "retrieved_at": "2026-12-15T14:13:12.989324+00:00",
-  "latest_observation_date": "2026-07-01",
+  "retrieved_at": "2026-12-16T14:10:35.005333+00:00",
+  "latest_observation_date": "2026-10-01",
   "next_release_date": null,
   "transformations": [
     "Canada; non-permanent residents by permit type (5 categories summing to the published total)"
   ],
   "notes": null,
-  "row_count": 105
+  "row_count": 110
 }
