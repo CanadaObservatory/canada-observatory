@@ -4,7 +4,7 @@
   "source_table": "World Bank / WHO Global Health Observatory",
   "frequency": "annual",
   "unit": "litres per capita",
-  "retrieved_at": "2026-12-17T14:25:03.030781+00:00",
+  "retrieved_at": "2026-12-18T14:13:58.717480+00:00",
   "latest_observation_date": "2020",
   "next_release_date": null,
   "transformations": [

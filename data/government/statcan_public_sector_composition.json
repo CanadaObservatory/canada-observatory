@@ -4,7 +4,7 @@
   "source_table": "Statistics Canada 14-10-0027-01 (Labour Force Survey)",
   "frequency": "annual",
   "unit": "persons employed",
-  "retrieved_at": "2026-12-17T14:14:57.180589+00:00",
+  "retrieved_at": "2026-12-18T14:12:22.409226+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

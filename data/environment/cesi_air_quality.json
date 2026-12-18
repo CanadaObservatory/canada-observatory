@@ -4,7 +4,7 @@
   "source_table": "ECCC Canadian Environmental Sustainability Indicators \u2014 air quality (NAPS)",
   "frequency": "annual",
   "unit": "index (2009 = 100), population-weighted concentration",
-  "retrieved_at": "2026-12-16T14:14:44.202979+00:00",
+  "retrieved_at": "2026-12-18T14:19:12.464925+00:00",
   "latest_observation_date": "2023",
   "next_release_date": null,
   "transformations": [
