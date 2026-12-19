@@ -4,12 +4,12 @@
   "source_table": "NY.GDP.MKTP.CD",
   "frequency": "annual",
   "unit": "current US$",
-  "retrieved_at": "2026-12-18T14:10:04.609655+00:00",
+  "retrieved_at": "2026-12-19T14:08:16.990694+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [
     "all countries (WB aggregates removed), most recent year each"
   ],
   "notes": null,
-  "row_count": 214
+  "row_count": 140
 }
