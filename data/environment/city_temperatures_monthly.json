@@ -4,12 +4,12 @@
   "source_table": "ECCC AHCCD monthly (homogenized), via GeoMet",
   "frequency": "monthly",
   "unit": "\u00b0C monthly mean temperature (homogenized)",
-  "retrieved_at": "2026-12-19T14:12:52.741543+00:00",
+  "retrieved_at": "2026-12-20T14:33:54.935045+00:00",
   "latest_observation_date": "2020",
   "next_release_date": null,
   "transformations": [
     "homogenized monthly mean per city/year/month \u2014 input for the climate spiral"
   ],
   "notes": null,
-  "row_count": 8803
+  "row_count": 5135
 }

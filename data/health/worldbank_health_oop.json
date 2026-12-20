@@ -4,7 +4,7 @@
   "source_table": "World Bank / WHO Global Health Expenditure Database",
   "frequency": "annual",
   "unit": "% of health spending",
-  "retrieved_at": "2026-12-18T14:13:58.780008+00:00",
+  "retrieved_at": "2026-12-20T14:18:31.995840+00:00",
   "latest_observation_date": "2024",
   "next_release_date": null,
   "transformations": [
