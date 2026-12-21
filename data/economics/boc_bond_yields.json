@@ -4,12 +4,12 @@
   "source_table": "Bank of Canada (Government of Canada benchmark bond yields)",
   "frequency": "daily",
   "unit": "%",
-  "retrieved_at": "2026-12-20T14:15:59.213505+00:00",
-  "latest_observation_date": "2026-12-16",
+  "retrieved_at": "2026-12-21T14:18:25.752262+00:00",
+  "latest_observation_date": "2026-12-18",
   "next_release_date": null,
   "transformations": [
     "BoC Valet series BD.CDN.2YR.DQ.YLD, BD.CDN.3YR.DQ.YLD, BD.CDN.5YR.DQ.YLD, BD.CDN.7YR.DQ.YLD, BD.CDN.10YR.DQ.YLD, BD.CDN.LONG.DQ.YLD -> wide CSV"
   ],
   "notes": null,
-  "row_count": 6491
+  "row_count": 6493
 }

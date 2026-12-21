@@ -4,11 +4,11 @@
   "source_table": "34-10-0127-01",
   "frequency": "annual",
   "unit": "vacancy rate (%)",
-  "retrieved_at": "2026-12-20T14:17:26.696580+00:00",
-  "latest_observation_date": "2025",
+  "retrieved_at": "2026-12-21T14:21:40.089929+00:00",
+  "latest_observation_date": "2026",
   "next_release_date": null,
   "transformations": [
-    "CMA-level rows, latest year (2025)"
+    "CMA-level rows, latest year (2026)"
   ],
   "notes": null,
   "row_count": 33

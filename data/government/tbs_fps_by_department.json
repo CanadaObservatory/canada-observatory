@@ -4,7 +4,7 @@
   "source_table": "TBS Federal public service statistics (open.canada.ca)",
   "frequency": "annual",
   "unit": "employees (March 31 headcount)",
-  "retrieved_at": "2026-12-20T14:17:04.916424+00:00",
+  "retrieved_at": "2026-12-21T14:21:21.195577+00:00",
   "latest_observation_date": "2026",
   "next_release_date": null,
   "transformations": [
