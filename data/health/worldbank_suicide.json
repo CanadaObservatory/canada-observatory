@@ -4,7 +4,7 @@
   "source_table": "World Bank / WHO Global Health Observatory",
   "frequency": "annual",
   "unit": "per 100,000",
-  "retrieved_at": "2026-12-20T14:18:30.177764+00:00",
+  "retrieved_at": "2026-12-22T14:14:56.869206+00:00",
   "latest_observation_date": "2021",
   "next_release_date": null,
   "transformations": [
