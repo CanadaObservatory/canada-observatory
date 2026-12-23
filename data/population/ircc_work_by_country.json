@@ -4,7 +4,7 @@
   "source_table": "IRCC ODP-TR-Work-IMP-CITZ + ODP-TR-Work-TFWP-CITZ",
   "frequency": "annual",
   "unit": "persons (rounded to nearest 5)",
-  "retrieved_at": "2026-12-22T14:10:46.434761+00:00",
+  "retrieved_at": "2026-12-23T14:11:06.881682+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

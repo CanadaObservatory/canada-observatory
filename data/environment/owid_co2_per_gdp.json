@@ -4,7 +4,7 @@
   "source_table": "owid-co2-data",
   "frequency": "annual",
   "unit": "kg CO2 per $ of GDP",
-  "retrieved_at": "2026-12-22T14:18:42.414559+00:00",
+  "retrieved_at": "2026-12-23T14:19:06.657521+00:00",
   "latest_observation_date": "2022",
   "next_release_date": null,
   "transformations": [
