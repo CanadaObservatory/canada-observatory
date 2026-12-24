@@ -4,11 +4,11 @@
   "source_table": "25-10-0015-01, 25-10-0084-01",
   "frequency": "annual",
   "unit": "% of provincial electricity generation",
-  "retrieved_at": "2026-12-23T14:19:07.761788+00:00",
-  "latest_observation_date": "2026-09",
+  "retrieved_at": "2026-12-24T14:18:03.793405+00:00",
+  "latest_observation_date": "2026-10",
   "next_release_date": null,
   "transformations": [
-    "base mix 25-10-0015-01 latest 12 months (2025-10\u20132026-09); fossil split into Coal/Natural gas/Oil by 25-10-0084-01 fuel shares (2025)"
+    "base mix 25-10-0015-01 latest 12 months (2025-11\u20132026-10); fossil split into Coal/Natural gas/Oil by 25-10-0084-01 fuel shares (2025)"
   ],
   "notes": null,
   "row_count": 80

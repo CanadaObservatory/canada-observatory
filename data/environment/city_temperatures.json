@@ -4,7 +4,7 @@
   "source_table": "ECCC AHCCD (homogenized) + MSC daily observations (raw), via GeoMet",
   "frequency": "annual",
   "unit": "\u00b0C annual mean temperature",
-  "retrieved_at": "2026-12-23T14:19:27.027776+00:00",
+  "retrieved_at": "2026-12-24T14:18:25.544114+00:00",
   "latest_observation_date": "2026",
   "next_release_date": null,
   "transformations": [
@@ -12,5 +12,5 @@
     "tidy long: city, year, temp, series (homogenized vs raw)"
   ],
   "notes": null,
-  "row_count": 768
+  "row_count": 770
 }
