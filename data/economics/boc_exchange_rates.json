@@ -4,12 +4,12 @@
   "source_table": "Bank of Canada (daily average exchange rates)",
   "frequency": "daily",
   "unit": "CAD per unit",
-  "retrieved_at": "2026-12-24T14:13:08.912691+00:00",
-  "latest_observation_date": "2026-12-23",
+  "retrieved_at": "2026-12-25T14:12:10.110277+00:00",
+  "latest_observation_date": "2026-12-24",
   "next_release_date": null,
   "transformations": [
     "BoC Valet series FXUSDCAD, FXEURCAD, FXJPYCAD -> wide CSV"
   ],
   "notes": null,
-  "row_count": 2489
+  "row_count": 2490
 }

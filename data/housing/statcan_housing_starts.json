@@ -4,7 +4,7 @@
   "source_table": "Statistics Canada 34-10-0143-01 (CMHC)",
   "frequency": "monthly",
   "unit": "units (monthly)",
-  "retrieved_at": "2026-12-24T14:14:28.277303+00:00",
+  "retrieved_at": "2026-12-25T14:13:50.380776+00:00",
   "latest_observation_date": "2026-11-01",
   "next_release_date": null,
   "transformations": [

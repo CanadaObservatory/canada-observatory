@@ -4,7 +4,7 @@
   "source_table": "OECD Health Expenditure (SHA)",
   "frequency": "annual",
   "unit": "% of GDP",
-  "retrieved_at": "2026-12-24T14:15:07.192692+00:00",
+  "retrieved_at": "2026-12-25T14:14:45.920047+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

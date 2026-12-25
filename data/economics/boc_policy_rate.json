@@ -4,7 +4,7 @@
   "source_table": "Bank of Canada (Bank Rate: V122530 monthly to 2009, V39078 business-daily since)",
   "frequency": "daily",
   "unit": "%",
-  "retrieved_at": "2026-12-24T14:13:08.388970+00:00",
+  "retrieved_at": "2026-12-25T14:12:09.520730+00:00",
   "latest_observation_date": "2026-12-23",
   "next_release_date": null,
   "transformations": [

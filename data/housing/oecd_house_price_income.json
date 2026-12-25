@@ -4,7 +4,7 @@
   "source_table": "OECD Analytical House Prices",
   "frequency": "annual",
   "unit": "index (2015=100)",
-  "retrieved_at": "2026-12-24T14:14:21.250604+00:00",
+  "retrieved_at": "2026-12-25T14:13:40.557469+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

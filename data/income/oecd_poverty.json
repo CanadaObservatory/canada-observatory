@@ -4,12 +4,12 @@
   "source_table": "OECD Income Distribution Database (IDD)",
   "frequency": "annual",
   "unit": "% of population",
-  "retrieved_at": "2026-12-24T14:14:38.169541+00:00",
+  "retrieved_at": "2026-12-25T14:14:02.660318+00:00",
   "latest_observation_date": "2024",
   "next_release_date": null,
   "transformations": [
     "filtered to Relative poverty rate (<50% median) for OECD peer group"
   ],
   "notes": null,
-  "row_count": 290
+  "row_count": 269
 }

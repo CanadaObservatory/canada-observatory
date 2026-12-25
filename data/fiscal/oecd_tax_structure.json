@@ -4,7 +4,7 @@
   "source_table": "OECD Revenue Statistics (DSD_REV_COMP_OECD@DF_RSOECD)",
   "frequency": "annual",
   "unit": "% of GDP (general government, by tax category)",
-  "retrieved_at": "2026-12-24T14:13:56.846168+00:00",
+  "retrieved_at": "2026-12-25T14:12:54.146014+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [
