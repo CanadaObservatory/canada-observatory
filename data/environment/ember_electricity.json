@@ -4,7 +4,7 @@
   "source_table": "release_generation_yearly_global.csv: Generation (TWh) and Capacity (GW) by electricity source, Total generation (TWh)",
   "frequency": "annual",
   "unit": "TWh generated; GW installed; % of generation",
-  "retrieved_at": "2026-12-25T14:18:34.328361+00:00",
+  "retrieved_at": "2026-12-26T14:13:52.529386+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

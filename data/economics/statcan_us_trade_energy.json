@@ -4,7 +4,7 @@
   "source_table": "12-10-0182-01 (exports, US country of destination, all countries of origin) and 12-10-0178-01 (imports, US country of export), via WDS",
   "frequency": "monthly",
   "unit": "thousands of dollars (current, customs basis, unadjusted)",
-  "retrieved_at": "2026-12-25T14:11:58.123579+00:00",
+  "retrieved_at": "2026-12-26T14:10:08.737122+00:00",
   "latest_observation_date": "2026-10-01",
   "next_release_date": null,
   "transformations": [

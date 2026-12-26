@@ -4,7 +4,7 @@
   "source_table": "OECD Key Economic Indicators (KEI)",
   "frequency": "annual",
   "unit": "% of labour force",
-  "retrieved_at": "2026-12-25T14:10:53.340633+00:00",
+  "retrieved_at": "2026-12-26T14:09:06.326215+00:00",
   "latest_observation_date": "2025",
   "next_release_date": null,
   "transformations": [

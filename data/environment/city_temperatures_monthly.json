@@ -4,7 +4,7 @@
   "source_table": "ECCC AHCCD monthly (homogenized), via GeoMet",
   "frequency": "monthly",
   "unit": "\u00b0C monthly mean temperature (homogenized)",
-  "retrieved_at": "2026-12-25T14:19:05.615905+00:00",
+  "retrieved_at": "2026-12-26T14:14:41.302103+00:00",
   "latest_observation_date": "2020",
   "next_release_date": null,
   "transformations": [

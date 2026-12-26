@@ -4,7 +4,7 @@
   "source_table": "Statistics Canada 34-10-0127-01 (CMHC)",
   "frequency": "annual",
   "unit": "% of rental units",
-  "retrieved_at": "2026-12-25T14:13:50.533340+00:00",
+  "retrieved_at": "2026-12-26T14:11:51.651799+00:00",
   "latest_observation_date": "2026-01-01",
   "next_release_date": null,
   "transformations": [

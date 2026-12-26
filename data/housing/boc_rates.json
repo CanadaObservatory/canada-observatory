@@ -4,7 +4,7 @@
   "source_table": "Bank of Canada (prime rate; conventional 5-year mortgage rate)",
   "frequency": "weekly",
   "unit": "%",
-  "retrieved_at": "2026-12-25T14:12:10.925815+00:00",
+  "retrieved_at": "2026-12-26T14:10:20.083828+00:00",
   "latest_observation_date": "2026-12-23",
   "next_release_date": null,
   "transformations": [
